@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Aali Files</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#b9dcf7;--light:#eaf5ff;--navy:#183b59;--ink:#20384c;--white:#f9fcff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--light);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+nav{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c9e1f3;font:11px 'DM Mono',monospace;letter-spacing:2px}
+nav span:last-child{opacity:.6}
+.hero{min-height:85vh;padding:100px 9% 70px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.tag,.section-label{font:11px 'DM Mono',monospace;letter-spacing:3px;color:#6c9abc;margin-bottom:15px}
+.tag{margin-bottom:30px}
+h1{font-size:clamp(65px,13vw,150px);line-height:.82;letter-spacing:-9px;color:var(--navy);font-weight:800;position:relative;z-index:2}
+h1 em,h2 em{font-family:'Playfair Display',serif;font-weight:700;letter-spacing:-5px;color:#679bc3}
+.hero-desc{max-width:390px;margin-top:38px;line-height:1.8;font-size:14px;color:#58758c}
+.stamp{position:absolute;right:12%;top:35%;transform:rotate(12deg);border:3px solid #6b9fc3;color:#5284a9;padding:17px 22px;font:700 14px 'DM Mono',monospace;letter-spacing:2px;opacity:.75}
+.scroll{margin-top:65px;font:10px 'DM Mono',monospace;letter-spacing:3px;color:#7296b0}
+section{padding:90px 9%}
+h2{font-size:clamp(35px,6vw,65px);letter-spacing:-3px;color:var(--navy);margin-bottom:40px}
+.intro{background:#d9ecfc;border-top:1px solid #c4dff4;border-bottom:1px solid #c4dff4}
+.intro-text{max-width:700px;font:italic clamp(22px,3.5vw,35px)/1.5 'Playfair Display',serif}
+.intro-text strong{color:#578ab1}
+.files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.file{background:var(--white);border:1px solid #c9e1f3;padding:28px;min-height:220px;cursor:pointer;transition:.3s;position:relative}
+.file:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 15px 35px #8db8d533}
+.file-no{font:10px 'DM Mono',monospace;color:#8baac1;letter-spacing:2px}
+.file h3{font-size:27px;margin:25px 0 12px;color:var(--navy)}
+.file p{font-size:13px;color:#71889a;line-height:1.7}
+.stamp-small{position:absolute;right:20px;bottom:20px;font:10px 'DM Mono',monospace;border:1px solid #78a8c9;padding:6px 9px;color:#578ab1;transform:rotate(-7deg)}
+.file.good .stamp-small{color:#438e85;border-color:#438e85}
+.reveal{display:none;margin-top:18px;padding-top:15px;border-top:1px dashed #bfd7e9;color:#3d6c8b;font-size:13px;line-height:1.7}
+.file.open .reveal{display:block}.file.open{background:#edf7ff}
+.note{background:var(--navy);color:white;padding:65px 9%}
+.note .section-label{color:#a5cce8}.note h2{color:white}
+.note p{max-width:620px;line-height:1.9;font-size:15px;color:#d2e7f8}
+.verdict{text-align:center;padding:120px 8%;background:#c5e2f8}
+.verdict h2{font-size:clamp(50px,10vw,105px);line-height:.95;margin:25px 0}
+.verdict p{font:italic 20px 'Playfair Display',serif;color:#527d9d}
+.seal{display:inline-block;border:2px solid #497da3;padding:12px 20px;color:#497da3;font:11px 'DM Mono',monospace;letter-spacing:3px;transform:rotate(-4deg)}
+button{margin-top:35px;padding:15px 25px;background:var(--navy);color:white;border:0;font:11px 'DM Mono',monospace;letter-spacing:2px;cursor:pointer;transition:.2s}
+button:hover{background:#477da4;transform:scale(1.04)}
+#compliment{margin:25px auto 0;max-width:400px;font:italic 19px 'Playfair Display',serif;color:var(--navy);min-height:55px}
+.video-section{padding:100px 9%;background:#eaf5ff;text-align:center}
+.video-section h2 em{font-family:'Playfair Display',serif;color:#679bc3}
+.video-frame{max-width:680px;margin:45px auto 0;padding:12px;background:#f9fcff;border:1px solid #c9e1f3;box-shadow:12px 12px 0 #c5e2f8;text-align:left}
+.video-top,.video-caption{display:flex;justify-content:space-between;gap:10px;padding:12px 5px;font:9px 'DM Mono',monospace;letter-spacing:1px;color:#6489a5}
+.video-frame video{width:100%;display:block;background:#c5e2f8;aspect-ratio:16/9;object-fit:contain}
+.video-caption{border-top:1px solid #d5e7f5}
+.video-note{margin-top:35px;color:#6489a5;font:italic 17px 'Playfair Display',serif}
+footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spacing:2px;color:#7798b1}
+@media(max-width:600px){h1{letter-spacing:-5px}.stamp{right:8%;top:15%;font-size:10px}.hero{min-height:75vh;padding-top:130px}section{padding:70px 7%}.files{grid-template-columns:1fr}.file{min-height:195px}.video-section{padding:75px 7%}.video-top,.video-caption{font-size:8px}}
+</style>
+</head>
+<body>
+<nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
+<header class="hero">
+<div class="tag">AN UNOFFICIAL INVESTIGATION — EST. 2026</div>
+<h1>THE<br><em>AALI</em><br>FILES.</h1>
+<p class="hero-desc">An extensive investigation into one individual's suspicious levels of beauty, personality and overall greatness. Some allegations remain unverified.</p>
+<div class="stamp">TOP SECRET<br>GOATED INDIVIDUAL</div>
+<div class="scroll">↓ SCROLL TO EXAMINE THE EVIDENCE</div>
+</header>
+<section class="intro">
+<div class="section-label">01 / CASE INTRODUCTION</div>
+<p class="intro-text">Every once in a while, someone comes along who makes being <strong>exceptionally amazing</strong> look effortless. Unfortunately, Aali appears to be one of those people.</p>
+</section>
+<section>
+<div class="section-label">02 / THE EVIDENCE BOARD</div><h2>Allegations &amp;<br>Observations.</h2>
+<div class="files">
+<div class="file" onclick="this.classList.toggle('open')"><div class="file-no">FILE 001 — HEIGHT</div><h3>Tall.</h3><p>Subject allegedly claims to be tall.</p><div class="stamp-small">FALSE CLAIM</div><div class="reveal">Investigation findings: short asl. The evidence simply does not support the allegations.</div></div>
+<div class="file" onclick="this.classList.toggle('open')"><div class="file-no">FILE 002 — PERSONALITY</div><h3>Nonchalant.</h3><p>Subject allegedly possesses an unbothered personality.</p><div class="stamp-small">INACCURATE</div><div class="reveal">Further investigation suggests otherwise. Nonchalant? Definitely not.</div></div>
+<div class="file good" onclick="this.classList.toggle('open')"><div class="file-no">FILE 003 — APPEARANCE</div><h3>Brown-skinned.</h3><p>A particularly noteworthy characteristic.</p><div class="stamp-small">CONFIRMED</div><div class="reveal">No further investigation necessary. The evidence speaks for itself.</div></div>
+<div class="file good" onclick="this.classList.toggle('open')"><div class="file-no">FILE 004 — PERSONALITY</div><h3>Amazing.</h3><p>Subject demonstrates an unusually high level of greatness.</p><div class="stamp-small">CONFIRMED</div><div class="reveal">Consistent findings. No reasonable objections.</div></div>
+<div class="file good" onclick="this.classList.toggle('open')"><div class="file-no">FILE 005 — BEAUTY</div><h3>Gorgeous.</h3><p>Quite possibly an understatement.</p><div class="stamp-small">UNDISPUTED</div><div class="reveal">The investigation has concluded that the subject is, in fact, ridiculously gorgeous.</div></div>
+<div class="file good" onclick="this.classList.toggle('open')"><div class="file-no">FILE 006 — OVERALL RATING</div><h3>Goated.</h3><p>Subject's overall greatness remains difficult to measure.</p><div class="stamp-small">100% VERIFIED</div><div class="reveal">A rare individual. An exceptional case. A certified GOAT.</div></div>
+</div>
+<p style="font:10px 'DM Mono';color:#7798b1;margin-top:25px;letter-spacing:2px">CLICK ANY FILE TO REVEAL ADDITIONAL FINDINGS.</p>
+</section>
+<section class="note"><div class="section-label">03 / INVESTIGATOR'S PERSONAL NOTES</div><h2>A note on<br>the subject.</h2><p>Despite the questionable claims regarding her height and alleged nonchalant behaviour, the investigation recognizes Aali as an exceptionally amazing person. Some things simply cannot be argued with.</p></section>
+<section class="verdict">
+<div class="seal">OFFICIAL INVESTIGATION RESULT</div><div class="section-label" style="margin-top:35px">04 / FINAL VERDICT</div><h2>100%<br>GOATED.</h2><p>Case reviewed. Allegations examined. Greatness confirmed.</p>
+<button onclick="compliment()">GENERATE AALI PROPAGANDA ↗</button><div id="compliment"></div>
+</section>
+<section class="video-section">
+<div class="section-label">05 / FINAL EXHIBIT</div>
+<h2>Subject in her<br><em>natural habitat.</em></h2>
+<div class="video-frame">
+<div class="video-top"><span>EXHIBIT A — VIDEO EVIDENCE</span><span>CONFIDENTIAL</span></div>
+<video controls playsinline preload="metadata">
+<source src="aali-video.mp4" type="video/mp4">
+Your browser does not support this video.
+</video>
+<div class="video-caption"><span>SUBJECT: AALI</span><span>STATUS: STILL GOATED.</span></div>
+</div>
+<p class="video-note">Further evidence of exceptional greatness. The investigation speaks for itself.</p>
+</section>
+<footer>THE AALI FILES © 2026 — AN UNOFFICIAL APPRECIATION PROJECT.</footer>
+<script>
+const compliments=["Aali is genuinely one of one.","Being this gorgeous should require a permit.","Short asl, but the greatness is enormous.","Nonchalant allegations remain under investigation.","Some people are just naturally exceptional. Aali is proof.","The world is objectively better with Aali in it.","Certified gorgeous. No further questions."];
+function compliment(){document.getElementById("compliment").textContent=compliments[Math.floor(Math.random()*compliments.length)];}
+</script>
+</body>
+</html>
