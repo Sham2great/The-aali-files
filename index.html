@@ -76,6 +76,22 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 @media(max-width:600px){.koolaid-bar{padding:42px 7%}.pour-scene{gap:45px}.dispenser{width:105px;height:130px}.stream{left:calc(50% - 10px)}}
 
 @media(max-width:600px){h1{letter-spacing:-5px}.stamp{right:8%;top:15%;font-size:10px}.hero{min-height:75vh;padding-top:130px}section{padding:70px 7%}.files{grid-template-columns:1fr}.file{min-height:195px}.video-section{padding:75px 7%}.video-top,.video-caption{font-size:8px}}
+
+.porridge-section{padding:52px 9%;background:#f7f1e7;border-bottom:1px solid #e7d9c4}
+.porridge-layout{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.porridge-layout h2{margin:0 0 12px;color:#584737}
+.porridge-layout h2 em{color:#b28a60}
+.porridge-layout p{max-width:420px;color:#806d58;line-height:1.7;font-size:14px}
+.porridge-tag{display:inline-block;margin-top:18px;padding:8px 11px;border:1px solid #cbb18e;color:#92734f;font:9px 'DM Mono',monospace;letter-spacing:1px}
+.porridge-bowl{width:170px;height:112px;flex:none;position:relative;border:5px solid #9a7654;border-top:0;border-radius:8px 8px 80px 80px;background:#fff8e9;box-shadow:0 9px 0 #e6d4b8;display:flex;justify-content:center;align-items:center;overflow:visible}
+.bowl-rim{position:absolute;top:-8px;left:-8px;right:-8px;height:18px;border:5px solid #9a7654;border-radius:50%;background:#fff8e9}
+.porridge-fill{position:absolute;top:2px;left:5px;right:5px;height:52px;border-radius:50%;background:radial-gradient(ellipse at 35% 35%,#fff9df,#e6d1a6 75%);border:1px solid #d6bd8e}
+.porridge-bowl span{position:relative;z-index:1;text-align:center;margin-top:17px;color:#846744;font:700 10px 'DM Mono',monospace;letter-spacing:1px}
+.steam{position:absolute;top:-42px;width:12px;height:35px;border-left:3px solid #c4ad8e;border-radius:50%;opacity:0;animation:steam-rise 2.4s ease-in-out infinite}
+.steam-one{left:48px}.steam-two{right:48px;animation-delay:1.1s}
+@keyframes steam-rise{0%{transform:translateY(12px);opacity:0}40%{opacity:.65}100%{transform:translateY(-10px);opacity:0}}
+@media(max-width:600px){.porridge-section{padding:45px 7%}.porridge-layout{align-items:flex-start;flex-direction:column}.porridge-bowl{align-self:center;margin-top:18px}}
+
 </style>
 </head>
 <body>
@@ -85,6 +101,13 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <div class="flavors"><span class="flavor punch">FRUIT PUNCH</span><span class="flavor">GRAPE</span><span class="flavor">CHERRY</span><span class="flavor">BLUE RASPBERRY</span><span class="flavor">LEMON-LIME</span><span class="flavor">TROPICAL PUNCH</span></div>
 <div class="pour-scene" aria-label="Animated tank pouring fruit punch Kool-Aid into a cup">
 <div class="dispenser"></div><div class="stream"></div><div class="cup"><div class="cup-fill"></div><span class="cup-label">AALI<br>PUNCH</span></div>
+</div>
+</section>
+<section class="porridge-section">
+<div class="section-label">BREAKFAST DIVISION / FILE 002</div>
+<div class="porridge-layout">
+<div><h2>Rice <em>Porridge.</em></h2><p>For those who prefer their refreshments warm, creamy and suspiciously elite.</p><span class="porridge-tag">AALI'S MORNING SPECIAL · 100% CERTIFIED</span></div>
+<div class="porridge-bowl" aria-label="Illustration of a bowl of rice porridge"><div class="bowl-rim"></div><div class="porridge-fill"></div><span>RICE<br>PORRIDGE</span><i class="steam steam-one"></i><i class="steam steam-two"></i></div>
 </div>
 </section>
 <header class="hero">
