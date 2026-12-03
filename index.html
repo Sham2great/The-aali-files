@@ -59,8 +59,8 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .koolaid-head h2{font-size:clamp(32px,5vw,54px);margin:8px 0 0}
 .koolaid-head p{font:11px 'DM Mono',monospace;letter-spacing:1px;color:#6489a5}
 .flavors{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}
-.flavor{border:1px solid #a9cbe5;background:#f9fcff;color:#315d7c;padding:9px 13px;border-radius:99px;font:10px 'DM Mono',monospace;letter-spacing:.5px}
-.flavor.punch{background:#9f2438;color:#fff;border-color:#9f2438}
+.flavor{border:1px solid #a9cbe5;background:#f9fcff;color:#315d7c;padding:9px 13px;border-radius:99px;font:10px 'DM Mono',monospace;letter-spacing:.5px;cursor:pointer;margin:0;transition:.2s}
+.flavor:hover,.flavor.active{background:#315d7c;color:#fff;border-color:#315d7c;transform:translateY(-2px)}
 .pour-scene{height:210px;position:relative;margin-top:30px;display:flex;align-items:flex-end;justify-content:center;gap:65px;overflow:hidden}
 .dispenser{width:125px;height:145px;border:4px solid #315d7c;border-radius:12px 12px 18px 18px;background:linear-gradient(to top,#b72d45 0 73%,#f9fcff 73%);position:relative;transform-origin:bottom right;animation:tank-tip 4s ease-in-out infinite;box-shadow:8px 8px 0 #a9cbe5}
 .dispenser:before{content:'AALI PUNCH';position:absolute;inset:12px 8px auto;text-align:center;color:#fff;font:700 13px 'DM Mono',monospace;letter-spacing:1px}
@@ -68,8 +68,11 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .stream{position:absolute;width:9px;height:0;background:#c92e49;left:calc(50% - 12px);bottom:78px;border-radius:99px;animation:pour-stream 4s ease-in-out infinite;transform-origin:top}
 .cup{width:75px;height:95px;border:4px solid #315d7c;border-top:0;border-radius:5px 5px 17px 17px;position:relative;overflow:hidden;box-shadow:5px 5px 0 #a9cbe5}
 .cup:before{content:'';position:absolute;top:0;left:-5px;width:77px;height:7px;border:4px solid #315d7c;border-radius:50%}
-.cup-fill{position:absolute;bottom:0;left:0;right:0;height:0;background:linear-gradient(90deg,#a91f3a,#e94c59);animation:fill-cup 4s ease-in-out infinite}
-.cup-label{position:absolute;z-index:2;top:36px;left:0;right:0;text-align:center;color:#315d7c;font:9px 'DM Mono',monospace;letter-spacing:1px}
+.cup-fill{position:absolute;bottom:0;left:0;right:0;height:100%;background:var(--drink,linear-gradient(90deg,#a91f3a,#e94c59));transition:height .6s ease}
+.cup-label{position:absolute;z-index:2;top:36px;left:0;right:0;text-align:center;color:#fff;text-shadow:0 1px 3px #333;font:9px 'DM Mono',monospace;letter-spacing:1px}
+.drink-control{display:block;margin:18px auto 0;padding:12px 18px;border:0;background:#315d7c;color:white;font:10px 'DM Mono',monospace;letter-spacing:2px;cursor:pointer}
+.drink-control:hover{background:#477da4}
+.cup-fill.empty{height:0}
 @keyframes tank-tip{0%,12%,100%{transform:rotate(0)}22%,62%{transform:rotate(13deg)}75%{transform:rotate(0)}}
 @keyframes pour-stream{0%,18%,78%,100%{height:0;opacity:0}25%,65%{height:75px;opacity:1}72%{height:0;opacity:0}}
 @keyframes fill-cup{0%,20%{height:0}65%{height:68%}78%,100%{height:0}}
@@ -98,10 +101,18 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
 <section class="koolaid-bar">
 <div class="koolaid-head"><div><div class="section-label">BONUS FILE / REFRESHMENTS DIVISION</div><h2>Aali <em>Koolaid.</em></h2></div><p>MADE WITH 100% UNNECESSARY GREATNESS</p></div>
-<div class="flavors"><span class="flavor punch">FRUIT PUNCH</span><span class="flavor">GRAPE</span><span class="flavor">CHERRY</span><span class="flavor">BLUE RASPBERRY</span><span class="flavor">LEMON-LIME</span><span class="flavor">TROPICAL PUNCH</span></div>
-<div class="pour-scene" aria-label="Animated tank pouring fruit punch Kool-Aid into a cup">
-<div class="dispenser"></div><div class="stream"></div><div class="cup"><div class="cup-fill"></div><span class="cup-label">AALI<br>PUNCH</span></div>
+<div class="flavors" aria-label="Choose a Kool-Aid flavor">
+<button class="flavor active" type="button" data-flavor="FRUIT PUNCH" data-color="linear-gradient(90deg,#a91f3a,#e94c59)">FRUIT PUNCH</button>
+<button class="flavor" type="button" data-flavor="GRAPE" data-color="linear-gradient(90deg,#542080,#9860c9)">GRAPE</button>
+<button class="flavor" type="button" data-flavor="CHERRY" data-color="linear-gradient(90deg,#a90024,#ed4260)">CHERRY</button>
+<button class="flavor" type="button" data-flavor="BLUE RASPBERRY" data-color="linear-gradient(90deg,#0878bd,#48c4f4)">BLUE RASPBERRY</button>
+<button class="flavor" type="button" data-flavor="LEMON-LIME" data-color="linear-gradient(90deg,#7baf27,#c8df51)">LEMON-LIME</button>
+<button class="flavor" type="button" data-flavor="TROPICAL PUNCH" data-color="linear-gradient(90deg,#df6a18,#f3b33e)">TROPICAL PUNCH</button>
 </div>
+<div class="pour-scene" aria-label="Kool-Aid tank beside a full cup">
+<div class="dispenser"></div><div class="stream"></div><div class="cup"><div class="cup-fill"></div><span class="cup-label">FRUIT<br>PUNCH</span></div>
+</div>
+<button class="drink-control" id="drinkButton" type="button">TAP TO DRINK ↓</button>
 </section>
 <section class="porridge-section">
 <div class="section-label">BREAKFAST DIVISION / FILE 002</div>
@@ -155,6 +166,28 @@ Your browser does not support this video.
 <script>
 const compliments=["Aali is genuinely one of one.","Being this gorgeous should require a permit.","Short asl, but the greatness is enormous.","Nonchalant allegations remain under investigation.","Some people are just naturally exceptional. Aali is proof.","The world is objectively better with Aali in it.","Certified gorgeous. No further questions."];
 function compliment(){document.getElementById("compliment").textContent=compliments[Math.floor(Math.random()*compliments.length)];}
+const flavorButtons=document.querySelectorAll(".flavor");
+const cupFill=document.querySelector(".cup-fill");
+const cupLabel=document.querySelector(".cup-label");
+const drinkButton=document.getElementById("drinkButton");
+let cupIsFull=true;
+flavorButtons.forEach(button=>{
+  button.addEventListener("click",()=>{
+    flavorButtons.forEach(item=>item.classList.remove("active"));
+    button.classList.add("active");
+    document.querySelector(".cup").style.setProperty("--drink",button.dataset.color);
+    cupFill.style.background=button.dataset.color;
+    cupLabel.innerHTML=button.dataset.flavor.replace(" ","<br>");
+    cupFill.classList.remove("empty");
+    cupIsFull=true;
+    drinkButton.textContent="TAP TO DRINK ↓";
+  });
+});
+drinkButton.addEventListener("click",()=>{
+  cupIsFull=!cupIsFull;
+  cupFill.classList.toggle("empty",!cupIsFull);
+  drinkButton.textContent=cupIsFull?"TAP TO DRINK ↓":"REFILL CUP ↻";
+});
 </script>
 </body>
 </html>
