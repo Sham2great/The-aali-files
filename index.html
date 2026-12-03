@@ -190,7 +190,7 @@ flavorButtons.forEach(button=>{
     flavorButtons.forEach(item=>item.classList.remove("active"));
     button.classList.add("active");
     cupFill.style.background=button.dataset.color;
-    dispenser.style.setProperty("--jar-color",button.dataset.jar);
+    dispenser.style.background="linear-gradient(to top, "+button.dataset.jar+" 0 73%, #f9fcff 73%)";
     stream.style.background=button.dataset.jar;
     cupLabel.textContent=button.dataset.flavor;
     refillCup();
