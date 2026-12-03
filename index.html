@@ -62,20 +62,23 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .flavor{border:1px solid #a9cbe5;background:#f9fcff;color:#315d7c;padding:9px 13px;border-radius:99px;font:10px 'DM Mono',monospace;letter-spacing:.5px;cursor:pointer;margin:0;transition:.2s}
 .flavor:hover,.flavor.active{background:#315d7c;color:#fff;border-color:#315d7c;transform:translateY(-2px)}
 .pour-scene{height:210px;position:relative;margin-top:30px;display:flex;align-items:flex-end;justify-content:center;gap:65px;overflow:hidden}
-.dispenser{width:125px;height:145px;border:4px solid #315d7c;border-radius:12px 12px 18px 18px;background:linear-gradient(to top,#b72d45 0 73%,#f9fcff 73%);position:relative;transform-origin:bottom right;animation:tank-tip 4s ease-in-out infinite;box-shadow:8px 8px 0 #a9cbe5}
+.dispenser{width:125px;height:145px;border:4px solid #315d7c;border-radius:12px 12px 18px 18px;background:linear-gradient(to top,#b72d45 0 73%,#f9fcff 73%);position:relative;box-shadow:8px 8px 0 #a9cbe5;flex:none}
 .dispenser:before{content:'AALI PUNCH';position:absolute;inset:12px 8px auto;text-align:center;color:#fff;font:700 13px 'DM Mono',monospace;letter-spacing:1px}
 .dispenser:after{content:'';position:absolute;right:-19px;bottom:24px;width:18px;height:9px;background:#315d7c;border-radius:0 5px 5px 0}
-.stream{position:absolute;width:9px;height:0;background:#c92e49;left:calc(50% - 12px);bottom:78px;border-radius:99px;animation:pour-stream 4s ease-in-out infinite;transform-origin:top}
+.stream{position:absolute;width:9px;height:0;background:#c92e49;left:calc(50% + 17px);bottom:77px;border-radius:99px;opacity:0;transition:height .35s ease,opacity .2s ease;z-index:3}
+.pour-scene.pouring .stream{height:75px;opacity:1}
+.pour-scene.pouring .dispenser{animation:tank-tip .55s ease-in-out 2}
 .cup{width:75px;height:95px;border:4px solid #315d7c;border-top:0;border-radius:5px 5px 17px 17px;position:relative;overflow:hidden;box-shadow:5px 5px 0 #a9cbe5}
 .cup:before{content:'';position:absolute;top:0;left:-5px;width:77px;height:7px;border:4px solid #315d7c;border-radius:50%}
 .cup-fill{position:absolute;bottom:0;left:0;right:0;height:100%;background:var(--drink,linear-gradient(90deg,#a91f3a,#e94c59));transition:height .6s ease}
 .cup-label{position:absolute;z-index:2;top:36px;left:0;right:0;text-align:center;color:#fff;text-shadow:0 1px 3px #333;font:9px 'DM Mono',monospace;letter-spacing:1px}
 .drink-control{display:block;margin:18px auto 0;padding:12px 18px;border:0;background:#315d7c;color:white;font:10px 'DM Mono',monospace;letter-spacing:2px;cursor:pointer}
 .drink-control:hover{background:#477da4}
-.cup-fill.empty{height:0}
-@keyframes tank-tip{0%,12%,100%{transform:rotate(0)}22%,62%{transform:rotate(13deg)}75%{transform:rotate(0)}}
-@keyframes pour-stream{0%,18%,78%,100%{height:0;opacity:0}25%,65%{height:75px;opacity:1}72%{height:0;opacity:0}}
-@keyframes fill-cup{0%,20%{height:0}65%{height:68%}78%,100%{height:0}}
+.cup-fill.empty{height:0!important}
+.cup-fill{height:100%}
+.cup.drinking{animation:cup-sip .55s ease}
+@keyframes tank-tip{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+@keyframes cup-sip{0%,100%{transform:rotate(0)}50%{transform:rotate(-12deg) translateY(5px)}}
 @media(max-width:600px){.koolaid-bar{padding:42px 7%}.pour-scene{gap:45px}.dispenser{width:105px;height:130px}.stream{left:calc(50% - 10px)}}
 
 @media(max-width:600px){h1{letter-spacing:-5px}.stamp{right:8%;top:15%;font-size:10px}.hero{min-height:75vh;padding-top:130px}section{padding:70px 7%}.files{grid-template-columns:1fr}.file{min-height:195px}.video-section{padding:75px 7%}.video-top,.video-caption{font-size:8px}}
@@ -109,10 +112,11 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <button class="flavor" type="button" data-flavor="LEMON-LIME" data-color="linear-gradient(90deg,#7baf27,#c8df51)">LEMON-LIME</button>
 <button class="flavor" type="button" data-flavor="TROPICAL PUNCH" data-color="linear-gradient(90deg,#df6a18,#f3b33e)">TROPICAL PUNCH</button>
 </div>
-<div class="pour-scene" aria-label="Kool-Aid tank beside a full cup">
+<div class="pour-scene" id="pourScene" aria-label="Kool-Aid tank beside a full cup">
 <div class="dispenser"></div><div class="stream"></div><div class="cup"><div class="cup-fill"></div><span class="cup-label">FRUIT<br>PUNCH</span></div>
 </div>
 <button class="drink-control" id="drinkButton" type="button">TAP TO DRINK ↓</button>
+<button class="drink-control" id="pourButton" type="button" style="margin-top:8px;background:#6b9fc3">POUR MORE KOOLAID ↻</button>
 </section>
 <section class="porridge-section">
 <div class="section-label">BREAKFAST DIVISION / FILE 002</div>
@@ -169,24 +173,43 @@ function compliment(){document.getElementById("compliment").textContent=complime
 const flavorButtons=document.querySelectorAll(".flavor");
 const cupFill=document.querySelector(".cup-fill");
 const cupLabel=document.querySelector(".cup-label");
+const cup=document.querySelector(".cup");
 const drinkButton=document.getElementById("drinkButton");
+const pourButton=document.getElementById("pourButton");
+const pourScene=document.getElementById("pourScene");
 let cupIsFull=true;
+function refillCup(){
+  cupFill.classList.remove("empty");
+  cupIsFull=true;
+  drinkButton.textContent="TAP TO DRINK ↓";
+}
 flavorButtons.forEach(button=>{
   button.addEventListener("click",()=>{
     flavorButtons.forEach(item=>item.classList.remove("active"));
     button.classList.add("active");
-    document.querySelector(".cup").style.setProperty("--drink",button.dataset.color);
     cupFill.style.background=button.dataset.color;
-    cupLabel.innerHTML=button.dataset.flavor.replace(" ","<br>");
-    cupFill.classList.remove("empty");
-    cupIsFull=true;
-    drinkButton.textContent="TAP TO DRINK ↓";
+    cupLabel.textContent=button.dataset.flavor;
+    refillCup();
   });
 });
 drinkButton.addEventListener("click",()=>{
-  cupIsFull=!cupIsFull;
-  cupFill.classList.toggle("empty",!cupIsFull);
-  drinkButton.textContent=cupIsFull?"TAP TO DRINK ↓":"REFILL CUP ↻";
+  if(!cupIsFull){
+    drinkButton.textContent="CUP IS EMPTY · POUR MORE";
+    return;
+  }
+  cup.classList.remove("drinking");
+  void cup.offsetWidth;
+  cup.classList.add("drinking");
+  cupFill.classList.add("empty");
+  cupIsFull=false;
+  drinkButton.textContent="YOU DRANK IT ALL 😭";
+});
+pourButton.addEventListener("click",()=>{
+  pourScene.classList.remove("pouring");
+  void pourScene.offsetWidth;
+  pourScene.classList.add("pouring");
+  refillCup();
+  window.setTimeout(()=>pourScene.classList.remove("pouring"),1200);
 });
 </script>
 </body>
