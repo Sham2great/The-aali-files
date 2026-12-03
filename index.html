@@ -52,11 +52,41 @@ button:hover{background:#477da4;transform:scale(1.04)}
 .video-caption{border-top:1px solid #d5e7f5}
 .video-note{margin-top:35px;color:#6489a5;font:italic 17px 'Playfair Display',serif}
 footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spacing:2px;color:#7798b1}
+
+/* AALI KOOLAID */
+.koolaid-bar{padding:48px 9% 55px;background:#d9ecfc;border-bottom:1px solid #c4dff4;overflow:hidden}
+.koolaid-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.koolaid-head h2{font-size:clamp(32px,5vw,54px);margin:8px 0 0}
+.koolaid-head p{font:11px 'DM Mono',monospace;letter-spacing:1px;color:#6489a5}
+.flavors{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}
+.flavor{border:1px solid #a9cbe5;background:#f9fcff;color:#315d7c;padding:9px 13px;border-radius:99px;font:10px 'DM Mono',monospace;letter-spacing:.5px}
+.flavor.punch{background:#9f2438;color:#fff;border-color:#9f2438}
+.pour-scene{height:210px;position:relative;margin-top:30px;display:flex;align-items:flex-end;justify-content:center;gap:65px;overflow:hidden}
+.dispenser{width:125px;height:145px;border:4px solid #315d7c;border-radius:12px 12px 18px 18px;background:linear-gradient(to top,#b72d45 0 73%,#f9fcff 73%);position:relative;transform-origin:bottom right;animation:tank-tip 4s ease-in-out infinite;box-shadow:8px 8px 0 #a9cbe5}
+.dispenser:before{content:'AALI PUNCH';position:absolute;inset:12px 8px auto;text-align:center;color:#fff;font:700 13px 'DM Mono',monospace;letter-spacing:1px}
+.dispenser:after{content:'';position:absolute;right:-19px;bottom:24px;width:18px;height:9px;background:#315d7c;border-radius:0 5px 5px 0}
+.stream{position:absolute;width:9px;height:0;background:#c92e49;left:calc(50% - 12px);bottom:78px;border-radius:99px;animation:pour-stream 4s ease-in-out infinite;transform-origin:top}
+.cup{width:75px;height:95px;border:4px solid #315d7c;border-top:0;border-radius:5px 5px 17px 17px;position:relative;overflow:hidden;box-shadow:5px 5px 0 #a9cbe5}
+.cup:before{content:'';position:absolute;top:0;left:-5px;width:77px;height:7px;border:4px solid #315d7c;border-radius:50%}
+.cup-fill{position:absolute;bottom:0;left:0;right:0;height:0;background:linear-gradient(90deg,#a91f3a,#e94c59);animation:fill-cup 4s ease-in-out infinite}
+.cup-label{position:absolute;z-index:2;top:36px;left:0;right:0;text-align:center;color:#315d7c;font:9px 'DM Mono',monospace;letter-spacing:1px}
+@keyframes tank-tip{0%,12%,100%{transform:rotate(0)}22%,62%{transform:rotate(13deg)}75%{transform:rotate(0)}}
+@keyframes pour-stream{0%,18%,78%,100%{height:0;opacity:0}25%,65%{height:75px;opacity:1}72%{height:0;opacity:0}}
+@keyframes fill-cup{0%,20%{height:0}65%{height:68%}78%,100%{height:0}}
+@media(max-width:600px){.koolaid-bar{padding:42px 7%}.pour-scene{gap:45px}.dispenser{width:105px;height:130px}.stream{left:calc(50% - 10px)}}
+
 @media(max-width:600px){h1{letter-spacing:-5px}.stamp{right:8%;top:15%;font-size:10px}.hero{min-height:75vh;padding-top:130px}section{padding:70px 7%}.files{grid-template-columns:1fr}.file{min-height:195px}.video-section{padding:75px 7%}.video-top,.video-caption{font-size:8px}}
 </style>
 </head>
 <body>
 <nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
+<section class="koolaid-bar">
+<div class="koolaid-head"><div><div class="section-label">BONUS FILE / REFRESHMENTS DIVISION</div><h2>Aali <em>Koolaid.</em></h2></div><p>MADE WITH 100% UNNECESSARY GREATNESS</p></div>
+<div class="flavors"><span class="flavor punch">FRUIT PUNCH</span><span class="flavor">GRAPE</span><span class="flavor">CHERRY</span><span class="flavor">BLUE RASPBERRY</span><span class="flavor">LEMON-LIME</span><span class="flavor">TROPICAL PUNCH</span></div>
+<div class="pour-scene" aria-label="Animated tank pouring fruit punch Kool-Aid into a cup">
+<div class="dispenser"></div><div class="stream"></div><div class="cup"><div class="cup-fill"></div><span class="cup-label">AALI<br>PUNCH</span></div>
+</div>
+</section>
 <header class="hero">
 <div class="tag">AN UNOFFICIAL INVESTIGATION — EST. 2026</div>
 <h1>THE<br><em>AALI</em><br>FILES.</h1>
