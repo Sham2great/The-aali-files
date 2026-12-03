@@ -62,7 +62,7 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .flavor{border:1px solid #a9cbe5;background:#f9fcff;color:#315d7c;padding:9px 13px;border-radius:99px;font:10px 'DM Mono',monospace;letter-spacing:.5px;cursor:pointer;margin:0;transition:.2s}
 .flavor:hover,.flavor.active{background:#315d7c;color:#fff;border-color:#315d7c;transform:translateY(-2px)}
 .pour-scene{height:210px;position:relative;margin-top:30px;display:flex;align-items:flex-end;justify-content:center;gap:65px;overflow:hidden}
-.dispenser{width:125px;height:145px;border:4px solid #315d7c;border-radius:12px 12px 18px 18px;background:linear-gradient(to top,#b72d45 0 73%,#f9fcff 73%);position:relative;box-shadow:8px 8px 0 #a9cbe5;flex:none}
+.dispenser{width:125px;height:145px;border:4px solid #315d7c;border-radius:12px 12px 18px 18px;background:linear-gradient(to top,var(--jar-color,#b72d45) 0 73%,#f9fcff 73%);position:relative;box-shadow:8px 8px 0 #a9cbe5;flex:none}
 .dispenser:before{content:'AALI PUNCH';position:absolute;inset:12px 8px auto;text-align:center;color:#fff;font:700 13px 'DM Mono',monospace;letter-spacing:1px}
 .dispenser:after{content:'';position:absolute;right:-19px;bottom:24px;width:18px;height:9px;background:#315d7c;border-radius:0 5px 5px 0}
 .stream{position:absolute;width:9px;height:0;background:#c92e49;left:calc(50% + 17px);bottom:77px;border-radius:99px;opacity:0;transition:height .35s ease,opacity .2s ease;z-index:3}
@@ -105,12 +105,12 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <section class="koolaid-bar">
 <div class="koolaid-head"><div><div class="section-label">BONUS FILE / REFRESHMENTS DIVISION</div><h2>Aali <em>Koolaid.</em></h2></div><p>MADE WITH 100% UNNECESSARY GREATNESS</p></div>
 <div class="flavors" aria-label="Choose a Kool-Aid flavor">
-<button class="flavor active" type="button" data-flavor="FRUIT PUNCH" data-color="linear-gradient(90deg,#a91f3a,#e94c59)">FRUIT PUNCH</button>
-<button class="flavor" type="button" data-flavor="GRAPE" data-color="linear-gradient(90deg,#542080,#9860c9)">GRAPE</button>
-<button class="flavor" type="button" data-flavor="CHERRY" data-color="linear-gradient(90deg,#a90024,#ed4260)">CHERRY</button>
-<button class="flavor" type="button" data-flavor="BLUE RASPBERRY" data-color="linear-gradient(90deg,#0878bd,#48c4f4)">BLUE RASPBERRY</button>
-<button class="flavor" type="button" data-flavor="LEMON-LIME" data-color="linear-gradient(90deg,#7baf27,#c8df51)">LEMON-LIME</button>
-<button class="flavor" type="button" data-flavor="TROPICAL PUNCH" data-color="linear-gradient(90deg,#df6a18,#f3b33e)">TROPICAL PUNCH</button>
+<button class="flavor active" type="button" data-flavor="FRUIT PUNCH" data-color="linear-gradient(90deg,#a91f3a,#e94c59)" data-jar="#c92e49">FRUIT PUNCH</button>
+<button class="flavor" type="button" data-flavor="GRAPE" data-color="linear-gradient(90deg,#542080,#9860c9)" data-jar="#7136a5">GRAPE</button>
+<button class="flavor" type="button" data-flavor="CHERRY" data-color="linear-gradient(90deg,#a90024,#ed4260)" data-jar="#df1745">CHERRY</button>
+<button class="flavor" type="button" data-flavor="BLUE RASPBERRY" data-color="linear-gradient(90deg,#0878bd,#48c4f4)" data-jar="#168ed0">BLUE RASPBERRY</button>
+<button class="flavor" type="button" data-flavor="LEMON-LIME" data-color="linear-gradient(90deg,#7baf27,#c8df51)" data-jar="#a8c936">LEMON-LIME</button>
+<button class="flavor" type="button" data-flavor="TROPICAL PUNCH" data-color="linear-gradient(90deg,#df6a18,#f3b33e)" data-jar="#ed8a24">TROPICAL PUNCH</button>
 </div>
 <div class="pour-scene" id="pourScene" aria-label="Kool-Aid tank beside a full cup">
 <div class="dispenser"></div><div class="stream"></div><div class="cup"><div class="cup-fill"></div><span class="cup-label">FRUIT<br>PUNCH</span></div>
@@ -174,6 +174,8 @@ const flavorButtons=document.querySelectorAll(".flavor");
 const cupFill=document.querySelector(".cup-fill");
 const cupLabel=document.querySelector(".cup-label");
 const cup=document.querySelector(".cup");
+const dispenser=document.querySelector(".dispenser");
+const stream=document.querySelector(".stream");
 const drinkButton=document.getElementById("drinkButton");
 const pourButton=document.getElementById("pourButton");
 const pourScene=document.getElementById("pourScene");
@@ -188,6 +190,8 @@ flavorButtons.forEach(button=>{
     flavorButtons.forEach(item=>item.classList.remove("active"));
     button.classList.add("active");
     cupFill.style.background=button.dataset.color;
+    dispenser.style.setProperty("--jar-color",button.dataset.jar);
+    stream.style.background=button.dataset.jar;
     cupLabel.textContent=button.dataset.flavor;
     refillCup();
   });
