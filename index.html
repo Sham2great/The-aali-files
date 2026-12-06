@@ -225,6 +225,15 @@ section:not(.hero){animation:section-arrive .7s ease both}
 @media(max-width:600px){.arcade{padding:18px}.arcade-field{height:250px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 
+
+/* AALI'S PHOTO WALL */
+.wall-frame{position:absolute;z-index:3;left:50%;top:8%;width:164px;padding:9px 9px 25px;background:#fffdf8;border:1px solid #d7e7f2;box-shadow:0 9px 24px #071c2d88,5px 6px 0 #b9d9f1;transform:translateX(-50%) rotate(-2deg);transition:transform .35s,box-shadow .35s}
+.wall-frame:hover{transform:translateX(-50%) rotate(1deg) scale(1.05);box-shadow:0 14px 34px #071c2dcc,5px 6px 0 #b9d9f1}
+.wall-frame img{display:block;width:100%;height:190px;object-fit:cover;object-position:center 24%;background:#c5e2f8}
+.wall-frame figcaption{padding-top:10px;text-align:center;color:#315d7c;font:9px 'DM Mono',monospace;letter-spacing:1.5px}
+.wall-frame:before{content:"";position:absolute;top:-11px;left:calc(50% - 27px);width:54px;height:18px;background:#fff4c8bb;transform:rotate(-4deg)}
+@media(max-width:650px){.wall-frame{top:9%;width:132px;padding:7px 7px 20px}.wall-frame img{height:145px}.polaroid{top:43%;left:5%}.note-card{top:42%;right:4%}.charm{top:5%}}
+
 </style>
 </head>
 <body>
@@ -270,6 +279,7 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="universe-head"><div class="section-label">A LITTLE PLACE ON THE INTERNET / 001</div><h2>Aali's little <em>universe.</em></h2><p>Not everything here is meant to be opened. Obviously, that won't stop you.</p></div>
 <div class="room" id="aali-room">
 <div class="room-stars"></div><div class="room-label">AALI'S ROOM <span>DO NOT DISTURB (YOU CAN DISTURB)</span></div>
+<figure class="wall-frame"><img src="aali-childhood.jpg" alt="Aali as a little girl"><figcaption>THE ORIGINAL MAIN CHARACTER</figcaption></figure>
 <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
 <div class="room-center"><div class="center-spark">✳</div><strong>AALI</strong><small>THE MAIN CHARACTER</small></div>
 <button class="artifact polaroid" data-artifact="photo" type="button"><span class="photo-surface">✿</span><b>PHOTO<br>WALL</b><small>something worth keeping</small></button>
