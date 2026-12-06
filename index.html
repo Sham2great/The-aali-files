@@ -131,11 +131,43 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .scan-button{margin-top:18px}
 @media(max-width:600px){.aali-os{padding:58px 7%}.os-body{grid-template-columns:78px 1fr;min-height:330px}.os-dock{padding:12px 5px}.os-app{font-size:8px;padding:10px 2px}.os-app span{font-size:20px}.os-window{padding:18px 14px}.os-topbar{font-size:8px}}
 
+
+.food-hall{padding:0;background:#eaf5ff}
+.food-hall-heading{padding:62px 9% 28px;background:#eaf5ff}
+.food-hall-heading h2{margin:0 0 10px;font-size:clamp(38px,6vw,64px)}
+.food-hall-heading p{font-size:13px;color:#6489a5;line-height:1.7}
+.food-hall .koolaid-bar,.food-hall .porridge-section{padding-left:9%;padding-right:9%}
+.aali-os{display:block!important;visibility:visible!important;position:relative;z-index:1}
+@media(max-width:600px){.food-hall-heading{padding:45px 7% 20px}}
+
 </style>
 </head>
 <body>
 <nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
-<section class="koolaid-bar">
+<section class="aali-os">
+  <div class="section-label">DIGITAL DIVISION / INTERACTIVE TERMINAL</div>
+  <h2>Welcome to <em>Aali OS.</em></h2>
+  <div class="os-shell">
+    <div class="os-topbar"><span>AALI_OS v1.0</span><span>USER: AUTHORIZED INVESTIGATOR</span></div>
+    <div class="os-body">
+      <div class="os-dock" aria-label="Aali OS apps">
+        <button class="os-app active" type="button" data-os-app="profile"><span>▣</span>PROFILE</button>
+        <button class="os-app" type="button" data-os-app="files"><span>▤</span>FILES</button>
+        <button class="os-app" type="button" data-os-app="scanner"><span>◎</span>SCANNER</button>
+      </div>
+      <div class="os-window" aria-live="polite">
+        <small id="os-kicker">SYSTEM DASHBOARD / 001</small>
+        <h3 id="os-title">Aali.exe is running.</h3>
+        <p id="os-copy">Welcome to the unofficial Aali operating system. Select an app on the left to access the highly classified information stored here.</p>
+        <div class="os-status" id="os-status">SYSTEM STATUS: OPERATIONAL · GREATNESS LEVEL: UNREASONABLE</div>
+        <div id="os-extra"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="food-hall">
+<div class="food-hall-heading"><div class="section-label">THE AALI CAFETERIA / FOOD & REFRESHMENTS</div><h2>Food <em>department.</em></h2><p>Official refreshments, questionable portion control and absolutely no nutritional accreditation.</p></div>
+<div class="koolaid-bar">
 <div class="koolaid-head"><div><div class="section-label">BONUS FILE / REFRESHMENTS DIVISION</div><h2>Aali <em>Koolaid.</em></h2></div><p>MADE WITH 100% UNNECESSARY GREATNESS</p></div>
 <div class="flavors" aria-label="Choose a Kool-Aid flavor">
 <button class="flavor active" type="button" data-flavor="FRUIT PUNCH" data-color="linear-gradient(90deg,#a91f3a,#e94c59)" data-jar="#c92e49">FRUIT PUNCH</button>
@@ -150,12 +182,13 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 </div>
 <button class="drink-control" id="drinkButton" type="button">TAP TO DRINK ↓</button>
 <button class="drink-control" id="pourButton" type="button" style="margin-top:8px;background:#6b9fc3">POUR MORE KOOLAID ↻</button>
-</section>
-<section class="porridge-section">
+</div>
+<div class="porridge-section">
 <div class="section-label">BREAKFAST DIVISION / FILE 002</div>
 <div class="porridge-layout">
 <div><h2>Rice <em>Porridge.</em></h2><p>For those who prefer their refreshments warm, creamy and suspiciously elite.</p><span class="porridge-tag">AALI'S MORNING SPECIAL · 100% CERTIFIED</span></div>
 <div class="porridge-bowl" aria-label="Illustration of a bowl of rice porridge"><div class="bowl-rim"></div><div class="porridge-fill"></div><span>RICE<br>PORRIDGE</span><i class="steam steam-one"></i><i class="steam steam-two"></i></div>
+</div>
 </div>
 </section>
 <header class="hero">
@@ -202,27 +235,7 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 </section>
 
 
-<section class="aali-os">
-  <div class="section-label">DIGITAL DIVISION / INTERACTIVE TERMINAL</div>
-  <h2>Welcome to <em>Aali OS.</em></h2>
-  <div class="os-shell">
-    <div class="os-topbar"><span>AALI_OS v1.0</span><span>USER: AUTHORIZED INVESTIGATOR</span></div>
-    <div class="os-body">
-      <div class="os-dock" aria-label="Aali OS apps">
-        <button class="os-app active" type="button" data-os-app="profile"><span>▣</span>PROFILE</button>
-        <button class="os-app" type="button" data-os-app="files"><span>▤</span>FILES</button>
-        <button class="os-app" type="button" data-os-app="scanner"><span>◎</span>SCANNER</button>
-      </div>
-      <div class="os-window" aria-live="polite">
-        <small id="os-kicker">SYSTEM DASHBOARD / 001</small>
-        <h3 id="os-title">Aali.exe is running.</h3>
-        <p id="os-copy">Welcome to the unofficial Aali operating system. Select an app on the left to access the highly classified information stored here.</p>
-        <div class="os-status" id="os-status">SYSTEM STATUS: OPERATIONAL · GREATNESS LEVEL: UNREASONABLE</div>
-        <div id="os-extra"></div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section class="intro">
 <div class="section-label">01 / CASE INTRODUCTION</div>
