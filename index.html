@@ -377,6 +377,32 @@ section:not(.hero){animation:section-arrive .7s ease both}
 .apartment-room.lights-off{filter:brightness(.62) saturate(.85)}.apartment-room.lights-off:after{background:repeating-linear-gradient(0deg,transparent 0 46px,#5f3c3428 47px 49px),repeating-linear-gradient(90deg,transparent 0 150px,#5f3c3422 151px 153px),linear-gradient(180deg,#765d6c,#453b51)}.apartment-room.lights-off .apt-sunlight{opacity:.12}.apartment-room.lights-off .apt-floor-lamp i{background:#ffe7ad;filter:drop-shadow(0 0 28px #ffdfa2)}
 @media(max-width:760px){.apartment-room .aali-walker{width:61px;height:118px}.apt-cat{scale:.78;transform-origin:bottom left;left:49%}.apt-fridge-open{left:2%;top:48%;width:125px;font-size:9px}.apt-interaction-bar>span:first-child{flex-basis:100%}.apt-interaction-bar button{font-size:8px;padding:8px}}
 
+/* clearer apartment zoning and furniture alignment */
+.apartment-room{background:linear-gradient(#b8d9ed 0 66%,#a9c9d8 66% 68%,#b88f75 68% 100%)}
+.apt-zone-label{position:absolute;z-index:6;bottom:8px;padding:5px 8px;border:1px solid #f7e7ddaa;background:#fff4e8c9;color:#806576;font:7px 'DM Mono',monospace;letter-spacing:1.2px;pointer-events:none;box-shadow:0 2px 5px #5d455022}
+.zone-kitchen{left:3%;bottom:7%}.zone-living{left:43%;bottom:7%}.zone-bedroom{right:2%;bottom:7%}
+.apt-zone-divider{position:absolute;z-index:2;top:34%;bottom:0;width:2px;background:repeating-linear-gradient(to bottom,#f8e9dfaa 0 9px,transparent 9px 17px);opacity:.8;pointer-events:none}
+.divider-kitchen{left:29%}.divider-bedroom{right:27%}
+.apt-kitchen{left:1.5%;width:26%;top:35%;height:39%}
+.apt-bedroom{right:1%;width:25%;top:35%;height:64%}
+.apt-living{left:29%;right:26%;top:49%;bottom:0}
+.apt-window{left:39%;top:7%;width:220px;height:185px}
+.apt-wall-shelf{left:5%;top:13%;width:135px}
+.apt-frame{left:32%;top:34%}
+.apt-frame.frame-two{left:22%;top:39%}
+.apt-plantsmall{left:28%;bottom:12%}
+.apt-speaker{left:34%;bottom:13%}
+@media(max-width:760px){
+ .apt-zone-label{font-size:5px;letter-spacing:.4px;padding:4px 5px}
+ .zone-kitchen{left:1%;bottom:5%}.zone-living{left:42%;bottom:5%}.zone-bedroom{right:1%;bottom:5%}
+ .divider-kitchen{left:30%}.divider-bedroom{right:25%}
+ .apt-kitchen{left:0;width:30%}.apt-bedroom{right:0;width:26%}
+ .apt-living{left:29%;right:25%}
+ .apt-window{left:35%;width:145px;height:130px}
+ .apt-wall-shelf{left:3%;width:95px}
+ .apt-frame{left:31%;top:34%;transform:scale(.8) rotate(-4deg);transform-origin:top left}
+ .apt-frame.frame-two{left:20%;top:39%}
+}
 </style>
 </head>
 <body>
@@ -459,6 +485,7 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="apt-kitchen"><div class="apt-upper-cabinets"><i></i><i></i><i></i></div><div class="apt-counter"><span class="apt-backsplash"></span><span class="apt-sink"></span><span class="apt-faucet"></span><span class="apt-kettle">♨</span><span class="apt-mug">☕</span><span class="apt-fruit">🍊</span></div><div class="apt-lower-cabinets"><i></i><i></i><i></i></div><div class="apt-fridge"><span>✦</span><span>♡</span><span>🧲</span><small>GOOD<br>THINGS</small></div><div class="apt-runner"></div></div>
 <div class="apt-living"><div class="apt-floor-lamp"><i></i><b></b><span></span></div><div class="apt-sofa"><span class="sofa-arm"></span><span class="sofa-back"></span><span class="sofa-seat"></span><i class="pillow pillow-one">✿</i><i class="pillow pillow-two"></i><span class="sofa-leg leg-one"></span><span class="sofa-leg leg-two"></span></div><div class="apt-side-table"><i>◷</i><b>☕</b><span></span></div><div class="apt-coffee-table"><span class="table-top"></span><span class="table-leg"></span><span class="table-leg second"></span><i class="apt-magazine">HOME<br>NOTES</i><b class="apt-candle"><i></i></b><span class="apt-remote">▰</span></div><div class="apt-rug"><span></span></div><div class="apt-tv-unit"><div class="apt-tv"><span>NOW PLAYING</span><b>✦</b><small>nothing in particular</small></div><div class="apt-console"><i></i><i></i><i></i></div></div><div class="apt-plant plant-large"><span class="leaf l1"></span><span class="leaf l2"></span><span class="leaf l3"></span><span class="leaf l4"></span><b></b></div></div>
 <div class="apt-bedroom"><div class="apt-bed"><div class="bed-head"></div><div class="bed-mattress"></div><div class="bed-duvet"></div><i class="bed-pillow"></i><span class="bed-throw"></span></div><div class="apt-nightstand"><i>◷</i><b>☾</b></div><div class="apt-desk"><div class="desk-top"><span class="desk-laptop"><i></i></span><span class="desk-cup">☕</span><span class="desk-book">NOTES</span><span class="desk-plant">🌱</span></div><i class="desk-leg"></i><i class="desk-leg leg-right"></i></div><div class="apt-desk-chair"><span></span><i></i></div><div class="apt-bookshelf"><span>▥</span><span>▤</span><span>▥</span><b>♡</b></div></div>
+<div class="apt-zone-label zone-kitchen">01 · KITCHEN</div><div class="apt-zone-label zone-living">02 · LIVING</div><div class="apt-zone-label zone-bedroom">03 · BEDROOM</div><div class="apt-zone-divider divider-kitchen"></div><div class="apt-zone-divider divider-bedroom"></div>
 <div class="apt-plantsmall">🪴</div><div class="apt-speaker">♫</div>
 <div class="aali-walker" id="aali-walker" aria-label="Animated illustrated Aali moving around her apartment"><span class="speech" id="aali-speech">hmm...</span>
 <svg viewBox="0 0 100 176" aria-hidden="true"><defs>
