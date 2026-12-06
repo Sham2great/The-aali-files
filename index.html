@@ -552,6 +552,82 @@ section:not(.hero){animation:section-arrive .7s ease both}
  .apt-zone-label{font-size:5px;padding:4px 5px;letter-spacing:.45px}
 }
 
+
+/* COMPLETE HOME PASS: storage, bathroom, responsive details and interaction states */
+.apt-wardrobe,.apt-dresser{position:absolute;z-index:6;display:block;margin:0;padding:0;border:0;cursor:pointer;background:none;color:inherit;font:inherit;box-shadow:none;transition:filter .2s,transform .2s}
+.apt-wardrobe{left:4%;top:56%;width:46%;height:19%;min-height:62px;background:linear-gradient(90deg,#98705f,#c29a82 48%,#8e685b);border:4px solid #f2e0d8;box-shadow:3px 6px 0 #77574e,inset 0 0 0 2px #d7b9a8;border-radius:3px}
+.apt-wardrobe:hover,.apt-dresser:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.wardrobe-top{position:absolute;left:-5px;right:-5px;top:-8px;height:8px;background:#dfc2ad;border:2px solid #f5e7df}
+.wardrobe-door{position:absolute;top:3px;bottom:14px;width:48%;background:linear-gradient(90deg,#c7a18a,#e0c0a8 48%,#b88d78);border:2px solid #f0ddd2;box-shadow:inset 0 0 0 1px #9b7768;transition:transform .35s ease}
+.wardrobe-door.door-left{left:2px}.wardrobe-door.door-right{right:2px}
+.wardrobe-door i{position:absolute;right:5px;top:48%;width:4px;height:4px;border-radius:50%;background:#74544d;box-shadow:0 0 0 2px #e9d5c7}
+.wardrobe-door b{position:absolute;left:8px;right:8px;top:8px;height:5px;border-top:1px solid #9c7767;border-bottom:1px solid #9c7767;opacity:.45}
+.apt-wardrobe small,.apt-dresser small{position:absolute;bottom:2px;left:0;right:0;text-align:center;color:#fff2e9;font:5px 'DM Mono',monospace;letter-spacing:1px}
+.apt-wardrobe.open .door-left{transform:perspective(90px) rotateY(-34deg);transform-origin:left center}
+.apt-wardrobe.open .door-right{transform:perspective(90px) rotateY(34deg);transform-origin:right center}
+.apt-dresser{right:4%;top:56%;width:43%;height:15%;background:linear-gradient(90deg,#9b7564,#c39a83);border:4px solid #f2e0d8;box-shadow:3px 6px 0 #77574e,inset 0 0 0 2px #d7b9a8}
+.dresser-top{position:absolute;left:-5px;right:-5px;top:-8px;height:8px;background:#e3c7b5;border:2px solid #f5e7df}
+.apt-dresser i{position:relative;display:block;width:82%;height:13px;margin:3px auto;background:linear-gradient(90deg,#d7b29b,#ecd3c1 48%,#c39b85);border:2px solid #f1dfd5;box-shadow:inset 0 0 0 1px #a77d6e}
+.apt-dresser i:after{content:"";position:absolute;left:46%;top:3px;width:8px;height:3px;border-radius:3px;background:#8a6a60}
+.apt-laundry-basket{position:absolute;z-index:5;left:52%;bottom:20%;width:30px;height:31px;background:repeating-linear-gradient(90deg,#b58c91 0 5px,#e0b8bd 6px 9px);border:3px solid #f3e4dc;border-top:5px solid #f3e4dc;clip-path:polygon(5% 0,95% 0,82% 100%,18% 100%);color:#fff}
+.apt-laundry-basket span{position:absolute;top:-9px;left:3px;width:20px;height:9px;border-radius:50%;background:#f1d9d7}
+.apt-laundry-basket i{position:absolute;top:-7px;left:9px;width:13px;height:11px;background:#d8c8d5;border-radius:50%}
+.apt-laundry-basket b{position:absolute;bottom:5px;font:4px 'DM Mono',monospace;color:#fff}
+.apt-drawer-inventory{display:none;position:absolute;z-index:40;right:3%;top:48%;width:min(230px,45%);padding:17px 14px 14px;background:#fff8ee;border:2px solid #c9a9ad;box-shadow:6px 8px 0 #75566566;color:#76546a;flex-direction:column;gap:10px;font:10px 'DM Sans',sans-serif}
+.apt-drawer-inventory.show{display:flex;animation:fridge-pop .25s ease-out}
+.apt-drawer-inventory>b{font:8px 'DM Mono',monospace;letter-spacing:1px;border-bottom:1px solid #e3cbd0;padding:0 20px 8px 0}
+.apt-drawer-inventory>span{padding:7px 8px;background:#f4e8e7;border-left:3px solid #c28da1}
+.apt-drawer-inventory small{font-size:8px;color:#a48691}
+.apt-panel-close{position:absolute;right:5px;top:4px;margin:0;padding:0 5px!important;border:0!important;background:transparent!important;color:#76546a!important;font-size:20px!important;line-height:1!important}
+.apt-bathroom{display:none;position:absolute;z-index:45;left:50%;top:50%;width:min(570px,92%);height:min(460px,78%);transform:translate(-50%,-50%);padding:14px;background:#f8eee9;border:5px solid #fff8f0;box-shadow:0 0 0 999px #332b3b88,0 18px 45px #49374788;color:#76546a}
+.apt-bathroom.show{display:block;animation:bathroom-enter .28s ease-out}
+@keyframes bathroom-enter{from{opacity:0;translate:0 12px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+.bathroom-topline,.bathroom-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font:8px 'DM Mono',monospace;letter-spacing:1px;color:#8f6f80}
+.bathroom-topline button{margin:0;padding:1px 7px;background:#ead7d8;color:#76546a;font:20px 'DM Sans',sans-serif}
+.bathroom-scene{position:relative;height:calc(100% - 43px);margin:10px 0;border:3px solid #e8d6ce;overflow:hidden;background:linear-gradient(180deg,#d9e9e8 0 72%,#c2a39a 72%),repeating-linear-gradient(0deg,transparent 0 35px,#ffffff55 36px 38px),repeating-linear-gradient(90deg,transparent 0 35px,#ffffff55 36px 38px)}
+.bathroom-mirror{position:absolute;left:11%;top:9%;width:23%;height:39%;border:7px solid #f8eee5;border-radius:48% 48% 5px 5px;background:linear-gradient(135deg,#c7e2e7,#f8f6ed 48%,#a9c8d1);box-shadow:0 4px 0 #a77c80}
+.bathroom-mirror i{position:absolute;inset:12%;border:1px solid #fff;opacity:.7}.bathroom-mirror b{position:absolute;left:50%;top:0;bottom:0;width:2px;background:#fff9}
+.bathroom-mirror small{position:absolute;left:0;right:0;bottom:-20px;text-align:center;color:#8f6f80;font:6px 'DM Mono',monospace}
+.bathroom-shelf{position:absolute;left:8%;top:53%;width:30%;height:8px;background:#a57d6c;box-shadow:0 4px 0 #806054}
+.bathroom-shelf span{position:absolute;bottom:7px;width:13px;height:22px;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,#d4a3b1,#f3d9d7);border:2px solid #fff1e8}
+.bathroom-shelf span:nth-child(1){left:12%}.bathroom-shelf span:nth-child(2){left:42%;height:17px;background:linear-gradient(90deg,#d5d7c0,#f4efda)}.bathroom-shelf span:nth-child(3){left:72%;height:25px;background:linear-gradient(90deg,#a9c5d1,#e4eff0)}
+.bathroom-shelf i{position:absolute;right:-23px;bottom:0;width:22px;height:8px;border-radius:50%;background:#9fb4b0}
+.bathroom-shower{position:absolute;right:8%;top:7%;width:35%;height:58%;border:5px solid #f8eee5;background:linear-gradient(135deg,#b7d6df77,#e9f4ef99);box-shadow:inset 0 0 0 2px #a8c6c5}
+.bathroom-shower:before{content:"";position:absolute;left:50%;top:-10px;width:45px;height:7px;border:3px solid #8fa9a9;border-bottom:0;border-radius:20px 20px 0 0;transform:translateX(-50%)}
+.bathroom-shower i{position:absolute;left:50%;top:3px;width:28px;height:7px;border-radius:50%;background:#8da8aa}
+.bathroom-shower b{position:absolute;left:50%;top:16px;width:4px;height:38px;background:repeating-linear-gradient(180deg,#9ec7d1 0 4px,transparent 5px 9px);box-shadow:-13px 8px #a8d0d6,13px 8px #a8d0d6}
+.bathroom-shower span{position:absolute;inset:0;background:linear-gradient(90deg,transparent 48%,#fff8 49% 51%,transparent 52%);opacity:.5}
+.bathroom-sink{position:absolute;left:43%;bottom:11%;width:19%;height:17px;border-radius:4px 4px 13px 13px;background:#fff9f2;border:3px solid #a9b7b1;box-shadow:0 8px 0 -3px #88675f}
+.bathroom-sink:before{content:"";position:absolute;left:38%;top:-16px;width:18px;height:18px;border:3px solid #94aaa6;border-bottom:0;border-radius:12px 12px 0 0}
+.bathroom-sink i{position:absolute;left:42%;top:3px;width:13px;height:5px;border-radius:50%;background:#9db8ba}
+.bathroom-sink b{position:absolute;left:48%;top:17px;width:4px;height:26px;background:#8c7068}
+.bathroom-sink span{position:absolute;right:-13px;top:2px;width:7px;height:7px;border-radius:50%;background:#d6a1ad}
+.bathroom-toilet{position:absolute;right:13%;bottom:8%;width:18%;height:23px;border-radius:8px 8px 12px 12px;background:#fffaf3;border:3px solid #a8b4b1}
+.bathroom-toilet:before{content:"";position:absolute;left:16%;top:-20px;width:68%;height:23px;border-radius:5px 5px 2px 2px;background:#f8f3e9;border:3px solid #a8b4b1}
+.bathroom-toilet i{position:absolute;left:20%;top:-15px;width:60%;height:10px;border-radius:4px;background:#dbe6e1}
+.bathroom-toilet b{position:absolute;left:43%;bottom:-14px;width:14%;height:14px;background:#b6aaa2}
+.bathroom-mat{position:absolute;left:38%;bottom:2%;width:27%;padding:7px 3px;border-radius:50%;background:#e9c9d0;color:#8e6877;text-align:center;font:6px 'DM Mono',monospace;letter-spacing:1px}
+.bathroom-plant{position:absolute;left:5%;bottom:5%;color:#7f9e83;font-size:27px}
+.bathroom-footer{font-size:6px}
+.apt-interaction-bar button[aria-expanded="true"]{background:#e7d1dc;border-color:#b7829b}
+@media(max-width:760px){
+ .apt-wardrobe{left:3%;top:56%;width:45%;height:18%;min-height:56px}.apt-dresser{right:3%;top:56%;width:44%;height:15%}
+ .apt-laundry-basket{left:48%;bottom:19%;scale:.8}.apt-drawer-inventory{right:2%;top:47%;width:55%;font-size:9px}
+ .apt-bathroom{width:94%;height:78%;padding:9px;border-width:4px}
+}
+@media(max-width:430px){.apt-wardrobe{top:56%;height:17%;width:44%}.apt-dresser{top:56%;height:15%;width:43%}.apt-drawer-inventory{width:65%;top:45%}.apt-bathroom{height:82%}.bathroom-mirror{height:34%}}
+@media(prefers-reduced-motion:reduce){.apt-wardrobe,.apt-dresser,.apt-bathroom.show{animation:none;transition:none}}
+
+
+/* Distinct character acting for the expanded daily routine */
+.apartment-room .aali-walker.action-bed .arm-a,.apartment-room .aali-walker.action-bed .arm-b{animation:bed-tuck .65s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+@keyframes bed-tuck{to{transform:rotate(38deg) translateY(3px)}}
+.apartment-room .aali-walker.action-read svg{animation:read-sway 1.2s ease-in-out infinite alternate}
+@keyframes read-sway{to{rotate:2deg;translate:0 -2px}}
+.apartment-room .aali-walker.action-clean .arm-a{animation:tidy-sweep .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+@keyframes tidy-sweep{to{transform:rotate(48deg) translateX(5px)}}
+.apartment-room .aali-walker.action-hair .arm-b{animation:hair-check .9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+@keyframes hair-check{to{transform:rotate(-48deg) translateY(-5px)}}
 </style>
 </head>
 <body>
@@ -633,7 +709,10 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="apt-frame frame-one"><span>take it<br>easy.</span><small>— a reminder</small></div><div class="apt-frame frame-two"><span>✿</span><small>little things</small></div>
 <div class="apt-kitchen"><div class="apt-upper-cabinets"><i></i><i></i><i></i></div><div class="apt-counter"><span class="apt-backsplash"></span><span class="apt-sink"></span><span class="apt-faucet"></span><span class="apt-kettle">♨</span><span class="apt-mug">☕</span><span class="apt-fruit">🍊</span></div><div class="apt-lower-cabinets"><i></i><i></i><i></i></div><div class="apt-fridge"><span>✦</span><span>♡</span><span>🧲</span><small>GOOD<br>THINGS</small></div><div class="apt-runner"></div></div>
 <div class="apt-living"><div class="apt-floor-lamp"><i></i><b></b><span></span></div><div class="apt-sofa"><span class="sofa-arm"></span><span class="sofa-back"></span><span class="sofa-seat"></span><i class="pillow pillow-one">✿</i><i class="pillow pillow-two"></i><span class="sofa-leg leg-one"></span><span class="sofa-leg leg-two"></span></div><div class="apt-side-table"><i>◷</i><b>☕</b><span></span></div><div class="apt-coffee-table"><span class="table-top"></span><span class="table-leg"></span><span class="table-leg second"></span><i class="apt-magazine">HOME<br>NOTES</i><b class="apt-candle"><i></i></b><span class="apt-remote">▰</span></div><div class="apt-rug"><span></span></div><div class="apt-tv-unit"><div class="apt-tv"><span>NOW PLAYING</span><b>✦</b><small>nothing in particular</small></div><div class="apt-console"><i></i><i></i><i></i></div></div><div class="apt-plant plant-large"><span class="leaf l1"></span><span class="leaf l2"></span><span class="leaf l3"></span><span class="leaf l4"></span><b></b></div></div>
-<div class="apt-bedroom"><div class="apt-bed"><div class="bed-head"></div><div class="bed-mattress"></div><div class="bed-duvet"></div><i class="bed-pillow"></i><span class="bed-throw"></span></div><div class="apt-nightstand"><i>◷</i><b>☾</b></div><div class="apt-desk"><div class="desk-top"><span class="desk-laptop"><i></i></span><span class="desk-cup">☕</span><span class="desk-book">NOTES</span><span class="desk-plant">🌱</span></div><i class="desk-leg"></i><i class="desk-leg leg-right"></i></div><div class="apt-desk-chair"><span></span><i></i></div><div class="apt-bookshelf"><span>▥</span><span>▤</span><span>▥</span><b>♡</b></div></div>
+<div class="apt-bedroom"><div class="apt-bed"><div class="bed-head"></div><div class="bed-mattress"></div><div class="bed-duvet"></div><i class="bed-pillow"></i><span class="bed-throw"></span></div><div class="apt-nightstand"><i>◷</i><b>☾</b></div><div class="apt-desk"><div class="desk-top"><span class="desk-laptop"><i></i></span><span class="desk-cup">☕</span><span class="desk-book">NOTES</span><span class="desk-plant">🌱</span></div><i class="desk-leg"></i><i class="desk-leg leg-right"></i></div><div class="apt-desk-chair"><span></span><i></i></div><div class="apt-bookshelf"><span>▥</span><span>▤</span><span>▥</span><b>♡</b></div>
+<button class="apt-wardrobe" id="apt-wardrobe" type="button" aria-expanded="false" aria-label="Open wardrobe"><span class="wardrobe-top"></span><span class="wardrobe-door door-left"><i></i><b></b></span><span class="wardrobe-door door-right"><i></i><b></b></span><small>WARDROBE</small></button>
+<button class="apt-dresser" id="apt-dresser" type="button" aria-expanded="false" aria-label="Open dresser drawers"><span class="dresser-top"></span><i></i><i></i><i></i><small>DRAWERS</small></button>
+<div class="apt-laundry-basket"><span></span><i></i><b>LAUNDRY</b></div></div>
 <div class="apt-zone-label zone-kitchen">01 · KITCHEN</div><div class="apt-zone-label zone-living">02 · LIVING</div><div class="apt-zone-label zone-bedroom">03 · BEDROOM</div><div class="apt-zone-divider divider-kitchen"></div><div class="apt-zone-divider divider-bedroom"></div>
 <div class="apt-brent-posters" aria-label="Brent Faiyaz album posters">
 <figure class="apt-brent-poster apt-wasteland"><img src="https://vulpecamusic.com/assets/img/albums/52/52859a02-4538-4e5c-b484-7d179f4c6ff6.webp" alt="Brent Faiyaz Wasteland album cover" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentElement.classList.add('poster-fallback')}"><span>WASTELAND<br><small>BRENT FAIYAZ</small></span><figcaption>WASTELAND</figcaption></figure>
@@ -688,8 +767,13 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="apartment-sign">AALI'S APARTMENT <span>EST. whenever she got bored</span></div><div class="apartment-task" id="apartment-task">AALI IS JUST WANDERING AROUND</div><div class="apt-bottom-label">✦ LIVE FEED <b>●</b> NO SCHEDULE DETECTED</div>
 <div class="apt-cat" id="apt-cat" role="button" tabindex="0" aria-label="A sleepy apartment cat"><span class="cat-tail"></span><span class="cat-body"></span><span class="cat-head"><i></i><b></b><em></em></span><span class="cat-paws"></span><small>mrrp</small></div>
 <div class="apt-fridge-open" id="apt-fridge-open"><b>FRIDGE INVENTORY</b><span>🍓 strawberries</span><span>🥛 milk</span><span>🍰 leftover cake</span><span>🧃 juice box</span><small>someone needs to go grocery shopping.</small></div>
+<div class="apt-drawer-inventory" id="apt-drawer-inventory" aria-hidden="true"><button type="button" class="apt-panel-close" id="apt-drawer-close" aria-label="Close drawers">×</button><b>DRAWER INVENTORY</b><span>✦ hair clips &amp; scrunchies</span><span>♡ lip balm &amp; hand cream</span><span>▤ chargers, receipts &amp; random things</span><small>organized enough. don't inspect too closely.</small></div>
+<div class="apt-bathroom" id="apt-bathroom" aria-hidden="true">
+<div class="bathroom-topline"><span>ROOM 04 / BATHROOM</span><button type="button" id="apt-bathroom-close" aria-label="Close bathroom">×</button></div>
+<div class="bathroom-scene"><div class="bathroom-mirror"><i></i><b></b><small>mirror check</small></div><div class="bathroom-shelf"><span></span><span></span><span></span><i></i></div><div class="bathroom-shower"><i></i><b></b><span></span></div><div class="bathroom-sink"><i></i><b></b><span></span></div><div class="bathroom-toilet"><i></i><b></b></div><div class="bathroom-mat">TAKE YOUR TIME</div><div class="bathroom-plant">✿</div></div>
+<div class="bathroom-footer"><span>EVERYTHING IN ITS PLACE</span><span>WATER RUNNING? NOT TODAY.</span></div></div>
 </div>
-<div class="apartment-caption">CURRENT ACTIVITY: <span id="apartment-caption">PROBABLY DOING SOMETHING UNIMPORTANT.</span><span class="apt-caption-right">THE LIGHTS ARE ON · THE VIBE IS UNDOCUMENTED</span></div><div class="apt-interaction-bar"><span>THE APARTMENT IS YOURS TO MESS WITH</span><button type="button" id="apt-lights">☼ Toggle lights</button><button type="button" id="apt-fridge-btn">▣ Open fridge</button><button type="button" id="apt-cat-btn">♡ Pet the cat</button><button type="button" id="apt-music-btn">♫ Play room radio</button><span id="apt-feedback">everything is peaceful. suspiciously.</span></div>
+<div class="apartment-caption">CURRENT ACTIVITY: <span id="apartment-caption">PROBABLY DOING SOMETHING UNIMPORTANT.</span><span class="apt-caption-right">THE LIGHTS ARE ON · THE VIBE IS UNDOCUMENTED</span></div><div class="apt-interaction-bar"><span>THE APARTMENT IS YOURS TO MESS WITH</span><button type="button" id="apt-lights">☼ Toggle lights</button><button type="button" id="apt-fridge-btn">▣ Open fridge</button><button type="button" id="apt-cat-btn">♡ Pet the cat</button><button type="button" id="apt-music-btn">♫ Play room radio</button><button type="button" id="apt-bathroom-btn">▣ Bathroom</button><button type="button" id="apt-wardrobe-btn">♧ Wardrobe</button><button type="button" id="apt-drawer-btn">▤ Drawers</button><span id="apt-feedback">everything is peaceful. suspiciously.</span></div>
 </section>
 
 <section class="soundtrack">
@@ -860,12 +944,18 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
  {name:"AT HER LAPTOP",say:"let me finish this",caption:"Aali is pretending to be productive.",x:85,y:64,action:"action-laptop"},
  {name:"TAKING A BREAK",say:"five more minutes",caption:"A well-earned break. Allegedly.",x:41,y:68,action:"action-rest"},
  {name:"RANDOM DANCE BREAK",say:"wait this part",caption:"The music was too good to ignore.",x:55,y:69,action:"action-dance"},
- {name:"FIXING HER PILLOWS",say:"there we go",caption:"The sofa has passed its inspection.",x:36,y:65,action:"action-rest"}
+ {name:"FIXING HER PILLOWS",say:"there we go",caption:"The sofa has passed its inspection.",x:36,y:65,action:"action-rest"},
+ {name:"MAKING HER BED",say:"let me fix this",caption:"The duvet has been straightened. Standards restored.",x:87,y:55,action:"action-bed"},
+ {name:"CHOOSING AN OUTFIT",say:"not this one",caption:"Wardrobe inspection. Several options rejected.",x:86,y:67,action:"action-hair"},
+ {name:"READING FOR A BIT",say:"just one chapter",caption:"A rare moment of peace. The book is actually open.",x:77,y:65,action:"action-read"},
+ {name:"TIDYING HER ROOM",say:"this goes here",caption:"A small reset. The floor is slowly becoming visible.",x:73,y:69,action:"action-clean"},
+ {name:"CHECKING HER HAIR",say:"wait a minute",caption:"A mirror check has interrupted the schedule.",x:91,y:61,action:"action-hair"},
+ {name:"LOOKING FOR HER CHARGER",say:"where did it go",caption:"A familiar household mystery is underway.",x:68,y:65,action:"action-clean"}
  ];
  let last=-1;
  function choose(){let n=Math.floor(Math.random()*activities.length);if(n===last)n=(n+1)%activities.length;last=n;return activities[n];}
  function walkTo(a){
-  person.classList.remove("tasking","action-phone","action-water","action-dance","action-laptop","action-snack","action-rest");
+  person.classList.remove("tasking","action-phone","action-water","action-dance","action-laptop","action-snack","action-rest","action-bed","action-read","action-clean","action-hair");
   person.classList.add("walking");person.style.left=a.x+"%";person.style.top=a.y+"%";person.style.transform="";person.querySelector("svg").style.transform=a.x>48?"scaleX(1)":"scaleX(-1)";speech.textContent="...";
   setTimeout(()=>{
    person.classList.remove("walking");person.classList.add("tasking",a.action);task.textContent=a.name;speech.textContent=a.say;if(caption)caption.textContent=a.caption;
@@ -876,8 +966,22 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
 
  const feedback=document.getElementById("apt-feedback"),fridge=document.getElementById("apt-fridge-open"),cat=document.getElementById("apt-cat");
  const lights=document.getElementById("apt-lights"),fridgeBtn=document.getElementById("apt-fridge-btn"),catBtn=document.getElementById("apt-cat-btn"),musicBtn=document.getElementById("apt-music-btn");
- lights?.addEventListener("click",()=>{room.classList.toggle("lights-off");feedback.textContent=room.classList.contains("lights-off")?"the big light is off. cozy mode activated.":"lights back on. the electricity bill is watching.";});
- fridgeBtn?.addEventListener("click",()=>{fridge.classList.toggle("show");feedback.textContent=fridge.classList.contains("show")?"fridge inventory revealed. the cake is still there.":"fridge closed. mystery preserved.";});
+ const wardrobe=document.getElementById("apt-wardrobe"),dresser=document.getElementById("apt-dresser"),drawerPanel=document.getElementById("apt-drawer-inventory"),bathroom=document.getElementById("apt-bathroom");
+ const wardrobeBtn=document.getElementById("apt-wardrobe-btn"),drawerBtn=document.getElementById("apt-drawer-btn"),bathroomBtn=document.getElementById("apt-bathroom-btn");
+ function setPanel(panel,open){panel?.classList.toggle("show",open);panel?.setAttribute("aria-hidden",String(!open));}
+ function setFeedback(message){if(feedback)feedback.textContent=message;}
+ function toggleWardrobe(){const open=!wardrobe?.classList.contains("open");wardrobe?.classList.toggle("open",open);wardrobe?.setAttribute("aria-expanded",String(open));wardrobeBtn?.setAttribute("aria-expanded",String(open));setFeedback(open?"wardrobe opened. the outfit decision is still pending.":"wardrobe closed. outfit crisis postponed.");}
+ function toggleDrawers(){const open=!drawerPanel?.classList.contains("show");setPanel(drawerPanel,open);dresser?.setAttribute("aria-expanded",String(open));drawerBtn?.setAttribute("aria-expanded",String(open));setFeedback(open?"drawer inventory: clips, lip balm and miscellaneous evidence.":"drawers closed. everything is safely misplaced.");}
+ function toggleBathroom(open){const shouldOpen=typeof open==="boolean"?open:!bathroom?.classList.contains("show");setPanel(bathroom,shouldOpen);bathroomBtn?.setAttribute("aria-expanded",String(shouldOpen));setFeedback(shouldOpen?"bathroom view opened. the mirror is judging nobody.":"bathroom view closed.");}
+ wardrobe?.addEventListener("click",toggleWardrobe);wardrobeBtn?.addEventListener("click",toggleWardrobe);
+ dresser?.addEventListener("click",toggleDrawers);drawerBtn?.addEventListener("click",toggleDrawers);
+ document.getElementById("apt-drawer-close")?.addEventListener("click",()=>setPanel(drawerPanel,false));
+ bathroomBtn?.addEventListener("click",()=>toggleBathroom());
+ document.getElementById("apt-bathroom-close")?.addEventListener("click",()=>toggleBathroom(false));
+ document.addEventListener("keydown",event=>{if(event.key==="Escape"){setPanel(bathroom,false);setPanel(drawerPanel,false);}});
+ 
+ lights?.addEventListener("click",()=>{room.classList.toggle("lights-off");setFeedback(room.classList.contains("lights-off")?"the big light is off. cozy mode activated.":"lights back on. the electricity bill is watching.");});
+ fridgeBtn?.addEventListener("click",()=>{fridge.classList.toggle("show");setFeedback(fridge.classList.contains("show")?"fridge inventory revealed. the cake is still there.":"fridge closed. mystery preserved.");});
  function petCat(){cat.classList.add("petted");feedback.textContent="the cat accepted exactly 2.5 seconds of affection.";setTimeout(()=>cat.classList.remove("petted"),1800);}
  catBtn?.addEventListener("click",petCat);cat?.addEventListener("click",petCat);cat?.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();petCat();}});
  musicBtn?.addEventListener("click",()=>{const audio=document.querySelector(".soundtrack audio");if(!audio){feedback.textContent="the room radio is currently shy.";return;}if(audio.paused){audio.play().then(()=>{feedback.textContent="room soundtrack started. excellent interior design choice.";musicBtn.textContent="♫ Pause room radio";}).catch(()=>{feedback.textContent="tap the soundtrack player below to start audio.";});}else{audio.pause();feedback.textContent="room radio paused. peaceful again.";musicBtn.textContent="♫ Play room radio";}});
