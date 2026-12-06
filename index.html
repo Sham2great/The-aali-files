@@ -109,29 +109,30 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 @media(max-width:600px){.soundtrack{padding:48px 7%}.soundtrack-card{padding:21px}}
 
 
-/* AALI OS + AURA SCANNER */
-.aali-os{padding:82px 9%;background:#d9ecfc;border-top:1px solid #c4dff4;border-bottom:1px solid #c4dff4}
-.os-shell{max-width:900px;margin:auto;background:#f5faff;border:1px solid #9fc4e1;box-shadow:12px 12px 0 #b7d7ef}
-.os-topbar{display:flex;justify-content:space-between;gap:12px;padding:13px 17px;background:#183b59;color:#eaf5ff;font:10px 'DM Mono',monospace;letter-spacing:1.5px}
-.os-body{display:grid;grid-template-columns:115px 1fr;min-height:310px}
-.os-dock{padding:18px 10px;background:#e2f1fc;border-right:1px solid #c4dff4;display:flex;flex-direction:column;gap:9px}
-.os-app{margin:0;padding:12px 5px;background:transparent;color:#315d7c;border:1px solid transparent;font:9px 'DM Mono',monospace;letter-spacing:.5px}
-.os-app:hover,.os-app.active{background:#fff;border-color:#a9cbe5;transform:none}
-.os-app span{display:block;font-size:23px;margin-bottom:7px}
-.os-window{padding:25px;min-width:0}
-.os-window small{font:10px 'DM Mono',monospace;letter-spacing:2px;color:#7da4c2}
-.os-window h3{font-size:clamp(24px,4vw,36px);color:#183b59;margin:13px 0}
-.os-window p{max-width:540px;color:#607f98;line-height:1.8;font-size:14px}
-.os-status{margin-top:24px;padding-top:13px;border-top:1px solid #d4e6f4;font:9px 'DM Mono',monospace;color:#8aa8bf;letter-spacing:1px}
-.aura-card{margin-top:22px;padding:20px;background:#eaf5ff;border:1px solid #c4dff4}
-.aura-readout{font:11px 'DM Mono',monospace;color:#5e86a5;letter-spacing:1px}
-.aura-track{height:9px;margin:15px 0;background:#c9e1f3;overflow:hidden;border-radius:99px}
-.aura-fill{height:100%;width:0;background:linear-gradient(90deg,#83b9df,#315d7c);transition:width 2.2s ease}
-.aura-result{min-height:25px;margin-top:12px;color:#183b59;font:italic 19px 'Playfair Display',serif}
-.scan-button{margin-top:18px}
-@media(max-width:600px){.aali-os{padding:58px 7%}.os-body{grid-template-columns:78px 1fr;min-height:330px}.os-dock{padding:12px 5px}.os-app{font-size:8px;padding:10px 2px}.os-app span{font-size:20px}.os-window{padding:18px 14px}.os-topbar{font-size:8px}}
-
-
+/* AALI.NET DESKTOP */
+.aali-os{padding:75px 9%;background:#eaf5ff;border-top:1px solid #c9e1f3}
+.desktop{max-width:950px;margin:auto;background:#f8fbff;border:1px solid #9fc4e1;box-shadow:12px 12px 0 #c5e2f8}
+.desktop-head,.desktop-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 20px;background:#183b59;color:#eaf5ff;font:9px 'DM Mono',monospace;letter-spacing:1.4px}
+.online-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#80d7b1;margin-right:8px;box-shadow:0 0 10px #80d7b1}
+.desktop-version{margin-left:14px;color:#9fc4e1}
+.desktop-main{display:grid;grid-template-columns:1.2fr 1fr;gap:25px;padding:35px}
+.desktop-kicker,.panel-label{font:10px 'DM Mono',monospace;letter-spacing:2px;color:#7da4c2}
+.desktop-copy h2{font-size:clamp(38px,6vw,65px);line-height:.95;margin:15px 0}
+.desktop-copy p{max-width:390px;color:#607f98;font-size:13px;line-height:1.8}
+.desktop-status{margin-top:25px;padding-top:14px;border-top:1px solid #d4e6f4;font:9px 'DM Mono',monospace;letter-spacing:1px;color:#438e85}
+.desktop-status span{display:block;margin-top:8px;color:#8aa8bf}
+.desktop-apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center}
+.desktop-app{margin:0;padding:18px 12px;background:#eaf5ff;color:#315d7c;border:1px solid #c4dff4;text-align:left;transition:.2s}
+.desktop-app:hover,.desktop-app.selected{background:#d5eafa;border-color:#78a8c9;transform:translateY(-3px)}
+.desktop-app span{display:block;font-size:25px;margin-bottom:13px}
+.desktop-app b,.desktop-app small{display:block}
+.desktop-app b{font:10px 'DM Mono',monospace;letter-spacing:1px}
+.desktop-app small{margin-top:5px;color:#7897af;font:10px 'DM Sans',sans-serif}
+.desktop-panel{margin:0 35px 25px;padding:20px 22px;background:#edf6fd;border-left:3px solid #78a8c9;min-height:112px}
+.desktop-panel h3{margin:12px 0 7px;color:#183b59;font-size:20px}
+.desktop-panel p{font-size:13px;line-height:1.7;color:#607f98}
+.desktop-foot{background:#e2f1fc;color:#7897af;border-top:1px solid #c4dff4;font-size:8px}
+@media(max-width:600px){.aali-os{padding:52px 7%}.desktop-main{grid-template-columns:1fr;padding:23px}.desktop-apps{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.desktop-app{padding:13px 8px}.desktop-app span{font-size:20px}.desktop-app b{font-size:8px}.desktop-app small{font-size:9px}.desktop-panel{margin:0 23px 22px}.desktop-head,.desktop-foot{font-size:8px}}
 .food-hall{padding:0;background:#eaf5ff}
 .food-hall-heading{padding:62px 9% 28px;background:#eaf5ff}
 .food-hall-heading h2{margin:0 0 10px;font-size:clamp(38px,6vw,64px)}
@@ -145,26 +146,28 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <body>
 <nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
 <section class="aali-os">
-  <div class="section-label">DIGITAL DIVISION / INTERACTIVE TERMINAL</div>
-  <h2>Welcome to <em>Aali OS.</em></h2>
-  <div class="os-shell">
-    <div class="os-topbar"><span>AALI_OS v1.0</span><span>USER: AUTHORIZED INVESTIGATOR</span></div>
-    <div class="os-body">
-      <div class="os-dock" aria-label="Aali OS apps">
-        <button class="os-app active" type="button" data-os-app="profile"><span>▣</span>PROFILE</button>
-        <button class="os-app" type="button" data-os-app="files"><span>▤</span>FILES</button>
-        <button class="os-app" type="button" data-os-app="scanner"><span>◎</span>SCANNER</button>
-      </div>
-      <div class="os-window" aria-live="polite">
-        <small id="os-kicker">SYSTEM DASHBOARD / 001</small>
-        <h3 id="os-title">Aali.exe is running.</h3>
-        <p id="os-copy">Welcome to the unofficial Aali operating system. Select an app on the left to access the highly classified information stored here.</p>
-        <div class="os-status" id="os-status">SYSTEM STATUS: OPERATIONAL · GREATNESS LEVEL: UNREASONABLE</div>
-        <div id="os-extra"></div>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="section-label">AALI.NET / PERSONAL DATABASE</div>
+<div class="desktop">
+<div class="desktop-head"><div><span class="online-dot"></span> AALI.NET <span class="desktop-version">PERSONAL SPACE · V.02</span></div><span>LOCAL TIME: ALWAYS ICONIC</span></div>
+<div class="desktop-main">
+<div class="desktop-copy"><div class="desktop-kicker">USER PROFILE / 001</div><h2>Welcome to<br><em>her world.</em></h2><p>A highly unofficial digital space dedicated to Aali. Browse the files, inspect the statistics and try not to let the results inflate her ego.</p><div class="desktop-status">● PROFILE VERIFIED <span>ACCESS LEVEL: UNREASONABLE</span></div></div>
+<div class="desktop-apps">
+<button class="desktop-app selected" type="button" data-desk="profile"><span>✳</span><b>PROFILE</b><small>the subject</small></button>
+<button class="desktop-app" type="button" data-desk="stats"><span>▥</span><b>STATS</b><small>case metrics</small></button>
+<button class="desktop-app" type="button" data-desk="scanner"><span>⌁</span><b>AURA TEST</b><small>highly scientific</small></button>
+</div></div>
+<div class="desktop-panel" id="desktop-panel"><span class="panel-label">CURRENT WINDOW / PROFILE</span><h3>Aali, in a category of her own.</h3><p>Height claims: disputed. Nonchalant claims: debunked. Gorgeousness: not up for debate.</p></div>
+<div class="desktop-foot"><span>THE AALI FILES // DIGITAL DIVISION</span><span id="desktop-foot-status">3 APPLICATIONS INSTALLED</span></div>
+</div></section>
+
+<header class="hero">
+<div class="tag">AN UNOFFICIAL INVESTIGATION — EST. 2026</div>
+<h1>THE<br><em>AALI</em><br>FILES.</h1>
+<p class="hero-desc">An extensive investigation into one individual's suspicious levels of beauty, personality and overall greatness. Some allegations remain unverified.</p>
+<div class="stamp">TOP SECRET<br>GOATED INDIVIDUAL</div>
+<div class="scroll">↓ SCROLL TO EXAMINE THE EVIDENCE</div>
+</header>
+
 <section class="food-hall">
 <div class="food-hall-heading"><div class="section-label">THE AALI CAFETERIA / FOOD & REFRESHMENTS</div><h2>Food <em>department.</em></h2><p>Official refreshments, questionable portion control and absolutely no nutritional accreditation.</p></div>
 <div class="koolaid-bar">
@@ -191,13 +194,6 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 </div>
 </div>
 </section>
-<header class="hero">
-<div class="tag">AN UNOFFICIAL INVESTIGATION — EST. 2026</div>
-<h1>THE<br><em>AALI</em><br>FILES.</h1>
-<p class="hero-desc">An extensive investigation into one individual's suspicious levels of beauty, personality and overall greatness. Some allegations remain unverified.</p>
-<div class="stamp">TOP SECRET<br>GOATED INDIVIDUAL</div>
-<div class="scroll">↓ SCROLL TO EXAMINE THE EVIDENCE</div>
-</header>
 
 <section class="soundtrack">
   <div class="soundtrack-card">
@@ -321,67 +317,16 @@ pourButton.addEventListener("click",()=>{
   window.setTimeout(()=>pourScene.classList.remove("pouring"),1200);
 });
 
-/* AALI OS APP SWITCHING */
-const osApps = {
-  profile: {
-    kicker:"SYSTEM DASHBOARD / 001",
-    title:"Aali.exe is running.",
-    copy:"Welcome to the unofficial Aali operating system. Select an app on the left to access the highly classified information stored here.",
-    status:"SYSTEM STATUS: OPERATIONAL · GREATNESS LEVEL: UNREASONABLE",
-    extra:""
-  },
-  files: {
-    kicker:"DIRECTORY / CLASSIFIED",
-    title:"The evidence folder.",
-    copy:"Current records: questionable height claims, nonchalant allegations, confirmed gorgeousness and an unusually high concentration of greatness. All files remain under review.",
-    status:"6 RECORDS INDEXED · 0 CREDIBLE COUNTERARGUMENTS",
-    extra:""
-  },
-  scanner: {
-    kicker:"BIOMETRIC-ADJACENT NONSENSE / 003",
-    title:"Aura scanner ready.",
-    copy:"This highly unscientific device measures Aali's overall presence. Results are for entertainment purposes and are absolutely not peer reviewed.",
-    status:"SCANNER IDLE · SUBJECT: AALI",
-    extra:'<div class="aura-card"><div class="aura-readout" id="aura-readout">READY TO ANALYSE SUBJECT</div><div class="aura-track"><div class="aura-fill" id="aura-fill"></div></div><div class="aura-result" id="aura-result">Awaiting scan...</div><button class="scan-button" id="scan-button" type="button">INITIATE AURA SCAN ↗</button></div>'
-  }
+/* AALI.NET WINDOW SWITCHING */
+const desktopViews={
+profile:{label:"CURRENT WINDOW / PROFILE",title:"Aali, in a category of her own.",copy:"Height claims: disputed. Nonchalant claims: debunked. Gorgeousness: not up for debate.",status:"3 APPLICATIONS INSTALLED"},
+stats:{label:"CURRENT WINDOW / CASE METRICS",title:"The numbers are not looking normal.",copy:"Gorgeousness: 100%. Nonchalant behaviour: 0%. Height allegations: under investigation. Overall rating: off the charts.",status:"METRICS UPDATED · OBJECTIVITY NOT GUARANTEED"},
+scanner:{label:"CURRENT WINDOW / AURA TEST",title:"Aura levels exceed system limits.",copy:"Running a completely unscientific assessment... Result: 999,999 aura points. The device has requested a break.",status:"SCAN COMPLETE · NO FURTHER TESTING REQUIRED"}
 };
-const osKicker=document.getElementById("os-kicker");
-const osTitle=document.getElementById("os-title");
-const osCopy=document.getElementById("os-copy");
-const osStatus=document.getElementById("os-status");
-const osExtra=document.getElementById("os-extra");
-document.querySelectorAll("[data-os-app]").forEach(app=>{
-  app.addEventListener("click",()=>{
-    document.querySelectorAll("[data-os-app]").forEach(item=>item.classList.remove("active"));
-    app.classList.add("active");
-    const view=osApps[app.dataset.osApp];
-    osKicker.textContent=view.kicker;
-    osTitle.textContent=view.title;
-    osCopy.textContent=view.copy;
-    osStatus.textContent=view.status;
-    osExtra.innerHTML=view.extra;
-    if(app.dataset.osApp==="scanner"){
-      const scanButton=document.getElementById("scan-button");
-      scanButton.addEventListener("click",()=>{
-        const fill=document.getElementById("aura-fill");
-        const readout=document.getElementById("aura-readout");
-        const result=document.getElementById("aura-result");
-        scanButton.disabled=true;
-        scanButton.textContent="SCANNING...";
-        readout.textContent="ANALYSING PRESENCE...";
-        result.textContent="Collecting completely legitimate data.";
-        fill.style.width="0";
-        requestAnimationFrame(()=>{fill.style.width="100%";});
-        window.setTimeout(()=>{
-          readout.textContent="SCAN COMPLETE · CONFIDENCE: QUESTIONABLY HIGH";
-          result.textContent="999,999 aura points. System cannot explain this.";
-          scanButton.disabled=false;
-          scanButton.textContent="SCAN AGAIN ↻";
-        },2300);
-      });
-    }
-  });
-});
+document.querySelectorAll("[data-desk]").forEach(app=>{app.addEventListener("click",()=>{
+document.querySelectorAll("[data-desk]").forEach(item=>item.classList.remove("selected"));app.classList.add("selected");
+const view=desktopViews[app.dataset.desk];document.querySelector("#desktop-panel").innerHTML='<span class="panel-label">'+view.label+'</span><h3>'+view.title+'</h3><p>'+view.copy+'</p>';document.querySelector("#desktop-foot-status").textContent=view.status;
+});});
 
 </script>
 </body>
