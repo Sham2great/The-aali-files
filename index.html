@@ -403,6 +403,16 @@ section:not(.hero){animation:section-arrive .7s ease both}
  .apt-frame{left:31%;top:34%;transform:scale(.8) rotate(-4deg);transform-origin:top left}
  .apt-frame.frame-two{left:20%;top:39%}
 }
+.apt-brent-posters{position:absolute;z-index:5;right:2.5%;top:37%;width:23%;display:flex;justify-content:center;align-items:start;gap:8px;pointer-events:none}
+.apt-brent-poster{position:relative;width:46%;max-width:88px;aspect-ratio:3/4;padding:4px 4px 13px;background:#fff8ee;border:1px solid #b28d91;box-shadow:2px 4px 0 #684b4466,0 0 0 3px #f2e2d9;transform:rotate(-2deg)}
+.apt-brent-poster.apt-sonder{transform:rotate(2deg);margin-top:9px}
+.apt-brent-poster img{display:block;width:100%;height:100%;object-fit:cover;background:#4a3a42}
+.apt-brent-poster figcaption{position:absolute;bottom:2px;left:0;right:0;text-align:center;color:#76576a;font:5px 'DM Mono',monospace;letter-spacing:.4px}
+.apt-brent-poster>span{display:none}
+.apt-brent-poster.poster-fallback{background:linear-gradient(145deg,#30242d,#8c596a 55%,#d3a7a0);display:grid;place-items:center;text-align:center;color:#fff4ec;padding:5px}
+.apt-brent-poster.poster-fallback>span{display:block;font:700 10px 'DM Mono',monospace;line-height:1.6}
+.apt-brent-poster.poster-fallback>span small{font-size:6px;letter-spacing:1px}
+@media(max-width:760px){.apt-brent-posters{right:1%;top:38%;width:24%;gap:5px}.apt-brent-poster{padding:3px 3px 11px;max-width:68px}.apt-brent-poster figcaption{font-size:4px}.apt-brent-poster.poster-fallback>span{font-size:7px}}
 </style>
 </head>
 <body>
@@ -486,7 +496,10 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="apt-living"><div class="apt-floor-lamp"><i></i><b></b><span></span></div><div class="apt-sofa"><span class="sofa-arm"></span><span class="sofa-back"></span><span class="sofa-seat"></span><i class="pillow pillow-one">✿</i><i class="pillow pillow-two"></i><span class="sofa-leg leg-one"></span><span class="sofa-leg leg-two"></span></div><div class="apt-side-table"><i>◷</i><b>☕</b><span></span></div><div class="apt-coffee-table"><span class="table-top"></span><span class="table-leg"></span><span class="table-leg second"></span><i class="apt-magazine">HOME<br>NOTES</i><b class="apt-candle"><i></i></b><span class="apt-remote">▰</span></div><div class="apt-rug"><span></span></div><div class="apt-tv-unit"><div class="apt-tv"><span>NOW PLAYING</span><b>✦</b><small>nothing in particular</small></div><div class="apt-console"><i></i><i></i><i></i></div></div><div class="apt-plant plant-large"><span class="leaf l1"></span><span class="leaf l2"></span><span class="leaf l3"></span><span class="leaf l4"></span><b></b></div></div>
 <div class="apt-bedroom"><div class="apt-bed"><div class="bed-head"></div><div class="bed-mattress"></div><div class="bed-duvet"></div><i class="bed-pillow"></i><span class="bed-throw"></span></div><div class="apt-nightstand"><i>◷</i><b>☾</b></div><div class="apt-desk"><div class="desk-top"><span class="desk-laptop"><i></i></span><span class="desk-cup">☕</span><span class="desk-book">NOTES</span><span class="desk-plant">🌱</span></div><i class="desk-leg"></i><i class="desk-leg leg-right"></i></div><div class="apt-desk-chair"><span></span><i></i></div><div class="apt-bookshelf"><span>▥</span><span>▤</span><span>▥</span><b>♡</b></div></div>
 <div class="apt-zone-label zone-kitchen">01 · KITCHEN</div><div class="apt-zone-label zone-living">02 · LIVING</div><div class="apt-zone-label zone-bedroom">03 · BEDROOM</div><div class="apt-zone-divider divider-kitchen"></div><div class="apt-zone-divider divider-bedroom"></div>
-<div class="apt-plantsmall">🪴</div><div class="apt-speaker">♫</div>
+<div class="apt-brent-posters" aria-label="Brent Faiyaz album posters">
+<figure class="apt-brent-poster apt-wasteland"><img src="https://vulpecamusic.com/assets/img/albums/52/52859a02-4538-4e5c-b484-7d179f4c6ff6.webp" alt="Brent Faiyaz Wasteland album cover" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentElement.classList.add('poster-fallback')}"><span>WASTELAND<br><small>BRENT FAIYAZ</small></span><figcaption>WASTELAND</figcaption></figure>
+<figure class="apt-brent-poster apt-sonder"><img src="https://miro.medium.com/v2/resize%3Afit%3A1200/1%2AWBNeXWxUsvWrkWIl0LsB7Q.png" alt="Brent Faiyaz Sonder Son album cover" loading="eager" referrerpolicy="no-referrer" onerror="this.style.display='none';this.parentElement.classList.add('poster-fallback')}"><span>SONDER SON<br><small>BRENT FAIYAZ</small></span><figcaption>SONDER SON</figcaption></figure>
+</div><div class="apt-plantsmall">🪴</div><div class="apt-speaker">♫</div>
 <div class="aali-walker" id="aali-walker" aria-label="Animated illustrated Aali moving around her apartment"><span class="speech" id="aali-speech">hmm...</span>
 <svg viewBox="0 0 100 176" aria-hidden="true"><defs>
 <linearGradient id="skinAali" x2="0" y2="1"><stop stop-color="#c9825d"/><stop offset="1" stop-color="#98543d"/></linearGradient>
