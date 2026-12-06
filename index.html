@@ -369,7 +369,7 @@ section:not(.hero){animation:section-arrive .7s ease both}
 .apt-interaction-bar{max-width:1200px;margin:15px auto 0;padding:13px 15px;background:#fff8f1;border:1px solid #e4cbd4;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 5px 15px #79586b12}
 .apt-interaction-bar>span:first-child{font:8px 'DM Mono',monospace;letter-spacing:1px;color:#9c7186;margin-right:auto}
 .apt-interaction-bar button{border:1px solid #d8b5c3;background:#f6e8ed;color:#76566b;padding:9px 11px;border-radius:3px;font:9px 'DM Mono',monospace;cursor:pointer;transition:transform .2s,background .2s}.apt-interaction-bar button:hover{transform:translateY(-2px);background:#ead2de}.apt-interaction-bar #apt-feedback{flex-basis:100%;font:9px 'DM Sans',sans-serif;color:#9a7a8b;padding-top:4px}
-.apt-cat{position:absolute;z-index:7;left:51%;bottom:13%;width:78px;height:47px;cursor:pointer;filter:drop-shadow(2px 4px 2px #4c354355);animation:cat-nap 2.8s ease-in-out infinite;transform-origin:bottom center}
+.apt-cat{position:absolute;z-index:11;left:52%;bottom:13%;width:78px;height:47px;cursor:pointer;filter:drop-shadow(2px 4px 2px #4c354355);animation:cat-nap 2.8s ease-in-out infinite;transform-origin:bottom center}
 @keyframes cat-nap{50%{translate:0 -2px;scale:1 .97}}
 .cat-body{position:absolute;left:16px;bottom:4px;width:49px;height:27px;background:#55505c;border-radius:55% 45% 45% 45%;box-shadow:inset -5px -4px #383541}.cat-head{position:absolute;left:4px;bottom:10px;width:28px;height:25px;border-radius:48%;background:#66616d}.cat-head:before,.cat-head:after{content:"";position:absolute;top:-7px;width:12px;height:14px;background:#66616d;clip-path:polygon(0 100%,20% 0,100% 100%)}.cat-head:before{left:0}.cat-head:after{right:0}.cat-head i{position:absolute;left:7px;top:12px;width:4px;height:2px;border-radius:50%;background:#f0c4c5;box-shadow:9px 0 #f0c4c5}.cat-head b{position:absolute;left:12px;top:16px;width:4px;height:3px;background:#d89ba8;border-radius:50%}.cat-head em{position:absolute;left:11px;top:18px;width:8px;height:4px;border-bottom:1px solid #302a35;border-radius:50%}.cat-tail{position:absolute;right:2px;bottom:18px;width:26px;height:18px;border:5px solid #55505c;border-left:0;border-bottom:0;border-radius:0 20px 0 0;transform-origin:left bottom;animation:cat-tail 2s ease-in-out infinite}.cat-paws{position:absolute;left:20px;bottom:0;width:39px;height:8px;border-radius:10px;background:#77717d}.apt-cat small{position:absolute;top:-18px;left:22px;color:#fff;font:8px 'DM Sans';opacity:0;transition:opacity .2s}.apt-cat.petted small{opacity:1}.apt-cat.petted{animation:cat-purr .2s ease-in-out 5}@keyframes cat-tail{50%{rotate:22deg}}@keyframes cat-purr{50%{translate:0 -3px}}
 .apt-fridge-open{display:none;position:absolute;z-index:12;left:3%;top:48%;width:155px;padding:12px;background:#fff8ee;border:2px solid #c9a9ad;box-shadow:5px 7px 0 #75566555;color:#76546a;flex-direction:column;gap:8px;font:10px 'DM Sans',sans-serif}.apt-fridge-open.show{display:flex;animation:fridge-pop .25s ease-out}@keyframes fridge-pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.apt-fridge-open b{font:8px 'DM Mono';letter-spacing:1px;border-bottom:1px solid #e3cbd0;padding-bottom:6px}.apt-fridge-open small{font-size:8px;color:#a48691}
@@ -467,11 +467,11 @@ section:not(.hero){animation:section-arrive .7s ease both}
 </defs>
 <ellipse cx="50" cy="166" rx="23" ry="5" fill="#554252" opacity=".2"/>
 <!-- rounded, shoulder-length natural curls -->
-<path d="M18 57 Q8 43 15 28 Q7 15 24 9 Q26 -2 41 5 Q53 -3 64 5 Q82 2 82 18 Q96 28 85 44 Q91 59 79 70 L77 112 Q68 124 64 105 L34 105 Q30 124 21 111 L22 69Z" fill="url(#hairAali)"/>
+<path d="M18 57 Q8 43 15 28 Q7 15 24 9 Q26 -2 41 5 Q53 -3 64 5 Q82 2 82 18 Q96 28 85 44 Q91 59 79 70 L77 86 Q68 96 64 84 L34 84 Q30 96 21 86 L22 69Z" fill="url(#hairAali)"/>
 <!-- curls framing the outside silhouette -->
 <g fill="url(#hairAali)">
-<circle cx="18" cy="23" r="10"/><circle cx="13" cy="37" r="9"/><circle cx="17" cy="52" r="10"/><circle cx="21" cy="66" r="9"/><circle cx="27" cy="13" r="9"/>
-<circle cx="39" cy="7" r="9"/><circle cx="54" cy="6" r="10"/><circle cx="69" cy="11" r="10"/><circle cx="82" cy="23" r="10"/><circle cx="86" cy="39" r="9"/><circle cx="82" cy="55" r="10"/><circle cx="77" cy="68" r="9"/>
+<circle cx="18" cy="23" r="10"/><circle cx="13" cy="37" r="9"/><circle cx="17" cy="52" r="10"/><circle cx="21" cy="65" r="8"/><circle cx="27" cy="13" r="9"/>
+<circle cx="39" cy="7" r="9"/><circle cx="54" cy="6" r="10"/><circle cx="69" cy="11" r="10"/><circle cx="82" cy="23" r="10"/><circle cx="86" cy="39" r="9"/><circle cx="82" cy="55" r="10"/><circle cx="77" cy="65" r="8"/>
 </g>
 <!-- face, slightly long oval with soft jaw -->
 <path d="M29 31 Q29 13 50 13 Q71 13 71 32 L69 51 Q65 65 50 68 Q35 65 31 51Z" fill="url(#skinAali)"/>
@@ -489,7 +489,7 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <path d="M47 55 L47 58 M51 56 L51 59 M55 55 L55 58" stroke="#9b8b82" stroke-width=".7"/>
 <ellipse cx="36" cy="50" rx="4" ry="2.2" fill="#dc8b7c" opacity=".28"/><ellipse cx="64" cy="50" rx="4" ry="2.2" fill="#dc8b7c" opacity=".28"/>
 <!-- thick curls down both sides -->
-<path d="M28 28 Q22 43 29 61 Q32 69 36 72 Q31 50 37 31Z M72 28 Q78 43 71 61 Q68 69 64 72 Q69 50 63 31Z" fill="url(#hairAali)"/>
+<path d="M28 28 Q22 43 29 59 Q32 65 36 67 Q31 49 37 31Z M72 28 Q78 43 71 59 Q68 65 64 67 Q69 49 63 31Z" fill="url(#hairAali)"/>
 <g fill="none" stroke="#705260" stroke-width="1.1" opacity=".65"><path d="M17 24q-5 6 1 10 M13 43q-3 6 3 10 M22 62q-4 5 1 8 M78 20q7 5 2 10 M86 39q4 6-2 10 M78 59q5 5-1 9"/></g>
 <!-- school uniform: pale blue collared shirt, small red badge -->
 <path d="M34 69 Q50 63 66 69 L77 116 Q50 124 23 116Z" fill="url(#shirtAali)" stroke="#729bb1" stroke-width="1.4"/>
@@ -506,10 +506,10 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <path d="M22 157 Q32 152 40 158 L40 164 19 164Z M60 158 Q71 152 80 157 L84 164 62 164Z" fill="#f4edf1"/>
 </svg></div>
 <div class="apartment-sign">AALI'S APARTMENT <span>EST. whenever she got bored</span></div><div class="apartment-task" id="apartment-task">AALI IS JUST WANDERING AROUND</div><div class="apt-bottom-label">✦ LIVE FEED <b>●</b> NO SCHEDULE DETECTED</div>
-</div>
-<div class="apartment-caption">CURRENT ACTIVITY: <span id="apartment-caption">PROBABLY DOING SOMETHING UNIMPORTANT.</span><span class="apt-caption-right">THE LIGHTS ARE ON · THE VIBE IS UNDOCUMENTED</span></div><div class="apt-interaction-bar"><span>THE APARTMENT IS YOURS TO MESS WITH</span><button type="button" id="apt-lights">☼ Toggle lights</button><button type="button" id="apt-fridge-btn">▣ Open fridge</button><button type="button" id="apt-cat-btn">♡ Pet the cat</button><button type="button" id="apt-music-btn">♫ Play room radio</button><span id="apt-feedback">everything is peaceful. suspiciously.</span></div>
 <div class="apt-cat" id="apt-cat" role="button" tabindex="0" aria-label="A sleepy apartment cat"><span class="cat-tail"></span><span class="cat-body"></span><span class="cat-head"><i></i><b></b><em></em></span><span class="cat-paws"></span><small>mrrp</small></div>
 <div class="apt-fridge-open" id="apt-fridge-open"><b>FRIDGE INVENTORY</b><span>🍓 strawberries</span><span>🥛 milk</span><span>🍰 leftover cake</span><span>🧃 juice box</span><small>someone needs to go grocery shopping.</small></div>
+</div>
+<div class="apartment-caption">CURRENT ACTIVITY: <span id="apartment-caption">PROBABLY DOING SOMETHING UNIMPORTANT.</span><span class="apt-caption-right">THE LIGHTS ARE ON · THE VIBE IS UNDOCUMENTED</span></div><div class="apt-interaction-bar"><span>THE APARTMENT IS YOURS TO MESS WITH</span><button type="button" id="apt-lights">☼ Toggle lights</button><button type="button" id="apt-fridge-btn">▣ Open fridge</button><button type="button" id="apt-cat-btn">♡ Pet the cat</button><button type="button" id="apt-music-btn">♫ Play room radio</button><span id="apt-feedback">everything is peaceful. suspiciously.</span></div>
 </section>
 
 <section class="soundtrack">
@@ -686,7 +686,7 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
  function choose(){let n=Math.floor(Math.random()*activities.length);if(n===last)n=(n+1)%activities.length;last=n;return activities[n];}
  function walkTo(a){
   person.classList.remove("tasking","action-phone","action-water","action-dance","action-laptop","action-snack","action-rest");
-  person.classList.add("walking");person.style.left=a.x+"%";person.style.top=a.y+"%";person.style.transform=a.x>48?"scaleX(1)":"scaleX(-1)";speech.textContent="...";
+  person.classList.add("walking");person.style.left=a.x+"%";person.style.top=a.y+"%";person.style.transform="";person.querySelector("svg").style.transform=a.x>48?"scaleX(1)":"scaleX(-1)";speech.textContent="...";
   setTimeout(()=>{
    person.classList.remove("walking");person.classList.add("tasking",a.action);task.textContent=a.name;speech.textContent=a.say;if(caption)caption.textContent=a.caption;
    setTimeout(()=>{person.classList.remove("tasking",a.action);speech.textContent="";walkTo(choose());},3300+Math.random()*1900);
