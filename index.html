@@ -413,6 +413,63 @@ section:not(.hero){animation:section-arrive .7s ease both}
 .apt-brent-poster.poster-fallback>span{display:block;font:700 10px 'DM Mono',monospace;line-height:1.6}
 .apt-brent-poster.poster-fallback>span small{font-size:6px;letter-spacing:1px}
 @media(max-width:760px){.apt-brent-posters{right:1%;top:38%;width:24%;gap:5px}.apt-brent-poster{padding:3px 3px 11px;max-width:68px}.apt-brent-poster figcaption{font-size:4px}.apt-brent-poster.poster-fallback>span{font-size:7px}}
+/* APARTMENT REFINEMENT PASS: consistent room plan, spacing and visual hierarchy */
+.apartment-room{height:680px;background:linear-gradient(to bottom,#c4deeb 0 65%,#e4cfc3 65% 67%,#b9917b 67% 100%);border:1px solid #c9aeb2;box-shadow:12px 12px 0 #e3cbd8}
+.apartment-room:after{content:"";position:absolute;z-index:1;left:0;right:0;top:65%;height:9px;background:linear-gradient(#f6e8dc,#d4b7aa);box-shadow:0 4px 7px #795c5144;pointer-events:none}
+.apt-zone-divider{top:31%;bottom:0;width:3px;background:linear-gradient(to bottom,#f7e8df,#b58e84 70%,#f1ded2);box-shadow:1px 0 0 #fff7;opacity:1}
+.divider-kitchen{left:29%}.divider-bedroom{right:26%}
+.apt-zone-label{bottom:10px;background:#fff8efdf;border:1px solid #c7a9a0;color:#775d69;padding:6px 10px;letter-spacing:1.5px;box-shadow:0 3px 7px #60483a22}
+.zone-kitchen{left:4%}.zone-living{left:43%}.zone-bedroom{right:3%}
+.apt-kitchen{left:1.5%;top:34%;width:26%;height:39%}
+.apt-upper-cabinets{height:31%;gap:5px;padding:0 7px}
+.apt-counter{top:34%;height:17%}
+.apt-lower-cabinets{top:54%;height:31%}
+.apt-fridge{right:3%;top:2%;height:93%;width:24%}
+.apt-living{left:30%;right:27%;top:48%;bottom:0}
+.apt-rug{left:8%;right:8%;bottom:7%;height:31%}
+.apt-sofa{left:4%;bottom:23%;width:51%;height:29%}
+.apt-side-table{left:59%;bottom:28%;transform:scale(.92);transform-origin:bottom left}
+.apt-coffee-table{left:27%;bottom:9%;transform:scale(.92);transform-origin:bottom center}
+.apt-tv-unit{right:2%;bottom:22%;width:29%;height:20%}
+.apt-floor-lamp{left:2%;top:13%;transform:scale(.9);transform-origin:bottom left}
+.apt-bedroom{right:1%;top:34%;width:24%;height:65%;background:linear-gradient(110deg,#ead5d4,#d8b9c5)}
+.apt-bed{right:7%;top:17%;width:80%;height:34%}
+.apt-nightstand{left:3%;top:28%;transform:scale(.9);transform-origin:top left}
+.apt-desk{right:6%;bottom:18%;width:78%}
+.apt-desk-chair{left:9%;bottom:16%}
+.apt-bookshelf{left:4%;top:55%;transform:scale(.88);transform-origin:top left}
+.apt-brent-posters{right:3%;top:5%;width:72%;gap:10px;justify-content:flex-end}
+.apt-brent-poster{width:38%;max-width:76px;aspect-ratio:3/4;box-shadow:2px 4px 0 #684b4466,0 0 0 4px #f7e9df;border:2px solid #b28d91}
+.apt-brent-poster.apt-sonder{margin-top:10px}
+.apt-plantsmall{left:29%;bottom:13%}
+.apt-speaker{left:34%;bottom:14%}
+.apartment-room .aali-walker{z-index:12}
+.apartment-room>.apt-cat{z-index:13!important;left:54%!important;bottom:5%!important}
+@media(max-width:760px){
+ .apartment-room{height:600px}
+ .apt-zone-divider{top:31%}
+ .apt-kitchen{left:0;width:30%;top:35%}
+ .apt-living{left:30%;right:26%;top:49%}
+ .apt-bedroom{right:0;width:25%;top:35%}
+ .apt-upper-cabinets{gap:2px;padding:0 3px}
+ .apt-fridge{right:1%;width:23%}
+ .apt-sofa{left:1%;width:60%;height:26%;bottom:25%}
+ .apt-side-table{left:62%;scale:.75}
+ .apt-coffee-table{left:20%;scale:.76}
+ .apt-tv-unit{right:0;width:34%;scale:.8;transform-origin:bottom right}
+ .apt-bed{right:3%;width:88%;top:19%;height:32%}
+ .apt-nightstand{scale:.7}
+ .apt-desk{right:3%;width:86%;scale:.82;transform-origin:bottom right}
+ .apt-desk-chair{left:2%;scale:.75;transform-origin:bottom left}
+ .apt-bookshelf{left:0;scale:.7}
+ .apt-brent-posters{right:2%;top:5%;width:82%;gap:4px}
+ .apt-brent-poster{width:43%;max-width:54px;padding:2px 2px 10px}
+ .apt-brent-poster figcaption{font-size:4px}
+ .apt-zone-label{font-size:5px;padding:4px 5px;letter-spacing:.5px}
+ .zone-kitchen{left:1%}.zone-living{left:41%}.zone-bedroom{right:1%}
+ .apt-plantsmall{left:28%;scale:.8;transform-origin:bottom left}
+ .apt-speaker{left:34%;scale:.8;transform-origin:bottom left}
+}
 </style>
 </head>
 <body>
