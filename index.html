@@ -244,6 +244,36 @@ section:not(.hero){animation:section-arrive .7s ease both}
 .album-sonder{right:calc(50% - 235px);transform:rotate(5deg)}
 @media(max-width:650px){.album-poster{top:82px;width:72px;padding:5px 5px 12px}.album-poster figcaption{font-size:6px;letter-spacing:.4px}.album-wasteland{left:4%;transform:rotate(-5deg)}.album-sonder{right:4%;transform:rotate(5deg)}}
 
+
+/* 2D AALI APARTMENT MODE */
+.room{height:650px;background:linear-gradient(#b8d9ed 0 66%,#a9c9d8 66% 68%,#b88f75 68% 100%);box-shadow:14px 14px 0 #b9d9f1}
+.room:before{opacity:.12;background-image:linear-gradient(90deg,#fff 1px,transparent 1px);background-size:80px 100%}
+.room-stars{opacity:.16}
+.orbit,.room-center{opacity:.12}
+.apartment-window{position:absolute;left:38%;top:9%;width:190px;height:170px;border:9px solid #f5f0e7;background:linear-gradient(#8bc6eb 0 65%,#d6ebf3 65%);box-shadow:0 5px 0 #7899ad}
+.apartment-window:before,.apartment-window:after{content:"";position:absolute;background:#f5f0e7}
+.apartment-window:before{width:8px;height:100%;left:50%;top:0}
+.apartment-window:after{height:8px;width:100%;top:50%;left:0}
+.apartment-sofa{position:absolute;left:5%;bottom:8%;width:210px;height:100px;border-radius:24px 24px 8px 8px;background:#7da8bd;border:8px solid #e5f0f3;box-shadow:0 9px 0 #805f50}
+.apartment-sofa:before{content:"";position:absolute;left:-14px;right:-14px;bottom:-15px;height:19px;background:#6f8290;border-radius:4px}
+.apartment-rug{position:absolute;left:34%;bottom:3%;width:36%;height:105px;border-radius:50%;background:#d7b9b1aa;border:2px solid #efd8cc}
+.apartment-plant{position:absolute;right:5%;bottom:10%;font-size:62px;filter:drop-shadow(0 6px 2px #765d4b)}
+.apartment-desk{position:absolute;right:8%;bottom:28%;width:170px;height:12px;background:#9b7056;box-shadow:0 12px 0 -3px #72513f}
+.apartment-desk:before{content:"";position:absolute;left:12px;top:10px;width:9px;height:85px;background:#72513f;box-shadow:135px 0 #72513f}
+.apartment-desk:after{content:"💻";position:absolute;left:55px;top:-38px;font-size:30px}
+.apartment-task{position:absolute;z-index:6;left:50%;bottom:14px;transform:translateX(-50%);padding:7px 12px;background:#f8fbf3dd;border:1px solid #fff;border-radius:3px;color:#315d7c;font:9px 'DM Mono',monospace;letter-spacing:1px;white-space:nowrap}
+.aali-walker{position:absolute;z-index:7;left:44%;top:58%;width:54px;height:105px;transition:left 2.2s linear,top 2.2s linear;pointer-events:none;filter:drop-shadow(0 3px 1px #183b5944)}
+.aali-walker svg{width:100%;height:100%;overflow:visible}
+.aali-walker .limb{transform-box:fill-box;transform-origin:top center}
+.aali-walker.walking .leg-a{animation:leg-swing .32s ease-in-out infinite alternate}
+.aali-walker.walking .leg-b{animation:leg-swing .32s ease-in-out infinite alternate-reverse}
+.aali-walker.walking .arm-a{animation:arm-swing .32s ease-in-out infinite alternate}
+.aali-walker.walking .arm-b{animation:arm-swing .32s ease-in-out infinite alternate-reverse}
+.aali-walker.tasking{animation:task-bob .6s ease-in-out infinite alternate}
+.aali-walker .speech{position:absolute;left:42px;top:0;background:#fff;padding:4px 7px;border-radius:8px;color:#315d7c;font:10px 'DM Sans',sans-serif;white-space:nowrap;box-shadow:0 2px 8px #183b5933}
+@keyframes leg-swing{to{transform:rotate(28deg)}}@keyframes arm-swing{to{transform:rotate(25deg)}}@keyframes task-bob{to{transform:translateY(-5px)}}
+@media(max-width:650px){.room{height:590px}.apartment-window{left:37%;width:125px;height:125px;top:12%}.apartment-sofa{width:135px;height:76px}.apartment-desk{right:5%;width:115px}.apartment-plant{font-size:43px}.aali-walker{transform:scale(.83);transform-origin:top left}.apartment-task{font-size:7px}}
+
 </style>
 </head>
 <body>
@@ -288,7 +318,8 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <section class="universe" id="aali-universe">
 <div class="universe-head"><div class="section-label">A LITTLE PLACE ON THE INTERNET / 001</div><h2>Aali's little <em>universe.</em></h2><p>Not everything here is meant to be opened. Obviously, that won't stop you.</p></div>
 <div class="room" id="aali-room">
-<div class="room-stars"></div><div class="room-label">AALI'S ROOM <span>DO NOT DISTURB (YOU CAN DISTURB)</span></div>
+<div class="room-stars"></div>
+<div class="apartment-window"></div><div class="apartment-sofa"></div><div class="apartment-rug"></div><div class="apartment-desk"></div><div class="apartment-plant">🪴</div><div class="aali-walker" id="aali-walker" aria-label="Animated stick figure of Aali walking around"><span class="speech" id="aali-speech">hmm...</span><svg viewBox="0 0 54 105" aria-hidden="true"><circle cx="27" cy="13" r="10" fill="#8c5b42" stroke="#243d50" stroke-width="2"/><path d="M17 11 Q18 -1 31 4 Q39 7 36 15" fill="#26384b"/><path d="M18 31 Q27 25 36 31 L39 56 Q27 63 15 56Z" fill="#eaf5ff" stroke="#243d50" stroke-width="2"/><path class="limb arm-a" d="M18 34 L8 51 L5 64" fill="none" stroke="#8c5b42" stroke-width="5" stroke-linecap="round"/><path class="limb arm-b" d="M36 34 L46 50 L49 62" fill="none" stroke="#8c5b42" stroke-width="5" stroke-linecap="round"/><path class="limb leg-a" d="M21 57 L17 78 L10 98" fill="none" stroke="#243d50" stroke-width="6" stroke-linecap="round"/><path class="limb leg-b" d="M33 57 L37 78 L44 98" fill="none" stroke="#243d50" stroke-width="6" stroke-linecap="round"/><path d="M5 100h10 M40 100h10" stroke="#243d50" stroke-width="4" stroke-linecap="round"/></svg></div><div class="apartment-task" id="apartment-task">AALI IS JUST WANDERING AROUND</div><div class="room-label">AALI'S ROOM <span>DO NOT DISTURB (YOU CAN DISTURB)</span></div>
 <figure class="wall-frame"><img src="aali-childhood.jpg" alt="Aali as a little girl"><figcaption>THE ORIGINAL MAIN CHARACTER</figcaption></figure>
 <figure class="album-poster album-wasteland"><img src="https://cdn.albumoftheyear.org/album/2022/437857-wasteland-1.jpg" alt="Wasteland by Brent Faiyaz album cover"><figcaption>BRENT FAIYAZ · WASTELAND</figcaption></figure>
 <figure class="album-poster album-sonder"><img src="https://miro.medium.com/v2/resize%3Afit%3A1200/1%2AWBNeXWxUsvWrkWIl0LsB7Q.png" alt="Sonder Son by Brent Faiyaz album cover"><figcaption>BRENT FAIYAZ · SONDER SON</figcaption></figure>
@@ -468,6 +499,37 @@ document.getElementById("pop-close").addEventListener("click",()=>pop.classList.
 const surprises=["Aali's greatness has been detected in 14 different dimensions.","Achievement unlocked: professional vibe curator.","Aali has been awarded one (1) imaginary crown.","Breaking news: still gorgeous. Investigation ongoing.","Secret statistic: 10/10 presence, 0/10 chance of being ordinary."];
 document.getElementById("surprise-button").addEventListener("click",()=>{const data=surprises[Math.floor(Math.random()*surprises.length)];document.getElementById("pop-kicker").textContent="RANDOM EVENT / UNLOCKED";document.getElementById("pop-title").textContent="Well, look what you found.";document.getElementById("pop-copy").textContent=data;pop.classList.add("show");});
 
+/* AALI'S TINY DAILY ROUTINE */
+(()=>{
+ const person=document.getElementById("aali-walker"),task=document.getElementById("apartment-task"),speech=document.getElementById("aali-speech"),room=document.querySelector(".room");
+ if(!person||!room)return;
+ const activities=[
+  ["GETTING A SNACK","🍪","Aali has entered the kitchen. Important business."],
+  ["CHECKING HER PHONE","📱","Probably ignoring notifications."],
+  ["WATERING THE PLANT","💧","The plant is the only one getting attention."],
+  ["PICKING A SONG","🎧","Soundtrack selection is serious business."],
+  ["DOING ABSOLUTELY NOTHING","…","A productive use of time, apparently."],
+  ["SITTING AT HER DESK","💻","Busy being nonchalant."],
+  ["DANCING FOR NO REASON","♫","Nobody asked. She did it anyway."]
+ ];
+ let busy=false;
+ function wander(){
+  if(busy)return;
+  const bounds=room.getBoundingClientRect();
+  const x=8+Math.random()*78,y=43+Math.random()*35;
+  person.classList.remove("tasking");person.classList.add("walking");
+  person.style.left=x+"%";person.style.top=y+"%";
+  person.style.transform=x<44?"scaleX(-1)":"scaleX(1)";
+  const wait=1700+Math.random()*1100;
+  setTimeout(()=>{
+   person.classList.remove("walking");person.classList.add("tasking");
+   const a=activities[Math.floor(Math.random()*activities.length)];
+   task.textContent=a[0];speech.textContent=a[1];
+   setTimeout(()=>{person.classList.remove("tasking");speech.textContent="";wander();},2200+Math.random()*2200);
+  },wait);
+ }
+ setTimeout(wander,1200);
+})();
 /* STAR CATCHER: a different kind of interaction */
 (()=>{
  const field=document.getElementById("star-field"),start=document.getElementById("star-start"),scoreEl=document.getElementById("star-score"),timeEl=document.getElementById("star-time"),message=document.getElementById("star-message");
