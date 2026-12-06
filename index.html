@@ -723,6 +723,53 @@ section:not(.hero){animation:section-arrive .7s ease both}
 @media(max-height:760px){.lock-time{font-size:55px}.iphone-lock{padding-top:16px}.lock-caption{margin-bottom:16px}.lock-keypad{gap:6px 12px}.lock-keypad button{height:47px;width:47px}}
 @media(max-width:380px){.iphone11{height:640px;min-height:600px}.iphone-lock{padding-left:20px;padding-right:20px}.lock-keypad{max-width:218px}}
 
+
+/* LOCK SCREEN MESSAGE NOTIFICATIONS + CONTROL CENTRE */
+.iphone-screen{filter:brightness(var(--screen-brightness,1))}
+.lock-caption{margin-bottom:9px}
+.lock-notifications{width:100%;display:grid;gap:7px;margin:0 0 10px}
+.lock-notification{width:100%;display:flex;align-items:center;gap:9px;text-align:left;padding:9px 11px;margin:0;border:1px solid #ffffffa8;border-radius:13px;background:#f7fbffd9;color:#183b59;box-shadow:0 5px 16px #315d7c16;backdrop-filter:blur(12px)}
+.lock-notification:hover{transform:none;background:#fff}
+.notification-icon{width:23px;height:23px;flex:none;border-radius:7px;background:linear-gradient(145deg,#70dc8c,#20a64a);color:#fff;display:grid;place-items:center;font-size:12px}
+.notification-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:2px}
+.notification-copy b{font:700 10px 'DM Sans',sans-serif}
+.notification-copy small{font:10px 'DM Sans',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lock-notification time{font:8px 'DM Mono',monospace;color:#8099ad}
+.lock-prompt{font-size:10px;margin-bottom:7px}
+.lock-keypad{gap:6px 12px}
+.lock-keypad button{height:45px;width:45px;font-size:21px!important}
+.lock-error{margin-bottom:3px}
+.lock-emergency{padding-bottom:5px}
+.phone-time-divider{text-align:center;margin:13px 0;color:#91a4b4;font:9px 'DM Mono',monospace}
+.phone-cc-trigger{position:absolute;right:16px;top:10px;z-index:3;width:31px;height:27px;padding:0;margin:0;border:1px solid #ffffff9c;border-radius:9px;background:#ffffff75;color:#315d7c;font:18px 'DM Sans',sans-serif;backdrop-filter:blur(8px)}
+.phone-cc-trigger:hover{transform:none;background:#ffffffb8}
+.phone-control-center{position:absolute;inset:0;z-index:14;padding:30px 20px 24px;background:linear-gradient(155deg,#e8f5ffef,#a8cbe8f2 55%,#ddecf9f5);backdrop-filter:blur(24px);display:flex;flex-direction:column;gap:13px;transform:translateY(-105%);opacity:0;pointer-events:none;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .25s}
+.phone-control-center.active{transform:translateY(0);opacity:1;pointer-events:auto}
+.cc-grabber{width:38px;height:4px;border-radius:8px;background:#7599b5;align-self:center;margin-bottom:2px}
+.cc-heading{display:flex;justify-content:space-between;align-items:center;font:700 18px 'DM Sans',sans-serif;color:#183b59}
+.cc-heading button{margin:0;padding:0;width:28px;height:28px;border-radius:50%;background:#ffffff85;color:#315d7c;font:20px 'DM Sans',sans-serif}
+.cc-connectivity{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.cc-toggle{margin:0;min-height:62px;padding:9px 10px;border-radius:14px;background:#ffffff78;color:#315d7c;border:1px solid #ffffffa8;display:flex;align-items:center;gap:10px;text-align:left}
+.cc-toggle b{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#ffffffb8;font-size:17px}
+.cc-toggle span{font:600 10px 'DM Sans',sans-serif}
+.cc-toggle.active{background:#315d7c;color:white}
+.cc-toggle.active b{background:#ffffff30}
+.cc-slider-card{padding:12px 13px;border-radius:15px;background:#ffffff8c;border:1px solid #ffffffa8}
+.cc-slider-card>div{display:flex;align-items:center;gap:8px;color:#315d7c}
+.cc-slider-card>div span{font-size:18px}
+.cc-slider-card>div b{font:600 10px 'DM Sans',sans-serif;flex:1}
+.cc-slider-card output{font:9px 'DM Mono',monospace;color:#6e8ca5}
+.cc-slider-card input{width:100%;margin:12px 0 0;accent-color:#315d7c}
+.cc-media{display:flex;align-items:center;gap:11px;padding:12px;border-radius:15px;background:#ffffffa8;color:#183b59}
+.cc-album{width:40px;height:40px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(145deg,#315d7c,#91b8d6);color:white;font-size:18px}
+.cc-media div{display:flex;flex:1;flex-direction:column;gap:3px}
+.cc-media b{font:600 11px 'DM Sans',sans-serif}
+.cc-media small{font:9px 'DM Sans',sans-serif;color:#7894aa}
+.cc-media>span:last-child{font-size:17px}
+.cc-footnote{margin-top:auto;text-align:center;color:#7796ae;font:8px 'DM Mono',monospace;letter-spacing:1px}
+@media(max-height:760px){.lock-time{font-size:49px}.lock-caption{margin-bottom:6px}.lock-notifications{gap:5px;margin-bottom:7px}.lock-notification{padding:7px 9px}.lock-keypad{gap:4px 10px}.lock-keypad button{height:41px;width:41px}.lock-emergency{padding-bottom:2px}}
+@media(max-width:380px){.lock-notification{padding:7px}.notification-copy small{font-size:9px}.phone-control-center{padding:26px 16px 20px;gap:10px}}
+
 </style>
 </head>
 <body>
@@ -887,6 +934,14 @@ section:not(.hero){animation:section-arrive .7s ease both}
           <div class="lock-date" id="lock-date">Sunday, December 6</div>
           <div class="lock-time" id="lock-time">9:41</div>
           <div class="lock-caption">Aali's iPhone</div>
+          <div class="lock-notifications" aria-label="Recent message notifications">
+            <button type="button" class="lock-notification" data-lock-message>
+              <span class="notification-icon">●</span><span class="notification-copy"><b>You</b><small>I lowk miss her</small></span><time>now</time>
+            </button>
+            <button type="button" class="lock-notification" data-lock-message>
+              <span class="notification-icon">●</span><span class="notification-copy"><b>You</b><small>I can't wait to see her</small></span><time>now</time>
+            </button>
+          </div>
           <div class="lock-prompt">Enter Passcode</div>
           <div class="lock-dots" id="lock-dots" aria-label="Passcode progress"><i></i><i></i><i></i><i></i></div>
           <div class="lock-error" id="lock-error" aria-live="polite"></div>
@@ -899,6 +954,7 @@ section:not(.hero){animation:section-arrive .7s ease both}
           <div class="lock-emergency">Emergency&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cancel</div>
         </div>
         <div class="iphone-home" id="iphone-home" style="display:none">
+          <button type="button" class="phone-cc-trigger" id="phone-control-toggle" aria-label="Open Control Centre">☷</button>
           <div class="iphone-date" id="phone-date">MONDAY, DECEMBER 6</div>
           <div class="iphone-greeting">Hey, Aali.</div>
           <div class="iphone-app-grid">
@@ -918,6 +974,20 @@ section:not(.hero){animation:section-arrive .7s ease both}
             <button class="iphone-app" data-phone-app="photos"><span class="iphone-app-icon app-photos"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="translate(24 24)"><path fill="#ff5b62" d="M0-19C8-19 10-8 4-3C-2 1-9-5-7-12C-6-16-3-19 0-19Z"/><path fill="#ffb44a" d="M19 0C19 8 8 10 3 4C-1-2 5-9 12-7C16-6 19-3 19 0Z"/><path fill="#65c96b" d="M0 19C-8 19-10 8-4 3C2-1 9 5 7 12C6 16 3 19 0 19Z"/><path fill="#4ba9f5" d="M-19 0C-19-8-8-10-3-4C1 2-5 9-12 7C-16 6-19 3-19 0Z"/><path fill="#a477ef" d="M-13-13C-7-19 2-13 1-5C0 2-9 3-13-3C-15-6-15-10-13-13Z"/><circle r="4" fill="#fff"/></g></svg></span><span class="iphone-app-label">Photos</span></button>
             <button class="iphone-app" data-phone-app="music"><span class="iphone-app-icon app-music"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M30 8v23a7 7 0 1 1-4-6V14l16-4v17a7 7 0 1 1-4-6V6Z"/></svg></span><span class="iphone-app-label">Music</span></button>
           </div>
+        </div>
+        <div class="phone-control-center" id="phone-control-center" aria-hidden="true">
+          <div class="cc-grabber"></div>
+          <div class="cc-heading"><span>Control Centre</span><button type="button" id="phone-cc-close" aria-label="Close Control Centre">×</button></div>
+          <div class="cc-connectivity">
+            <button type="button" class="cc-toggle active" data-cc-toggle><b>⌁</b><span>Airplane Mode</span></button>
+            <button type="button" class="cc-toggle active" data-cc-toggle><b>◉</b><span>Wi-Fi</span></button>
+            <button type="button" class="cc-toggle active" data-cc-toggle><b>ᛒ</b><span>Bluetooth</span></button>
+            <button type="button" class="cc-toggle" data-cc-toggle><b>☾</b><span>Focus</span></button>
+          </div>
+          <div class="cc-slider-card"><div><span>☼</span><b>Display brightness</b><output id="cc-brightness-value">78%</output></div><input id="cc-brightness" type="range" min="15" max="100" value="78" aria-label="Display brightness"></div>
+          <div class="cc-slider-card"><div><span>◖</span><b>Volume</b><output id="cc-volume-value">42%</output></div><input id="cc-volume" type="range" min="0" max="100" value="42" aria-label="Volume"></div>
+          <div class="cc-media"><span class="cc-album">♫</span><div><b>Not Like Usual</b><small>Brent Faiyaz · Music</small></div><span>Ⅱ</span></div>
+          <p class="cc-footnote">AALI'S IPHONE 11 · CONTROL CENTRE</p>
         </div>
         <div class="iphone-view" id="iphone-view">
           <div class="iphone-view-head"><button class="iphone-back" id="phone-back">‹ Home</button><b id="phone-view-title">Messages</b><span style="width:42px"></span></div>
@@ -1187,7 +1257,7 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
  lockDate.textContent=lockNow.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
 
  const pages={
- messages:{title:"Messages",html:'<div class="phone-muted">MESSAGES · DEMO CONVERSATIONS</div><div class="phone-thread"><b>Aali 💗</b><p>you: what are you doinggg</p><p>Aali: nothing muchh 😭</p></div><div class="phone-bubble incoming">did you see that outfit??</div><div class="phone-bubble outgoing">the one you sent? yeah it was actually so good</div><div class="phone-bubble incoming">RIGHTTT</div><div class="phone-thread"><b>Bestie</b><p>Bestie: send me the song name again</p><p class="phone-muted">Brent Faiyaz is apparently a recurring topic.</p></div><div class="phone-bubble outgoing">you already know the answer 😭</div>'},
+ messages:{title:"Messages",html:'<div class="phone-muted">IMESSAGE · TODAY</div><div class="phone-thread"><b>You</b><p>iMessage · Delivered</p></div><div class="phone-time-divider">Today</div><div class="phone-bubble incoming">I lowk miss her</div><div class="phone-bubble incoming">I can\'t wait to see her</div><p class="phone-muted" style="margin-top:16px">Two messages from you, saved in Aali\'s fictional inbox.</p><div class="phone-thread" style="margin-top:18px"><b>Aali 💗</b><p>you: what are you doinggg</p><p>Aali: nothing muchh 😭</p></div><div class="phone-bubble incoming">did you see that outfit??</div><div class="phone-bubble outgoing">the one you sent? yeah it was actually so good</div><div class="phone-bubble incoming">RIGHTTT</div><div class="phone-thread"><b>Bestie</b><p>Bestie: send me the song name again</p><p class="phone-muted">Brent Faiyaz is apparently a recurring topic.</p></div><div class="phone-bubble outgoing">you already know the answer 😭</div>'},
  photos:{title:"Photos",html:'<div class="phone-muted" style="margin-bottom:12px">RECENTS · A FEW FAVOURITES</div><div class="phone-photo-grid"><div class="phone-photo"><img src="aali-childhood.jpg" alt="Aali childhood photo"></div><div class="phone-photo" style="background:linear-gradient(145deg,#f3dce8,#d9eafa);font-size:24px">✿<br><small>little things</small></div><div class="phone-photo" style="background:linear-gradient(145deg,#c4dff4,#739fc0);font-size:24px">☁<br><small>sky archive</small></div><div class="phone-photo" style="background:linear-gradient(145deg,#f5e6c6,#d9b6a1);font-size:24px">♡<br><small>favourites</small></div></div><p class="phone-muted" style="margin-top:12px">A tiny sample gallery. More memories can be added when you have photos.</p>'},
  camera:{title:"Camera",html:'<div style="height:290px;border-radius:18px;background:linear-gradient(145deg,#182f43,#527c9b 55%,#d2e8f8);display:grid;place-items:center;color:#fff;text-align:center"><div><div style="font-size:48px">◉</div><b style="font:10px DM Mono,monospace;letter-spacing:2px">CAMERA READY</b><p style="font-size:10px;opacity:.8;margin-top:8px">A pretend camera, obviously.</p></div></div><button class="phone-play" id="phone-shutter">TAKE A SNAPSHOT</button><p class="phone-muted" id="phone-camera-caption">No photo saved. This is just a playful camera screen.</p>'},
  notes:{title:"Notes",html:'<div class="phone-muted">ALL NOTES · 3 ITEMS</div><div class="phone-note"><b>things to remember ♡</b><p>get more lilies<br>save that song<br>take more pictures<br>be a little less nonchalant (allegedly)</p></div><div class="phone-note"><b>little wishlist</b><p>flowers, good music, pretty skies, thoughtful surprises.</p></div><div class="phone-note"><b>random thought</b><p>maybe the small things are actually the big things.</p></div>'},
@@ -1196,6 +1266,21 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
  weather:{title:"Weather",html:'<div style="text-align:center;padding:30px 0"><div style="font-size:64px;color:#e9b94e">☀</div><div style="font-size:40px;font-weight:700;color:#315d7c">Sunny-ish</div><p class="phone-muted">A pretend forecast for this little phone.</p></div><div class="phone-note"><b>Forecast</b><p>Bright skies, a little breeze, and absolutely no reason to stay indoors all day.</p></div><p class="phone-muted">Not live weather data.</p>'},
  settings:{title:"Settings",html:'<div class="phone-muted">IPHONE 11 · DEVICE SETTINGS</div><div class="phone-setting"><span>Airplane Mode</span><span>Off</span></div><div class="phone-setting"><span>Wi-Fi</span><span>Connected</span></div><div class="phone-setting"><span>Bluetooth</span><span>On</span></div><div class="phone-setting"><span>Wallpaper</span><span>Blue skies</span></div><div class="phone-setting"><span>About</span><span>Aali&#39;s iPhone</span></div><p class="phone-muted" style="margin-top:14px">Not an actual device settings panel. Just the aesthetic.</p>'}
  };
+ 
+ const control=document.getElementById("phone-control-center"),controlToggle=document.getElementById("phone-control-toggle");
+ function setControl(open){control?.classList.toggle("active",open);control?.setAttribute("aria-hidden",String(!open));}
+ controlToggle?.addEventListener("click",()=>setControl(true));
+ document.getElementById("phone-cc-close")?.addEventListener("click",()=>setControl(false));
+ control?.querySelectorAll("[data-cc-toggle]").forEach(btn=>btn.addEventListener("click",()=>{btn.classList.toggle("active");}));
+ const brightness=document.getElementById("cc-brightness"),brightnessValue=document.getElementById("cc-brightness-value");
+ brightness?.addEventListener("input",()=>{const value=Number(brightness.value);brightnessValue.textContent=value+"%";const screen=document.querySelector(".iphone-screen");screen?.style.setProperty("--screen-brightness",String(value/100));});
+ const volume=document.getElementById("cc-volume"),volumeValue=document.getElementById("cc-volume-value");
+ volume?.addEventListener("input",()=>{volumeValue.textContent=volume.value+"%";});
+ document.querySelectorAll("[data-lock-message]").forEach(btn=>btn.addEventListener("click",()=>{error.textContent="Enter passcode to view messages.";keypad.scrollIntoView({block:"nearest"});}));
+ // A downward swipe from the top edge opens Control Centre, like the phone gesture.
+ const screen=document.querySelector(".iphone-screen");let touchStartY=null;
+ screen?.addEventListener("touchstart",event=>{touchStartY=event.touches[0]?.clientY??null;},{passive:true});
+ screen?.addEventListener("touchend",event=>{const end=event.changedTouches[0]?.clientY;if(touchStartY!==null&&touchStartY<90&&end-touchStartY>55&&home.style.display!=="none")setControl(true);touchStartY=null;},{passive:true});
  function openApp(name){const page=pages[name];if(!page)return;title.textContent=page.title;content.innerHTML=page.html;home.style.display="none";view.classList.add("active");const shutter=document.getElementById("phone-shutter");if(shutter)shutter.addEventListener("click",()=>{const cap=document.getElementById("phone-camera-caption");cap.textContent="SNAPSHOT TAKEN · saved to this imaginary camera roll.";shutter.textContent="SNAPSHOT TAKEN ✓";});}
  function goHome(){view.classList.remove("active");home.style.display="flex";content.innerHTML="";}
  home.addEventListener("click",e=>{const app=e.target.closest("[data-phone-app]");if(app)openApp(app.dataset.phoneApp);});
