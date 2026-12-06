@@ -628,6 +628,69 @@ section:not(.hero){animation:section-arrive .7s ease both}
 @keyframes tidy-sweep{to{transform:rotate(48deg) translateX(5px)}}
 .apartment-room .aali-walker.action-hair .arm-b{animation:hair-check .9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
 @keyframes hair-check{to{transform:rotate(-48deg) translateY(-5px)}}
+
+/* AALI'S IPHONE 11 */
+.phone-section{padding:88px 7%;background:linear-gradient(145deg,#e5f3ff,#c9e4f8 55%,#edf7ff);overflow:hidden}
+.phone-heading{max-width:850px;margin:0 auto 38px;text-align:center}
+.phone-heading h2{font-size:clamp(38px,6vw,65px);margin:8px 0 12px}
+.phone-heading p{color:#6489a5;font-size:13px;line-height:1.7}
+.phone-stage{display:flex;justify-content:center;align-items:center;gap:50px;max-width:950px;margin:auto;flex-wrap:wrap}
+.iphone11{width:min(340px,88vw);height:690px;max-height:82vh;min-height:610px;padding:10px;background:linear-gradient(135deg,#34383e,#050608 32%,#25282d 75%,#090a0c);border:2px solid #59616b;border-radius:49px;box-shadow:0 30px 65px #274d6b55, inset 0 0 0 2px #08090b;position:relative}
+.iphone11:before{content:"";position:absolute;left:-4px;top:135px;width:3px;height:48px;border-radius:4px;background:#69717b;box-shadow:0 66px 0 #69717b}
+.iphone11:after{content:"";position:absolute;right:-4px;top:170px;width:3px;height:82px;border-radius:4px;background:#69717b}
+.iphone-screen{height:100%;border-radius:39px;overflow:hidden;position:relative;background:#dceeff;color:#183b59;isolation:isolate}
+.iphone-wallpaper{position:absolute;inset:0;background:radial-gradient(ellipse at 20% 18%,#fff9 0 3%,transparent 28%),radial-gradient(ellipse at 80% 70%,#9cc9eb 0 3%,transparent 35%),linear-gradient(145deg,#d8edff,#91bde0 48%,#e9f5ff);z-index:-1}
+.iphone-status{height:35px;padding:10px 22px 0;display:flex;justify-content:space-between;font:600 10px 'DM Sans',sans-serif;color:#173b59;position:relative;z-index:5}
+.iphone-status-right{letter-spacing:2px}
+.iphone-notch{position:absolute;z-index:7;top:0;left:50%;transform:translateX(-50%);width:122px;height:26px;border-radius:0 0 17px 17px;background:#050608}
+.iphone-notch:after{content:"";position:absolute;right:18px;top:8px;width:7px;height:7px;border-radius:50%;background:#152b3b;box-shadow:0 0 0 2px #0c141c}
+.iphone-home{height:calc(100% - 35px);padding:36px 17px 18px;display:flex;flex-direction:column;position:relative}
+.iphone-date{text-align:center;font:10px 'DM Mono',monospace;letter-spacing:1.5px;color:#315d7c;text-shadow:0 1px 8px #fff9}
+.iphone-greeting{text-align:center;font:700 29px 'DM Sans',sans-serif;letter-spacing:-1.5px;margin:5px 0 24px;color:#183b59;text-shadow:0 1px 12px #fff8}
+.iphone-app-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:19px 8px}
+.iphone-app{appearance:none;border:0;margin:0;padding:0;background:transparent;color:#183b59;display:flex;align-items:center;flex-direction:column;gap:5px;cursor:pointer;min-width:0}
+.iphone-app:hover{transform:translateY(-2px);background:transparent}
+.iphone-app-icon{width:51px;height:51px;border-radius:14px;display:grid;place-items:center;font-size:25px;box-shadow:0 4px 10px #173b5928;position:relative}
+.iphone-app-label{font:9px 'DM Sans',sans-serif;font-weight:600;color:#183b59;text-shadow:0 1px 5px #fff}
+.app-messages{background:linear-gradient(145deg,#76d58c,#21a64a);color:white}.app-photos{background:linear-gradient(145deg,#fff,#e8d9ff);color:#e36a9c}.app-camera{background:linear-gradient(145deg,#59616c,#16191e);color:white}.app-notes{background:linear-gradient(145deg,#fff6b5,#f2c94c);color:#8b7023}.app-music{background:linear-gradient(145deg,#ff8aa8,#e92d63);color:white}.app-calendar{background:#fff;color:#d84c56}.app-weather{background:linear-gradient(145deg,#8fd4ff,#448bd4);color:#fff}.app-settings{background:linear-gradient(145deg,#cbd3db,#7d8a98);color:#fff}
+.iphone-app-icon .badge-dot{position:absolute;right:-4px;top:-4px;background:#f04b58;color:#fff;border:1.5px solid #fff;border-radius:99px;min-width:17px;height:17px;font:9px 'DM Sans';display:grid;place-items:center}
+.iphone-widget{margin-top:auto;margin-bottom:17px;padding:13px 15px;border:1px solid #ffffff9c;background:#ffffff78;backdrop-filter:blur(12px);border-radius:17px;box-shadow:0 7px 22px #315d7c1c}
+.iphone-widget-top{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:1px;color:#527b9a}
+.iphone-widget strong{display:block;font:italic 17px 'Playfair Display',serif;margin-top:7px;color:#183b59}
+.iphone-dock{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:10px;border-radius:20px;background:#ffffff78;backdrop-filter:blur(14px)}
+.iphone-dock .iphone-app-icon{width:48px;height:48px}
+.iphone-dock .iphone-app-label{display:none}
+.iphone-homebar{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);width:105px;height:4px;border-radius:9px;background:#173b59a8;z-index:15}
+.iphone-view{position:absolute;inset:35px 0 0;background:#f7fbff;z-index:10;display:none;flex-direction:column;overflow:hidden}
+.iphone-view.active{display:flex;animation:phone-open .22s ease-out}
+@keyframes phone-open{from{opacity:.4;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+.iphone-view-head{height:51px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 15px;border-bottom:1px solid #dce9f3;background:#f8fbff}
+.iphone-view-head b{font:700 15px 'DM Sans',sans-serif;color:#183b59}
+.iphone-back{border:0!important;background:transparent!important;color:#4386b2!important;margin:0!important;padding:7px 0!important;font:11px 'DM Sans',sans-serif!important;letter-spacing:0!important}
+.iphone-view-content{padding:17px;overflow:auto;flex:1}
+.phone-muted{font-size:11px;color:#8099ad;line-height:1.6}
+.phone-thread{padding:13px 0;border-bottom:1px solid #e4edf5}
+.phone-thread b{font-size:12px;color:#234b69}.phone-thread p{font-size:11px;color:#7790a4;margin-top:4px}
+.phone-bubble{max-width:85%;padding:10px 12px;border-radius:16px;margin:10px 0;font-size:11px;line-height:1.5;background:#e7edf3;color:#294b63}
+.phone-bubble.outgoing{margin-left:auto;background:#8bd69c;color:#164c2c;border-bottom-right-radius:5px}
+.phone-bubble.incoming{border-bottom-left-radius:5px}
+.phone-photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.phone-photo{aspect-ratio:1;border-radius:11px;overflow:hidden;background:linear-gradient(145deg,#d8eaff,#aacde8);display:grid;place-items:center;color:#527b9a;text-align:center;font:10px 'DM Mono',monospace}
+.phone-photo img{width:100%;height:100%;object-fit:cover}
+.phone-note{padding:13px 0;border-bottom:1px solid #e5edf4}.phone-note b{font-size:13px}.phone-note p{font:12px/1.6 'DM Sans',sans-serif;color:#71899d;margin-top:5px}
+.phone-track{padding:15px 0;border-bottom:1px solid #e5edf4;display:flex;gap:12px;align-items:center}
+.phone-album{width:53px;height:53px;flex:none;border-radius:8px;background:linear-gradient(145deg,#315d7c,#8db9d8);display:grid;place-items:center;color:#fff;font-size:19px}
+.phone-track b{font-size:11px;display:block}.phone-track small{font-size:10px;color:#8099ad}
+.phone-play{border:0!important;border-radius:99px!important;background:#183b59!important;padding:10px 15px!important;margin:14px 0!important;font:10px 'DM Mono',monospace!important;letter-spacing:1px!important}
+.phone-calendar{background:#fff;border:1px solid #e2eaf1;border-radius:12px;padding:15px;text-align:center}
+.phone-calendar strong{display:block;font-size:35px;color:#d65c68}.phone-calendar span{font:10px 'DM Mono',monospace;color:#8099ad}
+.phone-setting{padding:14px 0;border-bottom:1px solid #e5edf4;font-size:12px;display:flex;justify-content:space-between}
+.phone-side-note{max-width:260px;color:#52758f}
+.phone-side-note .section-label{margin-bottom:13px}.phone-side-note h3{font:italic 27px 'Playfair Display',serif;color:#183b59;margin-bottom:12px}.phone-side-note p{font-size:13px;line-height:1.8;color:#6489a5}
+.phone-side-note ul{margin:16px 0 0 17px;color:#6489a5;font-size:12px;line-height:2}
+@media(max-width:650px){.phone-section{padding:65px 5%}.phone-stage{gap:26px}.iphone11{height:650px;min-height:610px}.phone-side-note{max-width:340px;text-align:center}.phone-side-note ul{text-align:left;display:inline-block}}
+@media(prefers-reduced-motion:reduce){.iphone-view.active{animation:none}}
+
 </style>
 </head>
 <body>
@@ -835,6 +898,56 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="seal">OFFICIAL INVESTIGATION RESULT</div><div class="section-label" style="margin-top:35px">04 / FINAL VERDICT</div><h2>100%<br>GOATED.</h2><p>Case reviewed. Allegations examined. Greatness confirmed.</p>
 <button onclick="compliment()">GENERATE AALI PROPAGANDA ↗</button><div id="compliment"></div>
 </section>
+
+<section class="phone-section" id="aali-phone">
+  <div class="phone-heading">
+    <div class="section-label">A LITTLE DIGITAL DETOUR / 006</div>
+    <h2>Aali's <em>iPhone.</em></h2>
+    <p>An unofficial peek at the home screen. Fictional messages, notes and little details made for this project.</p>
+  </div>
+  <div class="phone-stage">
+    <div class="iphone11" aria-label="Interactive iPhone 11 mockup">
+      <div class="iphone-screen">
+        <div class="iphone-wallpaper"></div>
+        <div class="iphone-notch"></div>
+        <div class="iphone-status"><span id="phone-clock">9:41</span><span class="iphone-status-right">●●● ᴡɪғɪ ▰</span></div>
+        <div class="iphone-home" id="iphone-home">
+          <div class="iphone-date" id="phone-date">MONDAY, DECEMBER 6</div>
+          <div class="iphone-greeting">Hey, Aali.</div>
+          <div class="iphone-app-grid">
+            <button class="iphone-app" data-phone-app="messages"><span class="iphone-app-icon app-messages">●<i class="badge-dot">2</i></span><span class="iphone-app-label">Messages</span></button>
+            <button class="iphone-app" data-phone-app="photos"><span class="iphone-app-icon app-photos">✿</span><span class="iphone-app-label">Photos</span></button>
+            <button class="iphone-app" data-phone-app="camera"><span class="iphone-app-icon app-camera">◉</span><span class="iphone-app-label">Camera</span></button>
+            <button class="iphone-app" data-phone-app="notes"><span class="iphone-app-icon app-notes">▤</span><span class="iphone-app-label">Notes</span></button>
+            <button class="iphone-app" data-phone-app="music"><span class="iphone-app-icon app-music">♫</span><span class="iphone-app-label">Music</span></button>
+            <button class="iphone-app" data-phone-app="calendar"><span class="iphone-app-icon app-calendar">▦</span><span class="iphone-app-label">Calendar</span></button>
+            <button class="iphone-app" data-phone-app="weather"><span class="iphone-app-icon app-weather">☀</span><span class="iphone-app-label">Weather</span></button>
+            <button class="iphone-app" data-phone-app="settings"><span class="iphone-app-icon app-settings">⚙</span><span class="iphone-app-label">Settings</span></button>
+          </div>
+          <div class="iphone-widget"><div class="iphone-widget-top"><span>NOW PLAYING</span><span>♫</span></div><strong>Brent Faiyaz, obviously.</strong></div>
+          <div class="iphone-dock">
+            <button class="iphone-app" data-phone-app="messages"><span class="iphone-app-icon app-messages">●</span><span class="iphone-app-label">Messages</span></button>
+            <button class="iphone-app" data-phone-app="camera"><span class="iphone-app-icon app-camera">◉</span><span class="iphone-app-label">Camera</span></button>
+            <button class="iphone-app" data-phone-app="photos"><span class="iphone-app-icon app-photos">✿</span><span class="iphone-app-label">Photos</span></button>
+            <button class="iphone-app" data-phone-app="music"><span class="iphone-app-icon app-music">♫</span><span class="iphone-app-label">Music</span></button>
+          </div>
+        </div>
+        <div class="iphone-view" id="iphone-view">
+          <div class="iphone-view-head"><button class="iphone-back" id="phone-back">‹ Home</button><b id="phone-view-title">Messages</b><span style="width:42px"></span></div>
+          <div class="iphone-view-content" id="phone-view-content"></div>
+        </div>
+        <div class="iphone-homebar"></div>
+      </div>
+    </div>
+    <aside class="phone-side-note">
+      <div class="section-label">DEVICE PROFILE / IPHONE 11</div>
+      <h3>A little digital world.</h3>
+      <p>Tap the apps on the phone to explore. The conversations and personal details are made-up demo content, not real messages or private information.</p>
+      <ul><li>Messages with playful fictional chats</li><li>A small photo gallery</li><li>Notes and calendar details</li><li>Brent Faiyaz mini music library</li><li>Camera interaction and settings</li></ul>
+    </aside>
+  </div>
+</section>
+
 <section class="video-section">
 <div class="section-label">05 / FINAL EXHIBIT</div>
 <h2>Subject in her<br><em>natural habitat.</em></h2>
@@ -1004,6 +1117,30 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
   if(active)return;score=0;time=15;active=true;field.innerHTML="";scoreEl.textContent="00";timeEl.textContent="15";start.textContent="SIDE QUEST ACTIVE";message.textContent="GO GO GO.";
   spawn();spawnTimer=setInterval(spawn,430);clock=setInterval(()=>{time--;timeEl.textContent=String(time).padStart(2,"0");if(time<=0)finish();},1000);
  });
+})();
+
+
+/* INTERACTIVE AALI IPHONE 11 */
+(()=>{
+ const home=document.getElementById("iphone-home"),view=document.getElementById("iphone-view"),title=document.getElementById("phone-view-title"),content=document.getElementById("phone-view-content");
+ if(!home||!view||!content)return;
+ const pages={
+ messages:{title:"Messages",html:'<div class="phone-muted">MESSAGES · DEMO CONVERSATIONS</div><div class="phone-thread"><b>Aali 💗</b><p>you: what are you doinggg</p><p>Aali: nothing muchh 😭</p></div><div class="phone-bubble incoming">did you see that outfit??</div><div class="phone-bubble outgoing">the one you sent? yeah it was actually so good</div><div class="phone-bubble incoming">RIGHTTT</div><div class="phone-thread"><b>Bestie</b><p>Bestie: send me the song name again</p><p class="phone-muted">Brent Faiyaz is apparently a recurring topic.</p></div><div class="phone-bubble outgoing">you already know the answer 😭</div>'},
+ photos:{title:"Photos",html:'<div class="phone-muted" style="margin-bottom:12px">RECENTS · A FEW FAVOURITES</div><div class="phone-photo-grid"><div class="phone-photo"><img src="aali-childhood.jpg" alt="Aali childhood photo"></div><div class="phone-photo" style="background:linear-gradient(145deg,#f3dce8,#d9eafa);font-size:24px">✿<br><small>little things</small></div><div class="phone-photo" style="background:linear-gradient(145deg,#c4dff4,#739fc0);font-size:24px">☁<br><small>sky archive</small></div><div class="phone-photo" style="background:linear-gradient(145deg,#f5e6c6,#d9b6a1);font-size:24px">♡<br><small>favourites</small></div></div><p class="phone-muted" style="margin-top:12px">A tiny sample gallery. More memories can be added when you have photos.</p>'},
+ camera:{title:"Camera",html:'<div style="height:290px;border-radius:18px;background:linear-gradient(145deg,#182f43,#527c9b 55%,#d2e8f8);display:grid;place-items:center;color:#fff;text-align:center"><div><div style="font-size:48px">◉</div><b style="font:10px DM Mono,monospace;letter-spacing:2px">CAMERA READY</b><p style="font-size:10px;opacity:.8;margin-top:8px">A pretend camera, obviously.</p></div></div><button class="phone-play" id="phone-shutter">TAKE A SNAPSHOT</button><p class="phone-muted" id="phone-camera-caption">No photo saved. This is just a playful camera screen.</p>'},
+ notes:{title:"Notes",html:'<div class="phone-muted">ALL NOTES · 3 ITEMS</div><div class="phone-note"><b>things to remember ♡</b><p>get more lilies<br>save that song<br>take more pictures<br>be a little less nonchalant (allegedly)</p></div><div class="phone-note"><b>little wishlist</b><p>flowers, good music, pretty skies, thoughtful surprises.</p></div><div class="phone-note"><b>random thought</b><p>maybe the small things are actually the big things.</p></div>'},
+ music:{title:"Music",html:'<div class="phone-muted">AALI'S ROTATION · FEATURED ARTIST</div><div style="text-align:center;padding:16px 0 8px"><div style="width:142px;height:142px;margin:auto;border-radius:15px;background:linear-gradient(145deg,#183b59,#8ab6d8);display:grid;place-items:center;color:white;font:italic 24px Playfair Display">sonder.</div><b style="display:block;margin-top:12px;font-size:14px">Brent Faiyaz</b><span class="phone-muted">A few tracks in rotation</span></div><div class="phone-track"><div class="phone-album">♫</div><div><b>butterflies.</b><small>Brent Faiyaz</small></div></div><audio controls preload="none" style="width:100%;margin-top:10px"><source src="Brent%20Faiyaz%20%E2%80%93%20butterflies.%20(Lyrics)%20Str8Lyrical.mp3" type="audio/mpeg"></audio><div class="phone-track"><div class="phone-album">✦</div><div><b>vanilla sky.</b><small>Brent Faiyaz</small></div></div><audio controls preload="none" style="width:100%;margin-top:10px"><source src="Brent%20Faiyaz%20-%20vanilla%20sky.%20%5BOfficial%20Visualizer%5D.mp3" type="audio/mpeg"></audio>'},
+ calendar:{title:"Calendar",html:'<div class="phone-calendar"><span>DECEMBER</span><strong>06</strong><span>SUNDAY · 2026</span></div><div class="phone-note"><b>Today's agenda</b><p>Be iconic<br>Listen to music<br>Drink something nice<br>Continue being Aali</p></div><p class="phone-muted" style="margin-top:12px">A fictional calendar preview.</p>'},
+ weather:{title:"Weather",html:'<div style="text-align:center;padding:30px 0"><div style="font-size:64px;color:#e9b94e">☀</div><div style="font-size:40px;font-weight:700;color:#315d7c">Sunny-ish</div><p class="phone-muted">A pretend forecast for this little phone.</p></div><div class="phone-note"><b>Forecast</b><p>Bright skies, a little breeze, and absolutely no reason to stay indoors all day.</p></div><p class="phone-muted">Not live weather data.</p>'},
+ settings:{title:"Settings",html:'<div class="phone-muted">IPHONE 11 · DEVICE SETTINGS</div><div class="phone-setting"><span>Airplane Mode</span><span>Off</span></div><div class="phone-setting"><span>Wi-Fi</span><span>Connected</span></div><div class="phone-setting"><span>Bluetooth</span><span>On</span></div><div class="phone-setting"><span>Wallpaper</span><span>Blue skies</span></div><div class="phone-setting"><span>About</span><span>Aali's iPhone</span></div><p class="phone-muted" style="margin-top:14px">Not an actual device settings panel. Just the aesthetic.</p>'}
+ };
+ function openApp(name){const page=pages[name];if(!page)return;title.textContent=page.title;content.innerHTML=page.html;home.style.display="none";view.classList.add("active");const shutter=document.getElementById("phone-shutter");if(shutter)shutter.addEventListener("click",()=>{const cap=document.getElementById("phone-camera-caption");cap.textContent="SNAPSHOT TAKEN · saved to this imaginary camera roll.";shutter.textContent="SNAPSHOT TAKEN ✓";});}
+ function goHome(){view.classList.remove("active");home.style.display="flex";content.innerHTML="";}
+ home.addEventListener("click",e=>{const app=e.target.closest("[data-phone-app]");if(app)openApp(app.dataset.phoneApp);});
+ document.getElementById("phone-back").addEventListener("click",goHome);
+ const now=new Date();const clock=document.getElementById("phone-clock"),date=document.getElementById("phone-date");
+ clock.textContent=now.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"});
+ date.textContent=now.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}).toUpperCase();
 })();
 
 </script>
