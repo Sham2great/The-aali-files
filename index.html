@@ -108,6 +108,29 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .soundtrack audio{display:block;width:100%;margin-top:20px;accent-color:#315d7c}
 @media(max-width:600px){.soundtrack{padding:48px 7%}.soundtrack-card{padding:21px}}
 
+
+/* AALI OS + AURA SCANNER */
+.aali-os{padding:82px 9%;background:#d9ecfc;border-top:1px solid #c4dff4;border-bottom:1px solid #c4dff4}
+.os-shell{max-width:900px;margin:auto;background:#f5faff;border:1px solid #9fc4e1;box-shadow:12px 12px 0 #b7d7ef}
+.os-topbar{display:flex;justify-content:space-between;gap:12px;padding:13px 17px;background:#183b59;color:#eaf5ff;font:10px 'DM Mono',monospace;letter-spacing:1.5px}
+.os-body{display:grid;grid-template-columns:115px 1fr;min-height:310px}
+.os-dock{padding:18px 10px;background:#e2f1fc;border-right:1px solid #c4dff4;display:flex;flex-direction:column;gap:9px}
+.os-app{margin:0;padding:12px 5px;background:transparent;color:#315d7c;border:1px solid transparent;font:9px 'DM Mono',monospace;letter-spacing:.5px}
+.os-app:hover,.os-app.active{background:#fff;border-color:#a9cbe5;transform:none}
+.os-app span{display:block;font-size:23px;margin-bottom:7px}
+.os-window{padding:25px;min-width:0}
+.os-window small{font:10px 'DM Mono',monospace;letter-spacing:2px;color:#7da4c2}
+.os-window h3{font-size:clamp(24px,4vw,36px);color:#183b59;margin:13px 0}
+.os-window p{max-width:540px;color:#607f98;line-height:1.8;font-size:14px}
+.os-status{margin-top:24px;padding-top:13px;border-top:1px solid #d4e6f4;font:9px 'DM Mono',monospace;color:#8aa8bf;letter-spacing:1px}
+.aura-card{margin-top:22px;padding:20px;background:#eaf5ff;border:1px solid #c4dff4}
+.aura-readout{font:11px 'DM Mono',monospace;color:#5e86a5;letter-spacing:1px}
+.aura-track{height:9px;margin:15px 0;background:#c9e1f3;overflow:hidden;border-radius:99px}
+.aura-fill{height:100%;width:0;background:linear-gradient(90deg,#83b9df,#315d7c);transition:width 2.2s ease}
+.aura-result{min-height:25px;margin-top:12px;color:#183b59;font:italic 19px 'Playfair Display',serif}
+.scan-button{margin-top:18px}
+@media(max-width:600px){.aali-os{padding:58px 7%}.os-body{grid-template-columns:78px 1fr;min-height:330px}.os-dock{padding:12px 5px}.os-app{font-size:8px;padding:10px 2px}.os-app span{font-size:20px}.os-window{padding:18px 14px}.os-topbar{font-size:8px}}
+
 </style>
 </head>
 <body>
@@ -175,6 +198,29 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
       <source src="Brent%20Faiyaz%20-%20vanilla%20sky.%20%5BOfficial%20Visualizer%5D.mp3" type="audio/mpeg">
       Your browser does not support audio playback.
     </audio>
+  </div>
+</section>
+
+
+<section class="aali-os">
+  <div class="section-label">DIGITAL DIVISION / INTERACTIVE TERMINAL</div>
+  <h2>Welcome to <em>Aali OS.</em></h2>
+  <div class="os-shell">
+    <div class="os-topbar"><span>AALI_OS v1.0</span><span>USER: AUTHORIZED INVESTIGATOR</span></div>
+    <div class="os-body">
+      <div class="os-dock" aria-label="Aali OS apps">
+        <button class="os-app active" type="button" data-os-app="profile"><span>▣</span>PROFILE</button>
+        <button class="os-app" type="button" data-os-app="files"><span>▤</span>FILES</button>
+        <button class="os-app" type="button" data-os-app="scanner"><span>◎</span>SCANNER</button>
+      </div>
+      <div class="os-window" aria-live="polite">
+        <small id="os-kicker">SYSTEM DASHBOARD / 001</small>
+        <h3 id="os-title">Aali.exe is running.</h3>
+        <p id="os-copy">Welcome to the unofficial Aali operating system. Select an app on the left to access the highly classified information stored here.</p>
+        <div class="os-status" id="os-status">SYSTEM STATUS: OPERATIONAL · GREATNESS LEVEL: UNREASONABLE</div>
+        <div id="os-extra"></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -261,6 +307,69 @@ pourButton.addEventListener("click",()=>{
   refillCup();
   window.setTimeout(()=>pourScene.classList.remove("pouring"),1200);
 });
+
+/* AALI OS APP SWITCHING */
+const osApps = {
+  profile: {
+    kicker:"SYSTEM DASHBOARD / 001",
+    title:"Aali.exe is running.",
+    copy:"Welcome to the unofficial Aali operating system. Select an app on the left to access the highly classified information stored here.",
+    status:"SYSTEM STATUS: OPERATIONAL · GREATNESS LEVEL: UNREASONABLE",
+    extra:""
+  },
+  files: {
+    kicker:"DIRECTORY / CLASSIFIED",
+    title:"The evidence folder.",
+    copy:"Current records: questionable height claims, nonchalant allegations, confirmed gorgeousness and an unusually high concentration of greatness. All files remain under review.",
+    status:"6 RECORDS INDEXED · 0 CREDIBLE COUNTERARGUMENTS",
+    extra:""
+  },
+  scanner: {
+    kicker:"BIOMETRIC-ADJACENT NONSENSE / 003",
+    title:"Aura scanner ready.",
+    copy:"This highly unscientific device measures Aali's overall presence. Results are for entertainment purposes and are absolutely not peer reviewed.",
+    status:"SCANNER IDLE · SUBJECT: AALI",
+    extra:'<div class="aura-card"><div class="aura-readout" id="aura-readout">READY TO ANALYSE SUBJECT</div><div class="aura-track"><div class="aura-fill" id="aura-fill"></div></div><div class="aura-result" id="aura-result">Awaiting scan...</div><button class="scan-button" id="scan-button" type="button">INITIATE AURA SCAN ↗</button></div>'
+  }
+};
+const osKicker=document.getElementById("os-kicker");
+const osTitle=document.getElementById("os-title");
+const osCopy=document.getElementById("os-copy");
+const osStatus=document.getElementById("os-status");
+const osExtra=document.getElementById("os-extra");
+document.querySelectorAll("[data-os-app]").forEach(app=>{
+  app.addEventListener("click",()=>{
+    document.querySelectorAll("[data-os-app]").forEach(item=>item.classList.remove("active"));
+    app.classList.add("active");
+    const view=osApps[app.dataset.osApp];
+    osKicker.textContent=view.kicker;
+    osTitle.textContent=view.title;
+    osCopy.textContent=view.copy;
+    osStatus.textContent=view.status;
+    osExtra.innerHTML=view.extra;
+    if(app.dataset.osApp==="scanner"){
+      const scanButton=document.getElementById("scan-button");
+      scanButton.addEventListener("click",()=>{
+        const fill=document.getElementById("aura-fill");
+        const readout=document.getElementById("aura-readout");
+        const result=document.getElementById("aura-result");
+        scanButton.disabled=true;
+        scanButton.textContent="SCANNING...";
+        readout.textContent="ANALYSING PRESENCE...";
+        result.textContent="Collecting completely legitimate data.";
+        fill.style.width="0";
+        requestAnimationFrame(()=>{fill.style.width="100%";});
+        window.setTimeout(()=>{
+          readout.textContent="SCAN COMPLETE · CONFIDENCE: QUESTIONABLY HIGH";
+          result.textContent="999,999 aura points. System cannot explain this.";
+          scanButton.disabled=false;
+          scanButton.textContent="SCAN AGAIN ↻";
+        },2300);
+      });
+    }
+  });
+});
+
 </script>
 </body>
 </html>
