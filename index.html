@@ -770,6 +770,17 @@ section:not(.hero){animation:section-arrive .7s ease both}
 @media(max-height:760px){.lock-time{font-size:49px}.lock-caption{margin-bottom:6px}.lock-notifications{gap:5px;margin-bottom:7px}.lock-notification{padding:7px 9px}.lock-keypad{gap:4px 10px}.lock-keypad button{height:41px;width:41px}.lock-emergency{padding-bottom:2px}}
 @media(max-width:380px){.lock-notification{padding:7px}.notification-copy small{font-size:9px}.phone-control-center{padding:26px 16px 20px;gap:10px}}
 
+
+/* NATIVE-STYLE LOCK SCREEN SWIPE TO PASSCODE */
+.iphone-lock{touch-action:pan-y}
+.lock-passcode-panel{width:100%;display:flex;flex-direction:column;align-items:center;opacity:0;transform:translateY(34px);pointer-events:none;max-height:0;overflow:hidden;transition:opacity .25s ease,transform .3s ease,max-height .3s ease}
+.iphone-lock.passcode-visible .lock-passcode-panel{opacity:1;transform:translateY(0);pointer-events:auto;max-height:440px}
+.lock-swipe-hint{margin-top:auto;margin-bottom:7px;padding:10px 0 2px;width:100%;display:flex;flex-direction:column;align-items:center;gap:8px;background:transparent;color:#315d7c;border:0;font:9px 'DM Sans',sans-serif;letter-spacing:.5px}
+.lock-swipe-hint span{width:42px;height:4px;border-radius:5px;background:#315d7c8c}
+.lock-swipe-hint b{font-weight:500}
+.lock-notification{cursor:default}
+@media(prefers-reduced-motion:reduce){.lock-passcode-panel{transition:none}}
+
 </style>
 </head>
 <body>
@@ -936,12 +947,13 @@ section:not(.hero){animation:section-arrive .7s ease both}
           <div class="lock-caption">Aali's iPhone</div>
           <div class="lock-notifications" aria-label="Recent message notifications">
             <button type="button" class="lock-notification" data-lock-message>
-              <span class="notification-icon">●</span><span class="notification-copy"><b>You</b><small>I lowk miss her</small></span><time>now</time>
+              <span class="notification-icon">●</span><span class="notification-copy"><b>Shamar</b><small>I lowk miss her</small></span><time>now</time>
             </button>
             <button type="button" class="lock-notification" data-lock-message>
-              <span class="notification-icon">●</span><span class="notification-copy"><b>You</b><small>I can't wait to see her</small></span><time>now</time>
+              <span class="notification-icon">●</span><span class="notification-copy"><b>Shamar</b><small>I can't wait to see her</small></span><time>now</time>
             </button>
           </div>
+          <div class="lock-passcode-panel" id="lock-passcode-panel">
           <div class="lock-prompt">Enter Passcode</div>
           <div class="lock-dots" id="lock-dots" aria-label="Passcode progress"><i></i><i></i><i></i><i></i></div>
           <div class="lock-error" id="lock-error" aria-live="polite"></div>
@@ -952,6 +964,8 @@ section:not(.hero){animation:section-arrive .7s ease both}
             <span class="lock-empty"></span><button type="button" data-digit="0">0</button><button type="button" class="lock-delete" id="lock-delete">⌫</button>
           </div>
           <div class="lock-emergency">Emergency&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cancel</div>
+          </div>
+          <button type="button" class="lock-swipe-hint" id="lock-swipe-hint"><span></span><b>Swipe up to unlock</b></button>
         </div>
         <div class="iphone-home" id="iphone-home" style="display:none">
           <button type="button" class="phone-cc-trigger" id="phone-control-toggle" aria-label="Open Control Centre">☷</button>
@@ -1248,6 +1262,16 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
  let entered="";
  const correctCode="0067";
  function renderDots(){dots.querySelectorAll("i").forEach((dot,index)=>dot.classList.toggle("filled",index<entered.length));}
+ const passcodePanel=document.getElementById("lock-passcode-panel");
+ function showPasscode(){lock.classList.add("passcode-visible");passcodePanel?.setAttribute("aria-hidden","false");}
+ function hidePasscode(){lock.classList.remove("passcode-visible");passcodePanel?.setAttribute("aria-hidden","true");}
+ hidePasscode();
+ const swipeHint=document.getElementById("lock-swipe-hint");
+ swipeHint?.addEventListener("click",showPasscode);
+ let lockTouchStart=null;
+ lock.addEventListener("touchstart",event=>{lockTouchStart=event.touches[0]?.clientY??null;},{passive:true});
+ lock.addEventListener("touchend",event=>{const end=event.changedTouches[0]?.clientY;if(lockTouchStart!==null&&lockTouchStart-end>45)showPasscode();lockTouchStart=null;},{passive:true});
+
  function unlock(){lock.style.display="none";home.style.display="flex";error.textContent="";entered="";renderDots();}
  function addDigit(digit){if(entered.length>=4)return;entered+=digit;renderDots();if(entered.length===4){if(entered===correctCode){error.textContent="";setTimeout(unlock,180);}else{error.textContent="Incorrect passcode. Try again.";setTimeout(()=>{entered="";renderDots();error.textContent="";},850);}}}
  keypad.addEventListener("click",event=>{const button=event.target.closest("[data-digit]");if(button)addDigit(button.dataset.digit);});
@@ -1257,7 +1281,7 @@ document.getElementById("surprise-button").addEventListener("click",()=>{const d
  lockDate.textContent=lockNow.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
 
  const pages={
- messages:{title:"Messages",html:'<div class="phone-muted">IMESSAGE · TODAY</div><div class="phone-thread"><b>You</b><p>iMessage · Delivered</p></div><div class="phone-time-divider">Today</div><div class="phone-bubble incoming">I lowk miss her</div><div class="phone-bubble incoming">I can\'t wait to see her</div><p class="phone-muted" style="margin-top:16px">Two messages from you, saved in Aali\'s fictional inbox.</p><div class="phone-thread" style="margin-top:18px"><b>Aali 💗</b><p>you: what are you doinggg</p><p>Aali: nothing muchh 😭</p></div><div class="phone-bubble incoming">did you see that outfit??</div><div class="phone-bubble outgoing">the one you sent? yeah it was actually so good</div><div class="phone-bubble incoming">RIGHTTT</div><div class="phone-thread"><b>Bestie</b><p>Bestie: send me the song name again</p><p class="phone-muted">Brent Faiyaz is apparently a recurring topic.</p></div><div class="phone-bubble outgoing">you already know the answer 😭</div>'},
+ messages:{title:"Messages",html:'<div class="phone-muted">IMESSAGE · TODAY</div><div class="phone-thread"><b>Shamar</b><p>iMessage · Delivered</p></div><div class="phone-time-divider">Today</div><div class="phone-bubble incoming">I lowk miss her</div><div class="phone-bubble incoming">I can\'t wait to see her</div><p class="phone-muted" style="margin-top:16px">Two messages from you, saved in Aali\'s fictional inbox.</p><div class="phone-thread" style="margin-top:18px"><b>Aali 💗</b><p>you: what are you doinggg</p><p>Aali: nothing muchh 😭</p></div><div class="phone-bubble incoming">did you see that outfit??</div><div class="phone-bubble outgoing">the one you sent? yeah it was actually so good</div><div class="phone-bubble incoming">RIGHTTT</div><div class="phone-thread"><b>Bestie</b><p>Bestie: send me the song name again</p><p class="phone-muted">Brent Faiyaz is apparently a recurring topic.</p></div><div class="phone-bubble outgoing">you already know the answer 😭</div>'},
  photos:{title:"Photos",html:'<div class="phone-muted" style="margin-bottom:12px">RECENTS · A FEW FAVOURITES</div><div class="phone-photo-grid"><div class="phone-photo"><img src="aali-childhood.jpg" alt="Aali childhood photo"></div><div class="phone-photo" style="background:linear-gradient(145deg,#f3dce8,#d9eafa);font-size:24px">✿<br><small>little things</small></div><div class="phone-photo" style="background:linear-gradient(145deg,#c4dff4,#739fc0);font-size:24px">☁<br><small>sky archive</small></div><div class="phone-photo" style="background:linear-gradient(145deg,#f5e6c6,#d9b6a1);font-size:24px">♡<br><small>favourites</small></div></div><p class="phone-muted" style="margin-top:12px">A tiny sample gallery. More memories can be added when you have photos.</p>'},
  camera:{title:"Camera",html:'<div style="height:290px;border-radius:18px;background:linear-gradient(145deg,#182f43,#527c9b 55%,#d2e8f8);display:grid;place-items:center;color:#fff;text-align:center"><div><div style="font-size:48px">◉</div><b style="font:10px DM Mono,monospace;letter-spacing:2px">CAMERA READY</b><p style="font-size:10px;opacity:.8;margin-top:8px">A pretend camera, obviously.</p></div></div><button class="phone-play" id="phone-shutter">TAKE A SNAPSHOT</button><p class="phone-muted" id="phone-camera-caption">No photo saved. This is just a playful camera screen.</p>'},
  notes:{title:"Notes",html:'<div class="phone-muted">ALL NOTES · 3 ITEMS</div><div class="phone-note"><b>things to remember ♡</b><p>get more lilies<br>save that song<br>take more pictures<br>be a little less nonchalant (allegedly)</p></div><div class="phone-note"><b>little wishlist</b><p>flowers, good music, pretty skies, thoughtful surprises.</p></div><div class="phone-note"><b>random thought</b><p>maybe the small things are actually the big things.</p></div>'},
