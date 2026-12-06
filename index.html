@@ -98,6 +98,16 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 @keyframes steam-rise{0%{transform:translateY(12px);opacity:0}40%{opacity:.65}100%{transform:translateY(-10px);opacity:0}}
 @media(max-width:600px){.porridge-section{padding:45px 7%}.porridge-layout{align-items:flex-start;flex-direction:column}.porridge-bowl{align-self:center;margin-top:18px}}
 
+
+/* CASE SOUNDTRACK */
+.soundtrack{padding:58px 9%;background:#eaf5ff;border-top:1px solid #c9e1f3;border-bottom:1px solid #c9e1f3}
+.soundtrack-card{max-width:760px;margin:auto;padding:25px 28px;background:#f9fcff;border:1px solid #c9e1f3;box-shadow:8px 8px 0 #c5e2f8}
+.soundtrack-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.soundtrack-title{font-size:25px;color:#183b59;margin:8px 0 5px}
+.soundtrack-meta{font:10px 'DM Mono',monospace;letter-spacing:1px;color:#7296b0}
+.soundtrack audio{display:block;width:100%;margin-top:20px;accent-color:#315d7c}
+@media(max-width:600px){.soundtrack{padding:48px 7%}.soundtrack-card{padding:21px}}
+
 </style>
 </head>
 <body>
@@ -132,6 +142,24 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <div class="stamp">TOP SECRET<br>GOATED INDIVIDUAL</div>
 <div class="scroll">↓ SCROLL TO EXAMINE THE EVIDENCE</div>
 </header>
+
+<section class="soundtrack">
+  <div class="soundtrack-card">
+    <div class="soundtrack-top">
+      <div>
+        <div class="section-label">CASE SOUNDTRACK / 001</div>
+        <h2 class="soundtrack-title">A little <em>butterflies.</em></h2>
+        <p class="soundtrack-meta">BRENT FAIYAZ · THE AALI FILES</p>
+      </div>
+      <span class="seal">NOW PLAYING? YOU DECIDE.</span>
+    </div>
+    <audio controls preload="metadata">
+      <source src="Brent%20Faiyaz%20%E2%80%93%20butterflies.%20(Lyrics)%20Str8Lyrical.mp3" type="audio/mpeg">
+      Your browser does not support audio playback.
+    </audio>
+  </div>
+</section>
+
 <section class="intro">
 <div class="section-label">01 / CASE INTRODUCTION</div>
 <p class="intro-text">Every once in a while, someone comes along who makes being <strong>exceptionally amazing</strong> look effortless. Unfortunately, Aali appears to be one of those people.</p>
