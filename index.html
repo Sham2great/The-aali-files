@@ -190,6 +190,41 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .universe-bottom span{font:9px 'DM Mono',monospace;letter-spacing:1px;color:#7196b2}
 .universe-bottom button{margin:0;background:#183b59}
 @media(max-width:650px){.universe{padding:60px 7%}.room{height:570px}.room-center{width:120px;height:120px}.orbit-one{width:260px;height:260px}.orbit-two{width:360px;height:360px}.polaroid{left:5%;top:16%;width:112px}.photo-surface{height:78px}.note-card{right:4%;top:15%;width:145px;padding:18px 12px}.note-card i{font-size:10px}.cassette{left:5%;bottom:14%;width:155px;height:105px;padding:12px}.envelope{right:7%;bottom:16%;width:105px;height:82px}.charm{left:46%;top:7%;width:55px;height:55px}.room-hint{font-size:7px;letter-spacing:1px}.room-label{left:15px;top:17px;font-size:8px}}
+
+/* VISIBLE MOTION + STAR CATCHER ARCADE */
+.hero .tag,.hero h1,.hero-desc,.stamp,.scroll{animation:hero-enter .85s cubic-bezier(.2,.8,.2,1) both}
+.hero h1{animation-delay:.12s}.hero-desc{animation-delay:.24s}.stamp{animation:stamp-arrive 1s .35s both}
+@keyframes hero-enter{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes stamp-arrive{from{opacity:0;transform:translateY(18px) rotate(0)}to{opacity:.75;transform:rotate(12deg)}}
+section:not(.hero){animation:section-arrive .7s ease both}
+@keyframes section-arrive{from{opacity:.55}to{opacity:1}}
+.room-stars{animation:star-drift 9s linear infinite,star-twinkle 2.5s ease-in-out infinite alternate}
+@keyframes star-twinkle{from{opacity:.25}to{opacity:.85}}
+.room-center{animation:center-float 3s ease-in-out infinite,center-pulse 2s ease-in-out infinite}
+@keyframes center-pulse{50%{box-shadow:0 0 65px #a9dcffdd,0 0 130px #6aa6d899}}
+.polaroid{animation:object-float 4s ease-in-out infinite}
+.note-card{animation:object-float 5s .6s ease-in-out infinite}
+.cassette{animation:object-float 4.4s .3s ease-in-out infinite}
+.envelope{animation:object-float 5.2s .9s ease-in-out infinite}
+@keyframes object-float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.artifact-pop{transition:transform .25s}
+.arcade{max-width:1100px;margin:35px auto 0;padding:25px;background:#153650;border:1px solid #5c8fb5;box-shadow:9px 9px 0 #b9d9f1;color:#eaf5ff}
+.arcade-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.arcade h3{font:700 24px 'DM Sans',sans-serif;letter-spacing:-1px;margin:7px 0}
+.arcade p{font-size:12px;color:#a9cbe5;line-height:1.6}
+.arcade-stats{display:flex;gap:18px;font:10px 'DM Mono',monospace;color:#b9dcf7}
+.arcade-field{height:220px;margin-top:18px;position:relative;overflow:hidden;border:1px solid #46769a;background:radial-gradient(ellipse at center,#24516f,#102b43);touch-action:manipulation}
+.arcade-field:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:31px 29px;opacity:.25}
+.catch-star{position:absolute;z-index:2;border:0;margin:0;padding:0;background:transparent;color:#fff4ad;font-size:27px;line-height:1;cursor:pointer;text-shadow:0 0 15px #fff4ad;animation:star-pop .35s ease-out,star-wiggle 1.2s ease-in-out infinite alternate}
+.catch-star:hover{transform:scale(1.5)}
+@keyframes star-pop{from{opacity:0;scale:.2}to{opacity:1;scale:1}}
+@keyframes star-wiggle{to{rotate:25deg;filter:drop-shadow(0 0 9px #fff)}}
+.arcade-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.arcade-controls button{margin:0;background:#b9dcf7;color:#183b59}
+.arcade-message{font:10px 'DM Mono',monospace;color:#a9cbe5;letter-spacing:1px}
+@media(max-width:600px){.arcade{padding:18px}.arcade-field{height:250px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>
@@ -244,6 +279,13 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 <button class="artifact charm" data-artifact="charm" type="button"><span>✧</span><small>touch for luck</small></button>
 <div class="room-hint">TAP AN OBJECT TO INTERACT · DRAG THEM AROUND</div>
 </div>
+
+<div class="arcade" id="star-arcade">
+ <div class="arcade-head"><div><div class="section-label" style="color:#9bc9e9;margin:0">SIDE QUEST / 001</div><h3>Catch a little starlight.</h3><p>Stars keep escaping. Catch as many as you can before the signal runs out.</p></div><div class="arcade-stats"><span>SCORE <b id="star-score">00</b></span><span>TIME <b id="star-time">15</b>s</span></div></div>
+ <div class="arcade-field" id="star-field" aria-label="Tap the stars as they appear"></div>
+ <div class="arcade-controls"><button type="button" id="star-start">START THE SIDE QUEST ↗</button><span class="arcade-message" id="star-message">READY WHEN YOU ARE.</span></div>
+</div>
+
 <div class="artifact-pop" id="artifact-pop" aria-live="polite"><button class="pop-close" id="pop-close" aria-label="Close">×</button><div class="section-label" id="pop-kicker">FOUND OBJECT</div><h3 id="pop-title">A little something.</h3><p id="pop-copy">You found it.</p></div>
 <div class="universe-bottom"><span>BUILT FOR AALI, WITH QUESTIONABLE AMOUNTS OF EFFORT.</span><button id="surprise-button" type="button">FIND SOMETHING RANDOM ↗</button></div>
 </section>
@@ -403,6 +445,27 @@ document.querySelectorAll("[data-artifact]").forEach(item=>{
 document.getElementById("pop-close").addEventListener("click",()=>pop.classList.remove("show"));
 const surprises=["Aali's greatness has been detected in 14 different dimensions.","Achievement unlocked: professional vibe curator.","Aali has been awarded one (1) imaginary crown.","Breaking news: still gorgeous. Investigation ongoing.","Secret statistic: 10/10 presence, 0/10 chance of being ordinary."];
 document.getElementById("surprise-button").addEventListener("click",()=>{const data=surprises[Math.floor(Math.random()*surprises.length)];document.getElementById("pop-kicker").textContent="RANDOM EVENT / UNLOCKED";document.getElementById("pop-title").textContent="Well, look what you found.";document.getElementById("pop-copy").textContent=data;pop.classList.add("show");});
+
+/* STAR CATCHER: a different kind of interaction */
+(()=>{
+ const field=document.getElementById("star-field"),start=document.getElementById("star-start"),scoreEl=document.getElementById("star-score"),timeEl=document.getElementById("star-time"),message=document.getElementById("star-message");
+ if(!field||!start)return;
+ let score=0,time=15,active=false,spawnTimer=null,clock=null;
+ function spawn(){
+  if(!active)return;
+  const star=document.createElement("button");star.type="button";star.className="catch-star";star.textContent=["✦","✧","★","✴"][Math.floor(Math.random()*4)];
+  star.setAttribute("aria-label","Catch star");
+  star.style.left=(4+Math.random()*88)+"%";star.style.top=(7+Math.random()*76)+"%";
+  star.addEventListener("click",()=>{if(!active)return;score++;scoreEl.textContent=String(score).padStart(2,"0");star.animate([{transform:"scale(1)",opacity:1},{transform:"scale(2.4)",opacity:0}],{duration:220});setTimeout(()=>star.remove(),210);});
+  field.appendChild(star);setTimeout(()=>star.remove(),1450);
+ }
+ function finish(){active=false;clearInterval(spawnTimer);clearInterval(clock);field.innerHTML="";start.textContent="PLAY AGAIN ↗";message.textContent="SIGNAL ENDED · "+score+" STARS COLLECTED";}
+ start.addEventListener("click",()=>{
+  if(active)return;score=0;time=15;active=true;field.innerHTML="";scoreEl.textContent="00";timeEl.textContent="15";start.textContent="SIDE QUEST ACTIVE";message.textContent="GO GO GO.";
+  spawn();spawnTimer=setInterval(spawn,430);clock=setInterval(()=>{time--;timeEl.textContent=String(time).padStart(2,"0");if(time<=0)finish();},1000);
+ });
+})();
+
 </script>
 </body>
 </html>
