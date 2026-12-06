@@ -141,24 +141,60 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 .aali-os{display:block!important;visibility:visible!important;position:relative;z-index:1}
 @media(max-width:600px){.food-hall-heading{padding:45px 7% 20px}}
 
+
+/* AALI'S LITTLE UNIVERSE */
+.universe{padding:88px 9%;background:#dceeff;overflow:hidden}
+.universe-head{max-width:760px;margin:0 auto 35px}
+.universe-head h2{font-size:clamp(38px,6vw,68px);margin:8px 0 12px}
+.universe-head p{font-size:13px;color:#6489a5}
+.room{height:590px;max-width:1100px;margin:auto;position:relative;overflow:hidden;border:1px solid #8db5d5;background:radial-gradient(ellipse at 50% 48%,#315d7c 0%,#183b59 58%,#102b43 100%);box-shadow:14px 14px 0 #b9d9f1;isolation:isolate}
+.room:before{content:"";position:absolute;inset:0;opacity:.16;background-image:linear-gradient(#b9dcf7 1px,transparent 1px),linear-gradient(90deg,#b9dcf7 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.room-stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#b9dcf7 1px,transparent 1.5px);background-size:73px 67px,113px 101px;background-position:0 0,37px 28px;opacity:.55;animation:star-drift 22s linear infinite}
+@keyframes star-drift{to{background-position:73px 67px,150px 129px}}
+.room-label{position:absolute;top:22px;left:25px;color:#d8edff;font:10px 'DM Mono',monospace;letter-spacing:2px}
+.room-label span{display:block;margin-top:6px;color:#87b5d7;font-size:8px}
+.orbit{position:absolute;left:50%;top:49%;border:1px solid #9bc9e9;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.orbit-one{width:350px;height:350px;opacity:.45;animation:orbit-turn 24s linear infinite}
+.orbit-two{width:500px;height:500px;opacity:.2;animation:orbit-turn 38s linear infinite reverse}
+@keyframes orbit-turn{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.room-center{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#cceaff,#76add3 60%,#315d7c 100%);box-shadow:0 0 45px #8ac8f2aa,0 0 100px #6aa6d866;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#183b59;animation:center-float 4s ease-in-out infinite}
+@keyframes center-float{50%{transform:translate(-50%,-54%)}}
+.center-spark{font-size:30px}.room-center strong{font:800 22px 'DM Sans',sans-serif;letter-spacing:3px}.room-center small{font:8px 'DM Mono',monospace;letter-spacing:1px;margin-top:4px}
+.artifact{position:absolute;z-index:2;border:0;cursor:grab;user-select:none;touch-action:none;transition:box-shadow .2s,filter .2s}
+.artifact:active{cursor:grabbing}.artifact:hover{filter:brightness(1.08);z-index:5}
+.polaroid{left:9%;top:19%;width:142px;padding:10px 10px 13px;background:#fffdf7;color:#315d7c;transform:rotate(-8deg);box-shadow:5px 8px 0 #091d2d66}
+.photo-surface{height:105px;display:grid;place-items:center;background:linear-gradient(135deg,#f3c8d6,#d9eafa 55%,#a8cce6);font-size:53px;color:#fff}
+.polaroid b{display:block;text-align:center;margin-top:10px;font:10px 'DM Mono',monospace;letter-spacing:2px}
+.polaroid small{display:block;text-align:center;margin-top:5px;font:italic 10px 'Playfair Display',serif;color:#8194a2}
+.note-card{right:9%;top:16%;width:180px;min-height:155px;padding:22px 17px;background:#f6e9a9;color:#66552c;transform:rotate(5deg);box-shadow:5px 8px 0 #091d2d66;text-align:left}
+.note-card b{display:block;font:italic 19px 'Playfair Display',serif}.note-card small{display:block;margin:7px 0 10px;font:9px 'DM Mono',monospace}.note-card i{font:italic 12px/1.5 'Playfair Display',serif}
+.tape{position:absolute;top:-8px;left:60px;width:55px;height:17px;background:#fff9d6aa;transform:rotate(-4deg)}
+.cassette{left:14%;bottom:13%;width:190px;height:118px;padding:17px;background:#9fc6e3;border:1px solid #d3ebff;border-radius:8px;color:#183b59;transform:rotate(5deg);box-shadow:6px 9px 0 #091d2d66}
+.cassette-holes{display:block;padding:9px;border:1px solid #608daf;border-radius:5px;font-size:17px;letter-spacing:5px}
+.cassette b{display:block;margin-top:8px;font:10px 'DM Mono',monospace;letter-spacing:2px}
+.cassette small{font-size:9px}.cassette-label{position:absolute;right:10px;bottom:12px;font:8px 'DM Mono',monospace}
+.envelope{right:16%;bottom:16%;width:125px;height:91px;background:#f6dce7;color:#895c73;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transform:rotate(-7deg);box-shadow:4px 7px 0 #091d2d66}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#dcaec2 50%,transparent 52%),linear-gradient(215deg,transparent 49%,#e6bfd0 50%,transparent 52%)}
+.envelope span{display:block;font-size:25px}.envelope b,.envelope small{position:relative;display:block;font:9px 'DM Mono',monospace;letter-spacing:1px}
+.charm{left:48%;top:12%;width:66px;height:66px;border-radius:50%;background:#f4d78f;color:#87632c;box-shadow:0 0 25px #f4d78f66;animation:charm-float 3.4s ease-in-out infinite}
+.charm span{font-size:26px}.charm small{display:block;font:7px 'DM Mono',monospace}
+@keyframes charm-float{50%{transform:translateY(-12px) rotate(10deg)}}
+.room-hint{position:absolute;bottom:17px;left:0;right:0;text-align:center;color:#91b9d8;font:8px 'DM Mono',monospace;letter-spacing:2px;pointer-events:none}
+.artifact-pop{display:none;position:relative;max-width:700px;margin:28px auto 0;padding:25px 60px 25px 25px;background:#f9fcff;border:1px solid #b8d7ee;box-shadow:7px 7px 0 #b9d9f1}
+.artifact-pop.show{display:block;animation:pop-in .3s ease both}
+@keyframes pop-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.artifact-pop h3{margin:8px 0;color:#183b59;font:italic 25px 'Playfair Display',serif}
+.artifact-pop p{color:#64809a;font-size:13px;line-height:1.7}
+.pop-close{position:absolute;right:15px;top:12px;margin:0;padding:4px 10px;background:transparent;color:#315d7c;font-size:23px}
+.universe-bottom{max-width:1100px;margin:25px auto 0;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.universe-bottom span{font:9px 'DM Mono',monospace;letter-spacing:1px;color:#7196b2}
+.universe-bottom button{margin:0;background:#183b59}
+@media(max-width:650px){.universe{padding:60px 7%}.room{height:570px}.room-center{width:120px;height:120px}.orbit-one{width:260px;height:260px}.orbit-two{width:360px;height:360px}.polaroid{left:5%;top:16%;width:112px}.photo-surface{height:78px}.note-card{right:4%;top:15%;width:145px;padding:18px 12px}.note-card i{font-size:10px}.cassette{left:5%;bottom:14%;width:155px;height:105px;padding:12px}.envelope{right:7%;bottom:16%;width:105px;height:82px}.charm{left:46%;top:7%;width:55px;height:55px}.room-hint{font-size:7px;letter-spacing:1px}.room-label{left:15px;top:17px;font-size:8px}}
 </style>
 </head>
 <body>
 <nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
-<section class="aali-os">
-<div class="section-label">AALI.NET / PERSONAL DATABASE</div>
-<div class="desktop">
-<div class="desktop-head"><div><span class="online-dot"></span> AALI.NET <span class="desktop-version">PERSONAL SPACE · V.02</span></div><span>LOCAL TIME: ALWAYS ICONIC</span></div>
-<div class="desktop-main">
-<div class="desktop-copy"><div class="desktop-kicker">USER PROFILE / 001</div><h2>Welcome to<br><em>her world.</em></h2><p>A highly unofficial digital space dedicated to Aali. Browse the files, inspect the statistics and try not to let the results inflate her ego.</p><div class="desktop-status">● PROFILE VERIFIED <span>ACCESS LEVEL: UNREASONABLE</span></div></div>
-<div class="desktop-apps">
-<button class="desktop-app selected" type="button" data-desk="profile"><span>✳</span><b>PROFILE</b><small>the subject</small></button>
-<button class="desktop-app" type="button" data-desk="stats"><span>▥</span><b>STATS</b><small>case metrics</small></button>
-<button class="desktop-app" type="button" data-desk="scanner"><span>⌁</span><b>AURA TEST</b><small>highly scientific</small></button>
-</div></div>
-<div class="desktop-panel" id="desktop-panel"><span class="panel-label">CURRENT WINDOW / PROFILE</span><h3>Aali, in a category of her own.</h3><p>Height claims: disputed. Nonchalant claims: debunked. Gorgeousness: not up for debate.</p></div>
-<div class="desktop-foot"><span>THE AALI FILES // DIGITAL DIVISION</span><span id="desktop-foot-status">3 APPLICATIONS INSTALLED</span></div>
-</div></section>
+
 
 <header class="hero">
 <div class="tag">AN UNOFFICIAL INVESTIGATION — EST. 2026</div>
@@ -194,6 +230,25 @@ footer{padding:25px;text-align:center;font:10px 'DM Mono',monospace;letter-spaci
 </div>
 </div>
 </section>
+
+<section class="universe" id="aali-universe">
+<div class="universe-head"><div class="section-label">A LITTLE PLACE ON THE INTERNET / 001</div><h2>Aali's little <em>universe.</em></h2><p>Not everything here is meant to be opened. Obviously, that won't stop you.</p></div>
+<div class="room" id="aali-room">
+<div class="room-stars"></div><div class="room-label">AALI'S ROOM <span>DO NOT DISTURB (YOU CAN DISTURB)</span></div>
+<div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+<div class="room-center"><div class="center-spark">✳</div><strong>AALI</strong><small>THE MAIN CHARACTER</small></div>
+<button class="artifact polaroid" data-artifact="photo" type="button"><span class="photo-surface">✿</span><b>PHOTO<br>WALL</b><small>something worth keeping</small></button>
+<button class="artifact note-card" data-artifact="note" type="button"><span class="tape"></span><b>little note</b><small>read when you're bored</small><i>“Some people just make things better by being around.”</i></button>
+<button class="artifact cassette" data-artifact="music" type="button"><span class="cassette-holes">◉ ━━━━━ ◉</span><b>THE MIXTAPE</b><small>press play, obviously</small><span class="cassette-label">SIDE A · AALI</span></button>
+<button class="artifact envelope" data-artifact="secret" type="button"><span>✉</span><b>SEALED</b><small>not-so-secret message</small></button>
+<button class="artifact charm" data-artifact="charm" type="button"><span>✧</span><small>touch for luck</small></button>
+<div class="room-hint">TAP AN OBJECT TO INTERACT · DRAG THEM AROUND</div>
+</div>
+<div class="artifact-pop" id="artifact-pop" aria-live="polite"><button class="pop-close" id="pop-close" aria-label="Close">×</button><div class="section-label" id="pop-kicker">FOUND OBJECT</div><h3 id="pop-title">A little something.</h3><p id="pop-copy">You found it.</p></div>
+<div class="universe-bottom"><span>BUILT FOR AALI, WITH QUESTIONABLE AMOUNTS OF EFFORT.</span><button id="surprise-button" type="button">FIND SOMETHING RANDOM ↗</button></div>
+</section>
+
+
 
 <section class="soundtrack">
   <div class="soundtrack-card">
@@ -328,6 +383,26 @@ document.querySelectorAll("[data-desk]").forEach(item=>item.classList.remove("se
 const view=desktopViews[app.dataset.desk];document.querySelector("#desktop-panel").innerHTML='<span class="panel-label">'+view.label+'</span><h3>'+view.title+'</h3><p>'+view.copy+'</p>';document.querySelector("#desktop-foot-status").textContent=view.status;
 });});
 
+
+/* INTERACTIVE LITTLE UNIVERSE */
+const artifactContent={
+photo:["PHOTO WALL","A wall with room for a thousand memories. This one is still waiting for its first exhibit."],
+note:["A NOTE FOR AALI","In case nobody has reminded you lately: your presence makes ordinary days considerably less ordinary."],
+music:["THE MIXTAPE","Two tracks are already waiting in the soundtrack section. Consider this the cover art. Go play them."],
+secret:["YOU FOUND THE ENVELOPE","Plot twist: this entire website is an unnecessarily elaborate way of saying you're appreciated. Keep it."],
+charm:["LUCK ACQUIRED","+100 luck. Side effects may include unreasonable confidence and being even more iconic."]
+};
+const pop=document.getElementById("artifact-pop");
+document.querySelectorAll("[data-artifact]").forEach(item=>{
+ let dragging=false,moved=false,startX=0,startY=0,left=0,top=0;
+ item.addEventListener("pointerdown",e=>{dragging=true;moved=false;startX=e.clientX;startY=e.clientY;const r=item.getBoundingClientRect(),p=item.offsetParent.getBoundingClientRect();left=r.left-p.left;top=r.top-p.top;item.setPointerCapture(e.pointerId);});
+ item.addEventListener("pointermove",e=>{if(!dragging)return;const dx=e.clientX-startX,dy=e.clientY-startY;if(Math.abs(dx)+Math.abs(dy)>7)moved=true;if(moved){item.style.left=(left+dx)+"px";item.style.top=(top+dy)+"px";item.style.right="auto";item.style.bottom="auto";}});
+ item.addEventListener("pointerup",()=>{dragging=false;});
+ item.addEventListener("click",()=>{if(moved)return;const data=artifactContent[item.dataset.artifact];document.getElementById("pop-kicker").textContent="UNLOCKED OBJECT / "+item.dataset.artifact.toUpperCase();document.getElementById("pop-title").textContent=data[0];document.getElementById("pop-copy").textContent=data[1];pop.classList.add("show");pop.scrollIntoView({behavior:"smooth",block:"nearest"});});
+});
+document.getElementById("pop-close").addEventListener("click",()=>pop.classList.remove("show"));
+const surprises=["Aali's greatness has been detected in 14 different dimensions.","Achievement unlocked: professional vibe curator.","Aali has been awarded one (1) imaginary crown.","Breaking news: still gorgeous. Investigation ongoing.","Secret statistic: 10/10 presence, 0/10 chance of being ordinary."];
+document.getElementById("surprise-button").addEventListener("click",()=>{const data=surprises[Math.floor(Math.random()*surprises.length)];document.getElementById("pop-kicker").textContent="RANDOM EVENT / UNLOCKED";document.getElementById("pop-title").textContent="Well, look what you found.";document.getElementById("pop-copy").textContent=data;pop.classList.add("show");});
 </script>
 </body>
 </html>
