@@ -1132,6 +1132,77 @@ section:not(.hero){animation:section-arrive .7s ease both}
  #aali-desktop .desktop-window-content{padding:7px}
 }
 
+
+/* AALI OS / DESKTOP INTERACTION SYSTEM */
+#aali-desktop .desktop-screen{--desk-wallpaper:radial-gradient(ellipse at 12% 12%,#d6f0fb 0,transparent 34%),radial-gradient(ellipse at 80% 72%,#739fbd 0,transparent 45%),linear-gradient(135deg,#e8f7ff,#a7cce5 52%,#527b9e);background:var(--desk-wallpaper)}
+#aali-desktop .desktop-screen.wallpaper-dusk{--desk-wallpaper:radial-gradient(ellipse at 20% 15%,#f5d6e8 0,transparent 35%),radial-gradient(ellipse at 80% 80%,#817fae 0,transparent 45%),linear-gradient(135deg,#f4ddeb,#b5b2d7 55%,#53658e)}
+#aali-desktop .desktop-screen.wallpaper-sage{--desk-wallpaper:radial-gradient(ellipse at 20% 15%,#e4f3cf 0,transparent 36%),radial-gradient(ellipse at 80% 80%,#7cae9a 0,transparent 45%),linear-gradient(135deg,#edf6dc,#b7d9c3 55%,#648c81)}
+#aali-desktop .desktop-screen.wallpaper-night{--desk-wallpaper:radial-gradient(ellipse at 18% 12%,#536d92 0,transparent 34%),radial-gradient(ellipse at 80% 78%,#283c60 0,transparent 45%),linear-gradient(135deg,#253d5b,#18283f 58%,#101b2b)}
+#aali-desktop .desktop-screen{background:var(--desk-wallpaper)}
+#aali-desktop .desktop-icons{user-select:none}
+#aali-desktop .desk-icon.dragging{opacity:.38;transform:scale(.94)}
+#aali-desktop .desk-icon.drag-over{background:#ffffff55;border-color:#fff}
+#aali-desktop .desktop-start-menu,#aali-desktop .desktop-context-menu{position:absolute;z-index:40;display:none;background:#f5faffef;border:1px solid #fff;border-radius:13px;box-shadow:0 18px 50px #183b5b55;backdrop-filter:blur(18px);color:#315d7c}
+#aali-desktop .desktop-start-menu.open{display:block;left:12px;bottom:43px;width:min(300px,calc(100% - 24px));padding:13px}
+#aali-desktop .start-menu-head{display:flex;justify-content:space-between;align-items:center;padding:3px 5px 12px;border-bottom:1px solid #d9e8f3;font-size:10px;font-weight:800;letter-spacing:1px}
+#aali-desktop .start-menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:11px}
+#aali-desktop .start-app{border:1px solid #deebf4;background:#fff;border-radius:9px;min-height:62px;padding:8px 4px;color:#315d7c;font-size:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+#aali-desktop .start-app b{font-size:18px}
+#aali-desktop .start-menu-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding:9px 4px 0;border-top:1px solid #d9e8f3;font-size:9px}
+#aali-desktop .desktop-context-menu{min-width:180px;padding:6px}
+#aali-desktop .desktop-context-menu.open{display:block}
+#aali-desktop .desktop-context-menu button{display:block;width:100%;text-align:left;border:0;background:transparent;border-radius:7px;padding:9px 10px;color:#315d7c;font:10px 'DM Sans',sans-serif;cursor:pointer}
+#aali-desktop .desktop-context-menu button:hover{background:#dceefa}
+#aali-desktop .desktop-context-menu hr{border:0;border-top:1px solid #dce8f1;margin:4px}
+#aali-desktop .desktop-window{resize:both;min-width:350px;min-height:260px;max-width:calc(100% - 16px);max-height:calc(100% - 16px)}
+#aali-desktop .desktop-windowbar{cursor:grab;touch-action:none}
+#aali-desktop .desktop-windowbar:active{cursor:grabbing}
+#aali-desktop .desktop-window-actions{cursor:default}
+#aali-desktop .desktop-window-content{min-width:0}
+#aali-desktop .taskbar-running.active{background:#d8ebfa;box-shadow:inset 0 -2px #6da4cb}
+#aali-desktop .desktop-taskbar{gap:8px}
+#aali-desktop .taskbar-left{min-width:0}
+#aali-desktop .taskbar-tray{white-space:nowrap}
+#aali-desktop .explorer{height:100%;min-height:300px;display:flex;flex-direction:column;margin:-18px;background:#f5f8fb;color:#243d52;font:11px 'DM Sans',sans-serif}
+#aali-desktop .explorer-titlebar{height:42px;flex:none;display:flex;align-items:center;gap:12px;padding:0 15px;background:#fff;border-bottom:1px solid #e3eaf0}
+#aali-desktop .explorer-titlebar strong{font-size:12px}
+#aali-desktop .explorer-toolbar{display:flex;align-items:center;gap:7px;padding:9px 12px;background:#f8fafc;border-bottom:1px solid #e3eaf0}
+#aali-desktop .explorer-toolbar button,#aali-desktop .explorer-sidebar button{border:0;background:transparent;color:#47637a;border-radius:6px;padding:7px 9px;cursor:pointer;font:10px 'DM Sans',sans-serif}
+#aali-desktop .explorer-toolbar button:hover,#aali-desktop .explorer-sidebar button:hover{background:#e5eff7}
+#aali-desktop .explorer-address{flex:1;min-width:0;border:1px solid #d9e4ed;background:white;border-radius:6px;padding:7px 9px;color:#607b91;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#aali-desktop .explorer-search{width:clamp(100px,24%,220px);border:1px solid #d9e4ed;background:white;border-radius:6px;padding:7px 9px;font:10px 'DM Sans',sans-serif;outline:none}
+#aali-desktop .explorer-main{display:grid;grid-template-columns:145px minmax(0,1fr);flex:1;min-height:0}
+#aali-desktop .explorer-sidebar{padding:12px 8px;background:#f0f5f9;border-right:1px solid #e1e9ef}
+#aali-desktop .explorer-sidebar small{display:block;padding:6px 8px;color:#91a3b2;font-size:8px;letter-spacing:1px;font-weight:800}
+#aali-desktop .explorer-sidebar button{display:block;width:100%;text-align:left;margin:2px 0}
+#aali-desktop .explorer-sidebar button.active{background:#dcecf8;color:#285d82}
+#aali-desktop .explorer-files{padding:15px;min-width:0;overflow:auto}
+#aali-desktop .explorer-path{font-size:10px;color:#8296a7;margin-bottom:13px}
+#aali-desktop .explorer-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px}
+#aali-desktop .explorer-item{min-height:91px;border:1px solid transparent;border-radius:8px;background:transparent;padding:10px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#3b5b73;cursor:pointer;text-align:center;font:10px 'DM Sans',sans-serif}
+#aali-desktop .explorer-item:hover,#aali-desktop .explorer-item.selected{background:#e6f2fb;border-color:#c9dfef}
+#aali-desktop .explorer-item .file-glyph{font-size:30px;line-height:1}
+#aali-desktop .explorer-item small{font-size:8px;color:#91a3b2}
+#aali-desktop .explorer-status{height:25px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-top:1px solid #e3eaf0;background:#fff;color:#8799a8;font-size:9px}
+#aali-desktop .explorer-empty{padding:40px 10px;text-align:center;color:#8297a8}
+#aali-desktop .desktop-window.maximized{resize:none}
+@media(max-width:700px){
+ #aali-desktop .desktop-window{resize:none;min-width:0;max-width:none;max-height:none}
+ #aali-desktop .desktop-windowbar{cursor:default;touch-action:auto}
+ #aali-desktop .explorer{margin:-10px;min-height:100%}
+ #aali-desktop .explorer-main{grid-template-columns:88px minmax(0,1fr)}
+ #aali-desktop .explorer-sidebar{padding:8px 4px}
+ #aali-desktop .explorer-sidebar button{font-size:8px;padding:7px 4px}
+ #aali-desktop .explorer-toolbar{flex-wrap:wrap;padding:7px}
+ #aali-desktop .explorer-search{width:100%;order:3}
+ #aali-desktop .explorer-address{font-size:9px}
+ #aali-desktop .explorer-files{padding:9px}
+ #aali-desktop .explorer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ #aali-desktop .explorer-item{min-height:80px;font-size:9px}
+ #aali-desktop .desktop-start-menu.open{bottom:40px}
+ #aali-desktop .desktop-context-menu{max-width:calc(100% - 20px)}
+}
+
 </style>
 </head>
 <body>
@@ -1391,7 +1462,31 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="desktop-window" id="desktop-window" aria-hidden="true"><div class="desktop-windowbar"><div class="desktop-window-title"><span id="desktop-window-icon">◇</span><span id="desktop-window-title">Application</span></div><div class="desktop-window-actions"><button type="button" id="desktop-minimize" aria-label="Minimize">−</button><button type="button" id="desktop-maximize" aria-label="Maximize">□</button><button type="button" id="desktop-close" aria-label="Close">×</button></div></div><div class="desktop-window-content" id="desktop-window-content"></div></div>
 </div>
 <div class="desktop-dock"><button class="dock-app roblox" data-open="roblox" aria-label="Open Roblox">◇</button><button class="dock-app sims" data-open="sims" aria-label="Open The Sims 4">✿</button><button class="dock-app spotify" data-open="spotify" aria-label="Open Spotify">♫</button><button class="dock-app" data-open="files" aria-label="Open Files">▱</button></div>
-<div class="desktop-taskbar"><div class="taskbar-left"><button class="taskbar-start" id="desktop-start" aria-label="Open desktop menu">✿</button><span>Aali OS</span><button class="taskbar-running" id="taskbar-app">Desktop</button></div><span>⌁ &nbsp; Wi-Fi &nbsp; ◖ &nbsp; <span id="taskbar-clock">9:41 PM</span></span></div>
+<div class="desktop-taskbar"><div class="taskbar-left"><button class="taskbar-start" id="desktop-start" aria-label="Open Start menu">⊞</button><span>Aali OS</span><button class="taskbar-running" id="taskbar-app">Desktop</button></div><span class="taskbar-tray">⌁ &nbsp; Wi-Fi &nbsp; ◖ &nbsp; <span id="taskbar-clock">9:41 PM</span></span></div>
+
+<div class="desktop-start-menu" id="desktop-start-menu" aria-hidden="true">
+ <div class="start-menu-head"><span>AALI OS</span><span>PERSONAL EDITION</span></div>
+ <div class="start-menu-grid">
+  <button class="start-app" data-open="files"><b>▱</b>File Explorer</button>
+  <button class="start-app" data-open="roblox"><b>◇</b>Roblox</button>
+  <button class="start-app" data-open="sims"><b>✿</b>The Sims 4</button>
+  <button class="start-app" data-open="spotify"><b>♫</b>Spotify</button>
+  <button class="start-app" data-open="notes"><b>▤</b>Sticky Notes</button>
+  <button class="start-app" data-open="gallery"><b>▧</b>Gallery</button>
+ </div>
+ <div class="start-menu-foot"><span>Signed in as Aali</span><button class="desk-action" id="start-wallpaper">Personalize</button></div>
+</div>
+<div class="desktop-context-menu" id="desktop-context-menu" role="menu">
+ <button data-context="refresh">↻ &nbsp; Refresh desktop</button>
+ <button data-context="files">▱ &nbsp; Open File Explorer</button>
+ <hr>
+ <button data-wallpaper="blue">Blue hour wallpaper</button>
+ <button data-wallpaper="dusk">Soft dusk wallpaper</button>
+ <button data-wallpaper="sage">Sage garden wallpaper</button>
+ <button data-wallpaper="night">Midnight wallpaper</button>
+ <hr>
+ <button data-context="new-folder">＋ &nbsp; New desktop folder</button>
+</div>
 </div>
 <div class="desktop-keyboard" aria-label="Illustrated compact keyboard"><div class="keyboard-topline"><span>AALI OS / INPUT DECK</span><span>WIRELESS · CONNECTED</span></div><div class="keyboard-keys"><div class="key-row"><i>esc</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>⌫</i></div><div class="key-row"><i>tab</i><i>Q</i><i>W</i><i>E</i><i>R</i><i>T</i><i>Y</i><i>U</i><i>I</i><i>O</i><i>P</i><i>↵</i></div><div class="key-row"><i>caps</i><i>A</i><i>S</i><i>D</i><i>F</i><i>G</i><i>H</i><i>J</i><i>K</i><i>L</i><i>;</i></div><div class="key-row"><i>shift</i><i>Z</i><i>X</i><i>C</i><i>V</i><i>B</i><i>N</i><i>M</i><i>,</i><i>.</i><i>⇧</i></div><div class="key-row bottom-keys"><i>fn</i><i>ctrl</i><i>⌘</i><i class="space-key"></i><i>alt</i><i>←</i><i>↓</i><i>↑</i><i>→</i></div></div></div>
 </div>
@@ -1410,25 +1505,79 @@ const albumData=[
 {name:'PARTYNEXTDOOR TWO',artist:'PARTYNEXTDOOR',className:'pnd2',cover:'https://cdn11.bigcommerce.com/s-1xa2dhlu0a/images/stencil/500x659/products/152470/167738/party2__74877.1715283469.jpg?c=1',tracks:['East Liberty','Recognize','Her Way','Muse']}
 ];
 let currentApp='desktop',selectedAlbum=0;
+
+const explorerData={
+ 'This PC':[
+  {name:'School',type:'folder',icon:'📁',count:'12 items'},
+  {name:'Pictures',type:'folder',icon:'📁',count:'48 items'},
+  {name:'Music',type:'folder',icon:'📁',count:'7 albums'},
+  {name:'Downloads',type:'folder',icon:'📁',count:'5 items'},
+  {name:'Aali things',type:'folder',icon:'📁',count:'9 items'},
+  {name:'Read me.txt',type:'file',icon:'📄',detail:'A little note about this computer.'}
+ ],
+ 'School':[{name:'English assignments',type:'folder',icon:'📁',count:'4 documents'},{name:'Computing project.docx',type:'file',icon:'📘',detail:'A school project document.'},{name:'Timetable.pdf',type:'file',icon:'📕',detail:'A weekly timetable.'},{name:'Notes - term 1.txt',type:'file',icon:'📄',detail:'Class notes and reminders.'}],
+ 'Pictures':[{name:'Camera Roll',type:'folder',icon:'📁',count:'32 photos'},{name:'Favorites',type:'folder',icon:'📁',count:'16 photos'},{name:'Wallpapers',type:'folder',icon:'📁',count:'6 images'},{name:'Blue hour.jpg',type:'file',icon:'🖼️',detail:'A soft blue desktop background.'}],
+ 'Music':[{name:'Brent Faiyaz',type:'folder',icon:'📁',count:'2 albums'},{name:'Sonder',type:'folder',icon:'📁',count:'1 album'},{name:'J. Cole',type:'folder',icon:'📁',count:'2 albums'},{name:'PARTYNEXTDOOR',type:'folder',icon:'📁',count:'2 albums'}],
+ 'Downloads':[{name:'school_form.pdf',type:'file',icon:'📕',detail:'A downloaded school form.'},{name:'outfit inspo.png',type:'file',icon:'🖼️',detail:'An outfit inspiration image.'},{name:'untitled (3).png',type:'file',icon:'🖼️',detail:'A very mysterious screenshot.'}],
+ 'Aali things':[{name:'Little reminders.txt',type:'file',icon:'📄',detail:'Remember the small things.'},{name:'Wishlist',type:'folder',icon:'📁',count:'5 ideas'},{name:'Screenshots',type:'folder',icon:'📁',count:'21 images'}],
+ 'Camera Roll':[{name:'Sunday.jpg',type:'file',icon:'🖼️',detail:'A favourite from the camera roll.'},{name:'Little moments.jpg',type:'file',icon:'🖼️',detail:'A small memory.'}],
+ 'Favorites':[{name:'Favorite 01.jpg',type:'file',icon:'🖼️',detail:'Saved favourite.'},{name:'Favorite 02.jpg',type:'file',icon:'🖼️',detail:'Saved favourite.'}],
+ 'Wallpapers':[{name:'Blue hour.jpg',type:'file',icon:'🖼️',detail:'Blue gradient wallpaper.'},{name:'Soft dusk.jpg',type:'file',icon:'🖼️',detail:'Pink and lavender wallpaper.'}],
+ 'Brent Faiyaz':[{name:'Wasteland',type:'folder',icon:'📁',count:'Album'},{name:'Sonder Son',type:'folder',icon:'📁',count:'Album'}],
+ 'Sonder':[{name:'Into',type:'folder',icon:'📁',count:'Album'}],
+ 'J. Cole':[{name:'2014 Forest Hills Drive',type:'folder',icon:'📁',count:'Album'},{name:'The Off-Season',type:'folder',icon:'📁',count:'Album'}],
+ 'PARTYNEXTDOOR':[{name:'PARTYNEXTDOOR 4',type:'folder',icon:'📁',count:'Album'},{name:'PARTYNEXTDOOR TWO',type:'folder',icon:'📁',count:'Album'}],
+ 'Wishlist':[{name:'Lilies',type:'file',icon:'🌸',detail:'Flowers.'},{name:'New headphones',type:'file',icon:'🎧',detail:'A wishlist item.'}]
+};
+let explorerPath=['This PC'],explorerHistory=[['This PC']],explorerHistoryIndex=0;
+function currentFolder(){return explorerPath[explorerPath.length-1];}
+function explorerView(){return '<div class="explorer"><div class="explorer-titlebar"><span>▱</span><strong>File Explorer</strong><span style="margin-left:auto;color:#8ba0b0">AALI-PC</span></div><div class="explorer-toolbar"><button data-explorer-back title="Back">←</button><button data-explorer-forward title="Forward">→</button><button data-explorer-up title="Up">↑</button><div class="explorer-address" id="explorer-address">⌂ &nbsp; This PC</div><input class="explorer-search" id="explorer-search" placeholder="Search this folder..." aria-label="Search this folder"><button data-explorer-new>＋ New folder</button></div><div class="explorer-main"><aside class="explorer-sidebar"><small>QUICK ACCESS</small><button class="active" data-explorer-go="This PC">▣ &nbsp; This PC</button><button data-explorer-go="School">▤ &nbsp; School</button><button data-explorer-go="Pictures">▧ &nbsp; Pictures</button><button data-explorer-go="Music">♫ &nbsp; Music</button><button data-explorer-go="Downloads">↓ &nbsp; Downloads</button><small>DEVICE</small><button data-explorer-go="Aali things">♡ &nbsp; Aali things</button></aside><main class="explorer-files"><div class="explorer-path" id="explorer-path">This PC</div><div class="explorer-grid" id="explorer-grid"></div><div class="explorer-empty" id="explorer-empty" hidden>This folder is empty.</div></main></div><div class="explorer-status"><span id="explorer-count">6 items</span><span>Local demo storage · AALI-PC</span></div></div>';}
+function renderExplorer(){const grid=body.querySelector('#explorer-grid');if(!grid)return;const folder=currentFolder(),all=explorerData[folder]||[],q=(body.querySelector('#explorer-search')?.value||'').toLowerCase(),items=all.filter(x=>x.name.toLowerCase().includes(q));body.querySelector('#explorer-address').textContent='⌂  '+explorerPath.join('  ›  ');body.querySelector('#explorer-path').textContent=explorerPath.join('  /  ');grid.innerHTML=items.map((item,i)=>'<button class="explorer-item" data-explorer-item="'+i+'" data-item-name="'+item.name.replace(/"/g,'&quot;')+'" data-item-type="'+item.type+'"><span class="file-glyph">'+item.icon+'</span><span>'+item.name+'</span><small>'+ (item.count|| (item.type==='folder'?'Folder':'File')) +'</small></button>').join('');body.querySelector('#explorer-empty').hidden=items.length>0;body.querySelector('#explorer-count').textContent=items.length+' items';body.querySelectorAll('[data-explorer-go]').forEach(b=>b.classList.toggle('active',b.dataset.explorerGo===folder));}
+function navigateExplorer(name){explorerPath.push(name);explorerHistory=explorerHistory.slice(0,explorerHistoryIndex+1);explorerHistory.push([...explorerPath]);explorerHistoryIndex++;renderExplorer();}
+function changeExplorerHistory(step){const next=explorerHistoryIndex+step;if(next<0||next>=explorerHistory.length)return;explorerHistoryIndex=next;explorerPath=[...explorerHistory[next]];renderExplorer();}
+
 function albumCard(a,i){return '<button class="spotify-album" data-album="'+i+'"><span class="album-art '+a.className+'"><img class="album-cover-img" src="'+a.cover+'" alt="'+a.name+' album cover" loading="lazy" onerror="this.remove()"></span><strong>'+a.name+'</strong><small>'+a.artist+'</small></button>';}
 function spotifyView(){const a=albumData[selectedAlbum];return '<div class="spotify-app"><div class="spotify-top"><div class="spotify-wordmark"><span class="spotify-mark">≋</span> Spotify</div><div class="spotify-profile">A</div></div><div class="spotify-layout"><aside class="spotify-sidebar"><div class="spotify-nav-label">YOUR LIBRARY</div><button class="active" data-spotify-tab="home">⌂ &nbsp; Home</button><button data-spotify-tab="made">♡ &nbsp; Made for Aali</button><button data-spotify-tab="albums">▣ &nbsp; Albums</button><button data-spotify-tab="recent">◷ &nbsp; Recently played</button><div class="spotify-sidebar-playlist"><span>＋</span> Create playlist</div><div class="spotify-sidebar-playlist"><span>♡</span> Liked songs</div></aside><div class="spotify-main"><div class="spotify-greeting"><span>GOOD EVENING</span><h3>Made for Aali.</h3><p>Your rotation, all in one place.</p></div><div class="spotify-section-title">Albums in your rotation</div><div class="spotify-albums">'+albumData.map(albumCard).join('')+'</div><div class="spotify-selected"><img class="spotify-feature-cover" src="'+a.cover+'" alt="'+a.name+' album cover" onerror="this.remove()"><div class="spotify-feature-info"><span class="spotify-eyebrow">SELECTED ALBUM</span><h4>'+a.name+'</h4><p>'+a.artist+' · Album</p><div class="spotify-tracklist">'+a.tracks.map((t,i)=>'<span><i>'+String(i+1).padStart(2,'0')+'</i>'+t+'</span>').join('')+'</div></div></div><div class="spotify-player"><button type="button" id="spotify-play" aria-label="Play demo track">▶</button><span id="spotify-playing">Choose an album to explore its tracklist.</span><span class="spotify-status">DEMO LIBRARY</span></div></div></div></div>';}
 function contentFor(app){
 if(app==='roblox')return '<div class="roblox-app"><header class="roblox-header"><div class="roblox-brand"><span class="roblox-logo">◇</span><b>ROBLOX</b></div><span class="roblox-avatar">A</span></header><div class="roblox-search">⌕ &nbsp; Search experiences</div><div class="roblox-welcome"><h3>Home</h3><p>What are we playing today?</p></div><div class="roblox-continue"><div class="roblox-game-tile brook"><span>🏡</span><b>BROOKHAVEN</b></div><div><b>Continue</b><p>Pick up where you left off.</p><button data-world="Brookhaven RP">▶ &nbsp; Play</button></div></div><div class="roblox-section-title">Discover experiences</div><div class="roblox-worlds"><article class="roblox-world"><div class="roblox-world-art dress"><span>✦</span></div><div class="roblox-world-body"><b>Dress to Impress</b><small>FASHION · EXPERIENCE</small><button data-world="Dress to Impress">Play ↗</button></div></article><article class="roblox-world"><div class="roblox-world-art adopt"><span>🐾</span></div><div class="roblox-world-body"><b>Adopt Me!</b><small>ROLEPLAY · EXPERIENCE</small><button data-world="Adopt Me">Play ↗</button></div></article></div><p id="roblox-status" class="roblox-status">Unofficial interactive launcher mockup. These are demo lobbies, not live Roblox servers.</p></div>';
 if(app==='sims')return '<div class="sims-app"><header class="sims-header"><span class="sim-plumbob"></span><div><b>THE SIMS 4</b><small>AALI SAVE FILE · HOUSEHOLD 01</small></div><span class="sims-menu">☰</span></header><div class="sims-save-banner"><div class="sims-avatar-art"><span class="sims-avatar-hair"></span><span class="sims-avatar-face">☺</span><span class="sims-avatar-shirt"></span></div><div><small>CONTINUE PLAYING</small><h3>Aali\'s household</h3><p>Willow Creek · 1 Sim · 1 cat</p><button data-sim-mode="live">▶ &nbsp; Resume</button></div></div><div class="sim-modes"><button class="active" data-sim-mode="live">Live Mode</button><button data-sim-mode="build">Build Mode</button><button data-sim-mode="cas">Create a Sim</button></div><div class="sims-mode-panel"><b id="sim-mode-title">Live Mode · Day 1</b><p id="sim-mode-copy">Aali woke up, made breakfast, and is now deciding whether to be productive or play for six hours.</p></div><div class="sims-footer"><span>◈ Gallery</span><span>⚙ Options</span><span>Save & Exit</span></div></div>';
 if(app==='spotify')return spotifyView();
-if(app==='files')return '<h3>My Files</h3><p>Her desktop folders, sorted with varying levels of commitment.</p><div class="desk-app-grid"><article class="desk-app-card"><small>FOLDER / 001</small><strong>School stuff</strong><span>12 documents</span></article><article class="desk-app-card"><small>FOLDER / 002</small><strong>Pictures</strong><span>Probably 400 screenshots</span></article><article class="desk-app-card"><small>FOLDER / 003</small><strong>Music</strong><span>Brent, Sonder, Cole, PND</span></article><article class="desk-app-card"><small>FOLDER / 004</small><strong>Random</strong><span>Do not ask</span></article></div>';
+if(app==='files')return explorerView();
 if(app==='notes')return '<h3>Sticky Notes</h3><p>Little reminders pinned to the desktop.</p><div class="desk-app-grid"><article class="desk-app-card" style="background:#fff4c8"><small>REMINDER</small><strong>Charge your phone.</strong><span>It is always on 12%.</span></article><article class="desk-app-card" style="background:#e6f5e6"><small>NOTE TO SELF</small><strong>Drink some water.</strong><span>Not just iced coffee.</span></article><article class="desk-app-card" style="background:#f4e9fb"><small>IMPORTANT</small><strong>Don&#39;t forget your headphones.</strong><span>Music is non-negotiable.</span></article></div>';
 if(app==='gallery')return '<h3>Gallery</h3><p>A tiny collection of memories and desktop wallpaper previews.</p><div class="desk-app-grid"><article class="desk-app-card"><small>ALBUM</small><strong>Camera Roll</strong><span>Too many screenshots to count</span></article><article class="desk-app-card"><small>ALBUM</small><strong>Favorites ♡</strong><span>The ones she keeps coming back to</span></article><article class="desk-app-card"><small>WALLPAPER</small><strong>Blue Hour</strong><span>Current desktop background</span></article></div>';
 return '<div class="desktop-empty">Nothing to see here.</div>';
 }
-function openApp(app){currentApp=app;const meta={roblox:['Roblox','◇'],sims:['The Sims 4','✿'],spotify:['Spotify','♫'],files:['My Files','▱'],notes:['Sticky Notes','▤'],gallery:['Gallery','▧']};title.textContent=meta[app][0];titleIcon.textContent=meta[app][1];task.textContent=meta[app][0];body.innerHTML=contentFor(app);win.classList.add('open');win.setAttribute('aria-hidden','false');}
-function closeApp(){win.classList.remove('open','maximized');win.setAttribute('aria-hidden','true');currentApp='desktop';task.textContent='Desktop';}
-document.querySelectorAll('#aali-desktop [data-open]').forEach(el=>el.addEventListener('click',()=>openApp(el.dataset.open)));
+function openApp(app){currentApp=app;const meta={roblox:['Roblox','◇'],sims:['The Sims 4','✿'],spotify:['Spotify','♫'],files:['My Files','▱'],notes:['Sticky Notes','▤'],gallery:['Gallery','▧']};title.textContent=meta[app][0];titleIcon.textContent=meta[app][1];task.textContent=meta[app][0];body.innerHTML=contentFor(app);if(app==='files'){explorerPath=['This PC'];explorerHistory=[['This PC']];explorerHistoryIndex=0;renderExplorer();}win.style.left='';win.style.top='';win.style.transform='';win.classList.add('open');task.classList.add('active');win.setAttribute('aria-hidden','false');}
+function closeApp(){win.classList.remove('open','maximized');win.setAttribute('aria-hidden','true');currentApp='desktop';task.textContent='Desktop';task.classList.remove('active');}
+document.querySelectorAll('#aali-desktop [data-open]').forEach(el=>el.addEventListener('click',()=>{hideDesktopMenus();openApp(el.dataset.open);}));
+
+const startMenu=document.getElementById('desktop-start-menu'),contextMenu=document.getElementById('desktop-context-menu'),screen=document.querySelector('#aali-desktop .desktop-screen'),workspace=document.querySelector('#aali-desktop .desktop-workspace');
+function hideDesktopMenus(){startMenu?.classList.remove('open');contextMenu?.classList.remove('open');startMenu?.setAttribute('aria-hidden','true');}
+document.getElementById('desktop-start').addEventListener('click',event=>{event.stopPropagation();contextMenu?.classList.remove('open');startMenu.classList.toggle('open');startMenu.setAttribute('aria-hidden',String(!startMenu.classList.contains('open')));});
+document.getElementById('start-wallpaper')?.addEventListener('click',()=>{hideDesktopMenus();screen.classList.toggle('wallpaper-dusk');});
+document.addEventListener('click',event=>{if(!event.target.closest('#desktop-start-menu')&&!event.target.closest('#desktop-start')&&!event.target.closest('#desktop-context-menu'))hideDesktopMenus();});
+workspace?.addEventListener('contextmenu',event=>{if(event.target.closest('.desktop-window'))return;event.preventDefault();startMenu?.classList.remove('open');contextMenu.classList.add('open');const rect=workspace.getBoundingClientRect();contextMenu.style.left=Math.min(event.clientX-rect.left,rect.width-195)+'px';contextMenu.style.top=Math.min(event.clientY-rect.top,rect.height-210)+'px';});
+contextMenu?.addEventListener('click',event=>{const b=event.target.closest('button');if(!b)return;if(b.dataset.wallpaper){screen.classList.remove('wallpaper-dusk','wallpaper-sage','wallpaper-night');if(b.dataset.wallpaper!=='blue')screen.classList.add('wallpaper-'+b.dataset.wallpaper);}if(b.dataset.context==='files')openApp('files');if(b.dataset.context==='refresh'){document.querySelectorAll('#aali-desktop .desk-icon').forEach(el=>el.classList.remove('dragging','drag-over'));}if(b.dataset.context==='new-folder'){const name=prompt('Name your new desktop folder:','New folder');if(name){const el=document.createElement('button');el.className='desk-icon';el.dataset.open='files';el.innerHTML='<span class="desk-icon-art">📁</span><span></span>';el.querySelector('span:last-child').textContent=name;el.title='Open in File Explorer';document.querySelector('#aali-desktop .desktop-icons').appendChild(el);el.addEventListener('click',()=>openApp('files'));}}hideDesktopMenus();});
+document.querySelectorAll('#aali-desktop .desk-icon').forEach(el=>{el.draggable=true;el.addEventListener('dragstart',()=>el.classList.add('dragging'));el.addEventListener('dragend',()=>{el.classList.remove('dragging');document.querySelectorAll('#aali-desktop .desk-icon').forEach(x=>x.classList.remove('drag-over'));});el.addEventListener('dragover',event=>{event.preventDefault();el.classList.add('drag-over');});el.addEventListener('dragleave',()=>el.classList.remove('drag-over'));el.addEventListener('drop',event=>{event.preventDefault();const moving=document.querySelector('#aali-desktop .desk-icon.dragging');if(moving&&moving!==el){const box=el.getBoundingClientRect();const after=event.clientX>box.left+box.width/2;el.parentNode.insertBefore(moving,after?el.nextSibling:el);}el.classList.remove('drag-over');});});
+const bar=document.querySelector('#aali-desktop .desktop-windowbar');let drag=null;
+bar?.addEventListener('pointerdown',event=>{if(event.target.closest('button')||window.matchMedia('(max-width:700px)').matches||win.classList.contains('maximized'))return;const rect=win.getBoundingClientRect(),parent=workspace.getBoundingClientRect();drag={x:event.clientX,y:event.clientY,left:rect.left-parent.left,top:rect.top-parent.top};win.style.left=drag.left+'px';win.style.top=drag.top+'px';win.style.transform='none';bar.setPointerCapture(event.pointerId);});
+bar?.addEventListener('pointermove',event=>{if(!drag)return;const parent=workspace.getBoundingClientRect(),w=win.offsetWidth,h=win.offsetHeight;win.style.left=Math.max(0,Math.min(parent.width-w,drag.left+event.clientX-drag.x))+'px';win.style.top=Math.max(0,Math.min(parent.height-h,drag.top+event.clientY-drag.y))+'px';});
+bar?.addEventListener('pointerup',()=>drag=null);bar?.addEventListener('pointercancel',()=>drag=null);
+body.addEventListener('input',event=>{if(event.target.id==='explorer-search')renderExplorer();});
+body.addEventListener('click',event=>{
+const go=event.target.closest('[data-explorer-go]');if(go){explorerPath=[go.dataset.explorerGo];explorerHistory=[ [...explorerPath] ];explorerHistoryIndex=0;renderExplorer();return;}
+if(event.target.closest('[data-explorer-back]')){changeExplorerHistory(-1);return;}
+if(event.target.closest('[data-explorer-forward]')){changeExplorerHistory(1);return;}
+if(event.target.closest('[data-explorer-up]')){if(explorerPath.length>1){explorerPath.pop();renderExplorer();}return;}
+if(event.target.closest('[data-explorer-new]')){const name=prompt('Name the new folder:','New folder');if(name){const list=explorerData[currentFolder()]||(explorerData[currentFolder()]=[]);list.push({name,type:'folder',icon:'📁',count:'0 items'});renderExplorer();}return;}
+const item=event.target.closest('[data-explorer-item]');if(item){body.querySelectorAll('.explorer-item').forEach(x=>x.classList.remove('selected'));item.classList.add('selected');const data=(explorerData[currentFolder()]||[]).find(x=>x.name===item.dataset.itemName);if(data?.type==='folder'){navigateExplorer(data.name);}else if(data){body.querySelector('#explorer-path').textContent=explorerPath.join(' / ')+' / '+data.name+'  ·  '+data.detail;}}
+});
+
 document.getElementById('desktop-close').addEventListener('click',closeApp);
-document.getElementById('desktop-minimize').addEventListener('click',()=>win.classList.remove('open'));
+document.getElementById('desktop-minimize').addEventListener('click',()=>{win.classList.remove('open');task.classList.remove('active');});
 document.getElementById('desktop-maximize').addEventListener('click',()=>win.classList.toggle('maximized'));
 document.getElementById('desktop-start').addEventListener('click',()=>{if(currentApp==='desktop')openApp('files');else closeApp();});
-task.addEventListener('click',()=>{if(currentApp!=='desktop')win.classList.toggle('open');});
+task.addEventListener('click',()=>{if(currentApp!=='desktop'){const show=!win.classList.contains('open');win.classList.toggle('open',show);task.classList.toggle('active',show);}});
 body.addEventListener('click',event=>{
 const world=event.target.closest('[data-world]');if(world){const status=body.querySelector('#roblox-status');if(status)status.textContent='Loading '+world.dataset.world+'... Lobby joined! Your avatar is ready. (Pretend demo mode)';}
 const mode=event.target.closest('[data-sim-mode]');if(mode){body.querySelectorAll('[data-sim-mode]').forEach(b=>b.classList.toggle('active',b===mode));const copy={live:['Live Mode · Day 1','Aali woke up, made breakfast, and is now deciding whether to be productive or play for six hours.'],build:['Build Mode · Renovation','The living room is getting a makeover: bigger windows, soft blue details, and somewhere for the cat to nap.'],cas:['Create a Sim · Aali','Choose an outfit, adjust the hair, and spend forty minutes deciding on the perfect shoes.']};body.querySelector('#sim-mode-title').textContent=copy[mode.dataset.simMode][0];body.querySelector('#sim-mode-copy').textContent=copy[mode.dataset.simMode][1];}
