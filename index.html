@@ -797,6 +797,105 @@ section:not(.hero){animation:section-arrive .7s ease both}
 @media(max-width:650px){.desktop-section{padding:56px 4vw}.desktop-shell{padding:7px;border-radius:16px}.desktop-screen{min-height:600px}.desktop-workspace{padding:14px 10px 70px;min-height:560px}.desktop-icons{grid-template-columns:repeat(2,72px);grid-auto-rows:83px;gap:4px;width:150px}.desk-icon{font-size:9px}.desk-icon-art{width:39px;height:39px}.desktop-center-note{top:auto;bottom:86px;right:13px;width:43%;padding:13px;transform:rotate(1deg)}.desktop-center-note h3{font-size:19px}.desktop-center-note p{font-size:9px}.desktop-window{width:calc(100% - 16px);height:min(470px,calc(100% - 100px))}.desktop-window-content{padding:12px}.desk-app-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.roblox-worlds{grid-template-columns:1fr 1fr}.roblox-world:last-child{display:none}.spotify-layout{grid-template-columns:75px 1fr;gap:8px}.spotify-sidebar{padding-right:6px}.spotify-sidebar button{font-size:9px;padding:7px 3px}.spotify-albums{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.spotify-selected{grid-template-columns:65px 1fr}.spotify-selected .album-art{width:65px}.spotify-app{padding:10px}.desktop-topbar{padding:0 10px}.desktop-dock{gap:5px;padding:6px 8px}.dock-app{width:34px;height:34px}.sim-preview{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.desk-icon,.dock-app,.desktop-window{transition:none}}
 
+
+/* DESKTOP REFINEMENT PASS: responsive workspace + recognisable app interfaces */
+.desktop-screen{min-height:670px;background:radial-gradient(ellipse at 12% 12%,#d6f0fb 0,transparent 34%),radial-gradient(ellipse at 80% 72%,#739fbd 0,transparent 45%),linear-gradient(135deg,#e8f7ff,#a7cce5 52%,#527b9e)}
+.desktop-workspace{min-height:585px;padding:24px 24px 95px}
+.desktop-dock{bottom:47px}
+.desktop-window{top:48%;height:min(480px,calc(100% - 110px))}
+.desktop-center-note{right:5%;width:min(310px,38%);background:#f8fcffdc}
+.album-art{background:#18251d}
+.album-cover-img{width:100%;height:100%;display:block;object-fit:cover;position:absolute;inset:0}
+.spotify-app{background:#121212;color:#fff;border-radius:10px;padding:0;margin:-18px;min-height:100%;font-family:'DM Sans',sans-serif}
+.spotify-top{height:52px;padding:0 20px;background:#121212;border-bottom:1px solid #ffffff12}
+.spotify-wordmark{font-size:18px;letter-spacing:-.5px}
+.spotify-mark{font-size:20px;font-weight:900}
+.spotify-profile{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#28533a;color:#fff;font-size:11px;font-weight:700}
+.spotify-layout{grid-template-columns:175px minmax(0,1fr);gap:0;margin:0;min-height:360px}
+.spotify-sidebar{background:#090909;border:0;padding:20px 13px}
+.spotify-nav-label{font-size:8px;font-weight:800;letter-spacing:1.4px;color:#8d8d8d;padding:3px 8px 9px}
+.spotify-sidebar button{font-size:11px;padding:10px 9px;color:#b3b3b3;font-weight:600}
+.spotify-sidebar button.active,.spotify-sidebar button:hover{background:#242424;color:#fff}
+.spotify-sidebar-playlist{font-size:10px;color:#b3b3b3;padding:11px 8px;display:flex;gap:8px;align-items:center}
+.spotify-sidebar-playlist span{font-size:17px}
+.spotify-main{padding:22px 22px 16px;background:linear-gradient(180deg,#243f31 0,#171d19 170px,#121212 330px)}
+.spotify-greeting>span,.spotify-eyebrow{font-size:8px;font-weight:800;letter-spacing:1.4px;color:#b4c5b8}
+.spotify-greeting h3{font-size:25px;margin:5px 0 2px;letter-spacing:-1px}
+.spotify-greeting p{font-size:10px;color:#b3b3b3;margin:0 0 17px}
+.spotify-section-title{font-size:13px;font-weight:800;margin:0 0 10px;color:#fff}
+.spotify-albums{grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.spotify-album{padding:8px;background:#1b1b1b;border-radius:7px;min-width:0;transition:background .15s,transform .15s}
+.spotify-album:hover{background:#292929;transform:translateY(-2px)}
+.spotify-album .album-art{border-radius:3px;box-shadow:0 5px 14px #0007}
+.spotify-album strong{font-size:9px;line-height:1.3;margin-top:9px;color:#fff}
+.spotify-album small{font-size:8px;color:#b3b3b3}
+.spotify-selected{grid-template-columns:105px minmax(0,1fr);gap:14px;margin-top:16px;padding:12px;background:#202020;border-radius:7px}
+.spotify-feature-cover{width:105px;height:105px;object-fit:cover;display:block;box-shadow:0 4px 13px #0008}
+.spotify-feature-info{min-width:0}
+.spotify-feature-info h4{font-size:15px;margin:5px 0 3px;color:#fff}
+.spotify-feature-info p{font-size:9px;color:#b3b3b3;margin:0 0 8px}
+.spotify-tracklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.spotify-tracklist span{font-size:8px;color:#dedede;background:#ffffff0b;padding:5px 7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.spotify-tracklist i{font-style:normal;color:#858585;margin-right:6px}
+.spotify-player{margin-top:12px;padding-top:10px;border-top:1px solid #ffffff1a;font-size:9px}
+.spotify-player button{background:#1ed760;width:31px;height:31px}
+.spotify-player .spotify-status{margin-left:auto;font-size:7px;letter-spacing:1px}
+.roblox-app{margin:-18px;padding:0;background:#f2f4f5;min-height:100%;color:#202227;font-family:'DM Sans',sans-serif}
+.roblox-header{height:51px;background:#fff;border-bottom:1px solid #e2e4e7;padding:0 17px;display:flex;align-items:center;justify-content:space-between}
+.roblox-brand{display:flex;align-items:center;gap:8px;font-size:17px;letter-spacing:-1px}
+.roblox-logo{width:25px;height:25px;display:grid;place-items:center;background:#25272b;color:#fff;font-size:20px;border-radius:5px}
+.roblox-avatar{width:27px;height:27px;border-radius:50%;background:#d8e7f0;display:grid;place-items:center;font-size:11px;font-weight:800}
+.roblox-search{margin:14px 17px 8px;background:#e6e8eb;border-radius:8px;padding:9px 12px;color:#737981;font-size:10px}
+.roblox-welcome{padding:6px 17px 12px}.roblox-welcome h3{font:800 23px 'DM Sans',sans-serif;margin:0;color:#24272b}.roblox-welcome p{font-size:10px;color:#777;margin:3px 0}
+.roblox-continue{margin:0 17px 16px;padding:11px;border-radius:10px;background:#fff;display:grid;grid-template-columns:43% 1fr;gap:13px;align-items:center}
+.roblox-game-tile{height:105px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-shadow:0 2px 4px #0008;overflow:hidden}
+.roblox-game-tile.brook{background:linear-gradient(145deg,#89c6db,#397ca3 55%,#214b68)}
+.roblox-game-tile span{font-size:35px}.roblox-game-tile b{font-size:9px;letter-spacing:1px}
+.roblox-continue>div:nth-child(2)>b{font-size:12px}.roblox-continue p{font-size:9px;color:#82878d;margin:4px 0 10px}.roblox-continue button,.roblox-world-body button{border:0;border-radius:6px;background:#2b2d32;color:#fff;padding:8px 12px;font-size:9px;font-weight:700;cursor:pointer}
+.roblox-section-title{font-size:13px;font-weight:800;margin:0 17px 9px}
+.roblox-worlds{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 17px}
+.roblox-world{border:0;border-radius:9px;background:#fff;box-shadow:0 2px 7px #0000000b}
+.roblox-world-art{height:87px;position:relative;overflow:hidden}.roblox-world-art:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#ffffff33,transparent 50%,#0002)}
+.roblox-world-art.dress{background:linear-gradient(135deg,#f3b3d6,#a878c9 60%,#5e548e)}
+.roblox-world-art.adopt{background:linear-gradient(135deg,#a5d9f0,#8bc9a0 60%,#4e9b8b)}
+.roblox-world-art span{font-size:36px;filter:drop-shadow(0 3px 4px #0003)}
+.roblox-world-body{padding:9px}.roblox-world-body b{font-size:10px}.roblox-world-body small{font-size:8px;color:#858a90;margin:4px 0 8px}.roblox-world-body button{padding:7px 10px}
+.roblox-status{margin:13px 17px 0;padding:10px;border-top:1px solid #e1e4e7;color:#777f87;font-size:8px;line-height:1.5}
+.sims-app{margin:-18px;padding:0;background:#f4f6f4;min-height:100%;color:#253b31;font-family:'DM Sans',sans-serif}
+.sims-header{height:54px;background:linear-gradient(90deg,#72bb80,#4d9d71);display:flex;align-items:center;gap:10px;padding:0 17px;color:white}
+.sims-header b{display:block;font-size:13px;letter-spacing:.5px}.sims-header small{display:block;font-size:7px;letter-spacing:1px;opacity:.85;margin-top:3px}.sims-menu{margin-left:auto;font-size:20px}
+.sims-save-banner{margin:17px;padding:16px;border-radius:10px;background:linear-gradient(110deg,#dcebd5,#b6d9bb);display:flex;align-items:center;gap:17px;min-height:145px}
+.sims-avatar-art{position:relative;flex:none;width:95px;height:112px;border-radius:48px 48px 15px 15px;background:linear-gradient(160deg,#d7a17d,#f1c5a4 62%,#9b6a50);overflow:hidden}
+.sims-avatar-hair{position:absolute;left:12px;top:3px;width:70px;height:54px;border-radius:45% 48% 24% 22%;background:#392b2a;box-shadow:-7px 17px 0 -1px #392b2a,7px 20px 0 -2px #392b2a}
+.sims-avatar-face{position:absolute;top:26px;left:28px;font-size:28px;color:#553a35}
+.sims-avatar-shirt{position:absolute;bottom:-15px;left:10px;width:75px;height:57px;border-radius:28px 28px 0 0;background:#8db6d4;border:3px solid #f2f7f4}
+.sims-save-banner>div:last-child{min-width:0}.sims-save-banner small{font-size:7px;letter-spacing:1.2px;color:#64876a;font-weight:800}.sims-save-banner h3{font-size:18px;margin:5px 0;color:#315e40}.sims-save-banner p{font-size:9px;color:#577b61;margin:0 0 10px}.sims-save-banner button{border:0;border-radius:5px;background:#4a9e69;color:white;padding:8px 13px;font-size:9px;font-weight:800;cursor:pointer}
+.sim-modes{margin:0 17px 12px;gap:6px}.sim-modes button{border-radius:5px;padding:8px 11px;font-size:9px;background:#fff;border-color:#dce5dd;color:#4d7658}.sim-modes button.active{background:#4e9f6b;color:white}
+.sims-mode-panel{margin:0 17px;padding:13px;background:#fff;border:1px solid #e1e8e2;border-radius:8px}.sims-mode-panel b{font-size:11px;color:#3e7751}.sims-mode-panel p{font-size:9px;color:#74877a;margin:6px 0 0}
+.sims-footer{margin-top:16px;padding:12px 17px;background:#e8eee8;display:flex;justify-content:space-between;color:#718375;font-size:8px}
+@media(max-width:650px){
+.desktop-section{padding:42px 3vw 55px}.desktop-heading{padding:0 3px;margin-bottom:18px}.desktop-heading h2{font-size:37px}.desktop-heading p{font-size:12px}
+.desktop-shell{padding:5px;border-radius:14px}.desktop-screen{min-height:690px;border-radius:10px}.desktop-topbar{height:34px;padding:0 10px;font-size:8px}.desktop-brand{font-size:9px;letter-spacing:1px}.desktop-brand span{margin-left:4px;font-size:7px}
+.desktop-workspace{min-height:620px;padding:13px 10px 105px}.desktop-icons{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:82px;gap:2px 5px}
+.desk-icon{font-size:9px;gap:5px;padding:4px;text-shadow:0 1px 3px #18364c}.desk-icon-art{width:42px;height:42px;border-radius:13px}
+.desktop-center-note{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;margin:15px 3px 0;padding:14px 16px;transform:none;border-radius:12px}.desktop-center-note h3{font-size:20px;margin:6px 0}.desktop-center-note p{font-size:10px}.desktop-center-note .note-sticker{margin-top:8px}
+.desktop-dock{bottom:46px;gap:7px;padding:6px 9px;border-radius:14px}.dock-app{width:34px;height:34px}.desktop-taskbar{height:35px;padding:0 9px;font-size:8px}
+.desktop-window{top:48%;width:calc(100% - 12px);height:calc(100% - 76px);min-height:0;max-height:560px;border-radius:11px}.desktop-window.maximized{width:calc(100% - 8px);height:calc(100% - 12px)}.desktop-windowbar{height:35px;padding:0 8px}.desktop-window-content{padding:11px}
+.spotify-app,.roblox-app,.sims-app{margin:-11px}.spotify-top{height:43px;padding:0 12px}.spotify-wordmark{font-size:15px}.spotify-layout{display:block}
+.spotify-sidebar{display:flex;overflow-x:auto;gap:4px;padding:8px 9px;background:#080808;border-bottom:1px solid #ffffff18}.spotify-nav-label,.spotify-sidebar-playlist{display:none}
+.spotify-sidebar button{width:auto;white-space:nowrap;flex:none;font-size:9px;padding:8px 10px}
+.spotify-main{padding:15px 12px 12px;background:linear-gradient(180deg,#243f31 0,#171d19 140px,#121212 270px)}.spotify-greeting h3{font-size:22px}
+.spotify-albums{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.spotify-album{padding:7px}.spotify-album strong{font-size:10px}.spotify-album small{font-size:9px}
+.spotify-selected{grid-template-columns:82px minmax(0,1fr);gap:10px;padding:9px;margin-top:12px}.spotify-feature-cover{width:82px;height:82px}.spotify-feature-info h4{font-size:12px}.spotify-tracklist{grid-template-columns:1fr;gap:4px}.spotify-tracklist span{font-size:8px;padding:4px 6px}
+.spotify-player{gap:7px;flex-wrap:wrap}.spotify-player .spotify-status{display:none}
+.roblox-app,.sims-app{margin:-11px}.roblox-header{height:44px;padding:0 12px}.roblox-brand{font-size:15px}.roblox-search{margin:10px 11px 6px;padding:8px 10px}
+.roblox-welcome{padding:5px 12px 10px}.roblox-welcome h3{font-size:21px}.roblox-continue{margin:0 11px 12px;padding:8px;grid-template-columns:40% 1fr;gap:9px}.roblox-game-tile{height:90px}
+.roblox-continue>div:nth-child(2)>b{font-size:10px}.roblox-continue p{font-size:8px}.roblox-continue button{font-size:8px;padding:7px 9px}
+.roblox-section-title{margin:0 12px 8px;font-size:12px}.roblox-worlds{margin:0 11px;gap:7px}.roblox-world-art{height:70px}.roblox-world-body{padding:7px}.roblox-world-body b{font-size:9px}.roblox-world-body small{font-size:7px}.roblox-world-body button{font-size:8px;padding:6px 8px}.roblox-status{margin:10px 12px 0;padding:8px;font-size:7px}
+.sims-header{height:47px;padding:0 12px}.sims-save-banner{margin:12px;padding:10px;gap:10px;min-height:120px}.sims-avatar-art{width:76px;height:96px}.sims-avatar-hair{left:8px;width:60px}.sims-avatar-face{left:22px}.sims-avatar-shirt{left:6px;width:65px}
+.sims-save-banner h3{font-size:15px}.sims-save-banner p{font-size:8px}.sim-modes{margin:0 12px 10px;gap:4px}.sim-modes button{padding:7px 8px;font-size:8px}.sims-mode-panel{margin:0 12px;padding:10px}.sims-footer{padding:10px 12px;font-size:7px}
+}
+
 </style>
 </head>
 <body>
@@ -1059,18 +1158,18 @@ section:not(.hero){animation:section-arrive .7s ease both}
 const win=document.getElementById('desktop-window'),body=document.getElementById('desktop-window-content'),title=document.getElementById('desktop-window-title'),titleIcon=document.getElementById('desktop-window-icon'),task=document.getElementById('taskbar-app');
 if(!win||!body||!title)return;
 const albumData=[
-{name:'Into',artist:'Sonder',className:'sonder',mark:'sonder',tracks:['Searchin','Too Fast','Care','Nobody But You']},
-{name:'2014 Forest Hills Drive',artist:'J. Cole',className:'jcole',mark:'2014',tracks:['January 28th','Wet Dreamz','No Role Modelz','Love Yourz']},
-{name:'The Off-Season',artist:'J. Cole',className:'offseason',mark:'THE OFF-SEASON',tracks:['95 south','amari','my life','pride.is.the.devil']},
-{name:'PARTYNEXTDOOR 4',artist:'PARTYNEXTDOOR',className:'pnd',mark:'P4',tracks:['C o n t r o l','L o s e M y M i n d','R e s u c i t a t e','S o m e b o d y']},
-{name:'PARTYNEXTDOOR 2',artist:'PARTYNEXTDOOR',className:'pnd2',mark:'P N D 2',tracks:['East Liberty','Recognize','Her Way','Muse']}
+{name:'Into',artist:'Sonder',className:'sonder',cover:'https://lastfm.freetls.fastly.net/i/u/ar0/06933f2e9e911ae0336838ca578cd357.jpg',tracks:['Feel','Lovely','Sirens','Too Fast','Baldwin Park','Searchin','Care']},
+{name:'2014 Forest Hills Drive',artist:'J. Cole',className:'jcole',cover:'https://www.topnotch-shop.nl/cdn/shop/products/0602448963642-1200px-001.jpg?v=1680089333',tracks:['January 28th','Wet Dreamz','No Role Modelz','Love Yourz']},
+{name:'The Off-Season',artist:'J. Cole',className:'offseason',cover:'https://shop.udiscovermusic.com/cdn/shop/files/JCole_TheOffS_CoverAr_3000DPI300RGB1000374246.jpg?v=1751398114',tracks:['95 south','amari','my life','pride.is.the.devil']},
+{name:'PARTYNEXTDOOR 4 (P4)',artist:'PARTYNEXTDOOR',className:'pnd',cover:'https://m.media-amazon.com/images/I/512NoYJbLhL._US426_BO23%2C255%2C255%2C255_FMjpg_QL100__UXNaN_FMjpg_QL85_.jpg',tracks:['Resentment','Real Women','Lose My Mind','Make It To The Morning']},
+{name:'PARTYNEXTDOOR TWO',artist:'PARTYNEXTDOOR',className:'pnd2',cover:'https://cdn11.bigcommerce.com/s-1xa2dhlu0a/images/stencil/500x659/products/152470/167738/party2__74877.1715283469.jpg?c=1',tracks:['East Liberty','Recognize','Her Way','Muse']}
 ];
 let currentApp='desktop',selectedAlbum=0;
-function albumCard(a,i){return '<button class="spotify-album" data-album="'+i+'"><span class="album-art '+a.className+'"><b>'+a.mark+'</b><small>'+a.artist.toUpperCase()+'</small></span><strong>'+a.name+'</strong><small>'+a.artist+'</small></button>';}
-function spotifyView(){const a=albumData[selectedAlbum];return '<div class="spotify-app"><div class="spotify-top"><div class="spotify-wordmark"><span class="spotify-mark">≋</span> Spotify</div><span style="font-size:9px;color:#9eaea2">AALI&#39;S LISTENING ROOM</span></div><div class="spotify-layout"><aside class="spotify-sidebar"><button class="active" data-spotify-tab="home">⌂ &nbsp; Home</button><button data-spotify-tab="made">♡ &nbsp; Made for Aali</button><button data-spotify-tab="albums">▣ &nbsp; Albums</button><button data-spotify-tab="recent">◷ &nbsp; Recently played</button></aside><div class="spotify-main"><h3>Good evening, Aali.</h3><p>A little rotation of the albums in her library.</p><div class="spotify-albums">'+albumData.map(albumCard).join('')+'</div><div class="spotify-selected"><span class="album-art '+a.className+'"><b>'+a.mark+'</b><small>'+a.artist.toUpperCase()+'</small></span><div><h4>'+a.name+'</h4><p>'+a.artist+' · Album</p><div class="spotify-tracklist">'+a.tracks.map(t=>'<span>'+t+'</span>').join('')+'</div></div></div><div class="spotify-player"><button type="button" id="spotify-play" aria-label="Play demo track">▶</button><span id="spotify-playing">Choose an album to explore its tracklist.</span><span class="spotify-status">NO AUDIO FILES IN DEMO</span></div></div></div></div>';}
+function albumCard(a,i){return '<button class="spotify-album" data-album="'+i+'"><span class="album-art '+a.className+'"><img class="album-cover-img" src="'+a.cover+'" alt="'+a.name+' album cover" loading="lazy" onerror="this.remove()"></span><strong>'+a.name+'</strong><small>'+a.artist+'</small></button>';}
+function spotifyView(){const a=albumData[selectedAlbum];return '<div class="spotify-app"><div class="spotify-top"><div class="spotify-wordmark"><span class="spotify-mark">≋</span> Spotify</div><div class="spotify-profile">A</div></div><div class="spotify-layout"><aside class="spotify-sidebar"><div class="spotify-nav-label">YOUR LIBRARY</div><button class="active" data-spotify-tab="home">⌂ &nbsp; Home</button><button data-spotify-tab="made">♡ &nbsp; Made for Aali</button><button data-spotify-tab="albums">▣ &nbsp; Albums</button><button data-spotify-tab="recent">◷ &nbsp; Recently played</button><div class="spotify-sidebar-playlist"><span>＋</span> Create playlist</div><div class="spotify-sidebar-playlist"><span>♡</span> Liked songs</div></aside><div class="spotify-main"><div class="spotify-greeting"><span>GOOD EVENING</span><h3>Made for Aali.</h3><p>Your rotation, all in one place.</p></div><div class="spotify-section-title">Albums in your rotation</div><div class="spotify-albums">'+albumData.map(albumCard).join('')+'</div><div class="spotify-selected"><img class="spotify-feature-cover" src="'+a.cover+'" alt="'+a.name+' album cover" onerror="this.remove()"><div class="spotify-feature-info"><span class="spotify-eyebrow">SELECTED ALBUM</span><h4>'+a.name+'</h4><p>'+a.artist+' · Album</p><div class="spotify-tracklist">'+a.tracks.map((t,i)=>'<span><i>'+String(i+1).padStart(2,'0')+'</i>'+t+'</span>').join('')+'</div></div></div><div class="spotify-player"><button type="button" id="spotify-play" aria-label="Play demo track">▶</button><span id="spotify-playing">Choose an album to explore its tracklist.</span><span class="spotify-status">DEMO LIBRARY</span></div></div></div></div>';}
 function contentFor(app){
-if(app==='roblox')return '<div class="roblox-banner"><div><h3>ROBLOX</h3><p>Her very unofficial game launcher · demo worlds only</p></div><span style="font-size:38px">◇</span></div><div class="roblox-worlds"><article class="roblox-world"><div class="roblox-world-art">🏙</div><div class="roblox-world-body"><b>Brookhaven RP</b><small>ROLEPLAY · 2.4K PLAYING</small><button data-world="Brookhaven RP">Enter world ↗</button></div></article><article class="roblox-world"><div class="roblox-world-art">✦</div><div class="roblox-world-body"><b>Dress to Impress</b><small>FASHION · 8.1K PLAYING</small><button data-world="Dress to Impress">Enter runway ↗</button></div></article><article class="roblox-world"><div class="roblox-world-art">🐾</div><div class="roblox-world-body"><b>Adopt Me</b><small>COLLECTION · 5.7K PLAYING</small><button data-world="Adopt Me">Visit pets ↗</button></div></article></div><p id="roblox-status" class="desktop-empty">Pick a world to open its pretend lobby. This is a visual mini-demo, not the actual Roblox game.</p>';
-if(app==='sims')return '<div class="sim-header"><span class="sim-plumbob"></span><div><h3>The Sims 4</h3><p>WELCOME TO AALI&#39;S VERY SMALL SIMS SAVE</p></div></div><div class="sim-modes"><button class="active" data-sim-mode="live">Live Mode</button><button data-sim-mode="build">Build Mode</button><button data-sim-mode="cas">Create a Sim</button></div><div class="sim-preview"><article><b id="sim-mode-title">Live Mode · Day 1</b><p id="sim-mode-copy">Aali woke up, made breakfast, and is now deciding whether to be productive or play for six hours.</p></article><article><b>Current household</b><p>Aali · one cat · a house that definitely needs another room.</p></article></div><p class="desktop-empty" id="sim-status">Save file: AALI_SAVE_01 · Last played just now</p>';
+if(app==='roblox')return '<div class="roblox-app"><header class="roblox-header"><div class="roblox-brand"><span class="roblox-logo">◇</span><b>ROBLOX</b></div><span class="roblox-avatar">A</span></header><div class="roblox-search">⌕ &nbsp; Search experiences</div><div class="roblox-welcome"><h3>Home</h3><p>What are we playing today?</p></div><div class="roblox-continue"><div class="roblox-game-tile brook"><span>🏡</span><b>BROOKHAVEN</b></div><div><b>Continue</b><p>Pick up where you left off.</p><button data-world="Brookhaven RP">▶ &nbsp; Play</button></div></div><div class="roblox-section-title">Discover experiences</div><div class="roblox-worlds"><article class="roblox-world"><div class="roblox-world-art dress"><span>✦</span></div><div class="roblox-world-body"><b>Dress to Impress</b><small>FASHION · EXPERIENCE</small><button data-world="Dress to Impress">Play ↗</button></div></article><article class="roblox-world"><div class="roblox-world-art adopt"><span>🐾</span></div><div class="roblox-world-body"><b>Adopt Me!</b><small>ROLEPLAY · EXPERIENCE</small><button data-world="Adopt Me">Play ↗</button></div></article></div><p id="roblox-status" class="roblox-status">Unofficial interactive launcher mockup. These are demo lobbies, not live Roblox servers.</p></div>';
+if(app==='sims')return '<div class="sims-app"><header class="sims-header"><span class="sim-plumbob"></span><div><b>THE SIMS 4</b><small>AALI SAVE FILE · HOUSEHOLD 01</small></div><span class="sims-menu">☰</span></header><div class="sims-save-banner"><div class="sims-avatar-art"><span class="sims-avatar-hair"></span><span class="sims-avatar-face">☺</span><span class="sims-avatar-shirt"></span></div><div><small>CONTINUE PLAYING</small><h3>Aali\'s household</h3><p>Willow Creek · 1 Sim · 1 cat</p><button data-sim-mode="live">▶ &nbsp; Resume</button></div></div><div class="sim-modes"><button class="active" data-sim-mode="live">Live Mode</button><button data-sim-mode="build">Build Mode</button><button data-sim-mode="cas">Create a Sim</button></div><div class="sims-mode-panel"><b id="sim-mode-title">Live Mode · Day 1</b><p id="sim-mode-copy">Aali woke up, made breakfast, and is now deciding whether to be productive or play for six hours.</p></div><div class="sims-footer"><span>◈ Gallery</span><span>⚙ Options</span><span>Save & Exit</span></div></div>';
 if(app==='spotify')return spotifyView();
 if(app==='files')return '<h3>My Files</h3><p>Her desktop folders, sorted with varying levels of commitment.</p><div class="desk-app-grid"><article class="desk-app-card"><small>FOLDER / 001</small><strong>School stuff</strong><span>12 documents</span></article><article class="desk-app-card"><small>FOLDER / 002</small><strong>Pictures</strong><span>Probably 400 screenshots</span></article><article class="desk-app-card"><small>FOLDER / 003</small><strong>Music</strong><span>Brent, Sonder, Cole, PND</span></article><article class="desk-app-card"><small>FOLDER / 004</small><strong>Random</strong><span>Do not ask</span></article></div>';
 if(app==='notes')return '<h3>Sticky Notes</h3><p>Little reminders pinned to the desktop.</p><div class="desk-app-grid"><article class="desk-app-card" style="background:#fff4c8"><small>REMINDER</small><strong>Charge your phone.</strong><span>It is always on 12%.</span></article><article class="desk-app-card" style="background:#e6f5e6"><small>NOTE TO SELF</small><strong>Drink some water.</strong><span>Not just iced coffee.</span></article><article class="desk-app-card" style="background:#f4e9fb"><small>IMPORTANT</small><strong>Don&#39;t forget your headphones.</strong><span>Music is non-negotiable.</span></article></div>';
