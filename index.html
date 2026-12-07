@@ -1015,6 +1015,25 @@ section:not(.hero){animation:section-arrive .7s ease both}
  .spotify-albums{grid-template-columns:repeat(2,minmax(0,1fr))}
  .spotify-sidebar button{font-size:9px;padding:7px 5px}
 }
+
+/* AALI OS / WINDOW CONTROLS + KEYBOARD PLACEMENT */
+#aali-desktop .desktop-shell{overflow:visible;padding-bottom:13px}
+#aali-desktop .desktop-screen{position:relative;z-index:1}
+#aali-desktop .desktop-window{z-index:12}
+#aali-desktop .desktop-windowbar{position:relative;z-index:15;display:flex;flex:none;min-height:42px}
+#aali-desktop .desktop-window-title{min-width:0;flex:1}
+#aali-desktop .desktop-window-actions{position:relative;z-index:25;display:flex!important;visibility:visible!important;opacity:1!important;flex:none;gap:7px;margin-left:12px}
+#aali-desktop .desktop-window-actions button{display:grid!important;visibility:visible!important;opacity:1!important;place-items:center;width:27px;height:27px;min-width:27px;padding:0;border:1px solid #b9d2e5;border-radius:8px;background:#d9e9f5;color:#315d7c;font:700 17px/1 'DM Sans',sans-serif;cursor:pointer;pointer-events:auto}
+#aali-desktop .desktop-window-actions button:last-child{background:#f1d9df;border-color:#e8c1ca;color:#9d5365}
+#aali-desktop .desktop-window-actions button:hover{filter:brightness(.96);transform:translateY(-1px)}
+#aali-desktop .desktop-keyboard{position:relative;left:auto;bottom:auto;transform:none;width:min(590px,76%);margin:14px auto 2px;z-index:2}
+@media(max-width:700px){
+ #aali-desktop .desktop-keyboard{width:calc(100% - 28px);margin:13px auto 2px;padding:6px 7px 8px}
+ #aali-desktop .desktop-windowbar{height:44px;min-height:44px;padding:0 9px}
+ #aali-desktop .desktop-window-actions{gap:5px;margin-left:7px}
+ #aali-desktop .desktop-window-actions button{width:25px;height:25px;min-width:25px}
+}
+
 </style>
 </head>
 <body>
