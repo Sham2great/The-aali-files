@@ -1575,7 +1575,7 @@ const item=event.target.closest('[data-explorer-item]');if(item){body.querySelec
 
 document.getElementById('desktop-close').addEventListener('click',closeApp);
 document.getElementById('desktop-minimize').addEventListener('click',()=>{win.classList.remove('open');task.classList.remove('active');});
-document.getElementById('desktop-maximize').addEventListener('click',()=>win.classList.toggle('maximized'));
+document.getElementById('desktop-maximize').addEventListener('click',()=>{const maximize=!win.classList.contains('maximized');win.classList.toggle('maximized',maximize);if(maximize){win.style.left='';win.style.top='';win.style.transform='';}else{win.style.left='';win.style.top='';win.style.transform='';}});
 document.getElementById('desktop-start').addEventListener('click',()=>{if(currentApp==='desktop')openApp('files');else closeApp();});
 task.addEventListener('click',()=>{if(currentApp!=='desktop'){const show=!win.classList.contains('open');win.classList.toggle('open',show);task.classList.toggle('active',show);}});
 body.addEventListener('click',event=>{
