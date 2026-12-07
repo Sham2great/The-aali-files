@@ -896,6 +896,76 @@ section:not(.hero){animation:section-arrive .7s ease both}
 .sims-save-banner h3{font-size:15px}.sims-save-banner p{font-size:8px}.sim-modes{margin:0 12px 10px;gap:4px}.sim-modes button{padding:7px 8px;font-size:8px}.sims-mode-panel{margin:0 12px;padding:10px}.sims-footer{padding:10px 12px;font-size:7px}
 }
 
+
+/* AALI OS / HARDWARE + DESKTOP FINISH PASS */
+.desktop-shell{padding:13px 13px 94px;background:linear-gradient(145deg,#d8e8f4,#9fbdd4 42%,#6f8fa9);box-shadow:0 32px 80px #345b7c38,inset 0 2px 3px #fff,inset 0 -4px 9px #48698255}
+.desktop-screen{border:1px solid #f8fcff;border-radius:12px;box-shadow:inset 0 0 0 1px #416a8830,0 5px 14px #234b6b2e}
+.desktop-screen:after{z-index:1;pointer-events:none;opacity:.55;background:linear-gradient(118deg,#ffffff22,transparent 28%,transparent 70%,#ffffff13);filter:none}
+.desktop-topbar{height:40px;padding:0 20px;background:linear-gradient(#ffffffdf,#edf7ffb8);font-size:10px;letter-spacing:.2px}
+.desktop-brand{display:flex;align-items:center;gap:8px}.desktop-brand:before{content:"";width:8px;height:8px;border-radius:50%;background:#71c9a2;box-shadow:0 0 0 3px #71c9a226}
+.desktop-brand span{font-size:8px;letter-spacing:1.3px}
+.desktop-workspace{min-height:525px;padding:24px 22px 78px}
+.desktop-icons{grid-template-columns:repeat(2,90px);grid-auto-rows:96px;gap:5px 10px;width:200px}
+.desk-icon{font-size:10px;font-weight:600;text-shadow:0 2px 5px #173b59a8;gap:8px}
+.desk-icon-art{width:48px;height:48px;border-radius:15px;box-shadow:0 7px 17px #173b5940,inset 0 1px 1px #fff;font-size:0;position:relative;overflow:hidden}
+.desk-icon-art:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff65;pointer-events:none}
+.desk-icon-art svg{width:32px;height:32px}
+.desktop-center-note{right:8%;top:9%;width:min(286px,35%);padding:19px 20px 17px;transform:rotate(1.2deg);box-shadow:0 16px 40px #244b6b25,inset 0 1px #fff}
+.desktop-center-note:before{content:"";position:absolute;width:54px;height:13px;left:50%;top:-6px;transform:translateX(-50%) rotate(-2deg);background:#d9efffba;border:1px solid #fff8;border-radius:3px}
+.desktop-center-note h3{font-size:24px}
+.desktop-side-stack{position:absolute;right:7.5%;top:43%;width:min(286px,35%);display:grid;gap:9px;z-index:2}
+.desk-widget{padding:12px 14px;border:1px solid #ffffffb5;border-radius:13px;background:#eff8ffb8;box-shadow:0 10px 25px #234c6d18,inset 0 1px #fff;backdrop-filter:blur(13px);color:#315d7c}
+.widget-kicker{display:block;font:8px 'DM Mono',monospace;letter-spacing:1.3px;color:#7899b2}
+.desk-date{display:grid;grid-template-columns:1fr auto;align-items:center}.desk-date strong{grid-column:2;grid-row:1/3;font:500 31px 'Playfair Display',serif;color:#315d7c}.desk-date small{font:9px 'DM Sans',sans-serif;color:#7899b2}
+.widget-track{display:flex;align-items:center;gap:10px;margin-top:9px}.widget-disc{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#eaf7ff 0 17%,#5d86a6 19% 24%,#193d5c 26%);color:#fff;font-size:12px;box-shadow:0 3px 8px #173b5930}
+.widget-track b,.widget-track small{display:block}.widget-track b{font:600 10px 'DM Sans',sans-serif}.widget-track small{margin-top:3px;font:8px 'DM Sans',sans-serif;color:#7899b2}
+.widget-eq{height:13px;display:flex;align-items:center;gap:3px;margin-top:7px}.widget-eq i{width:3px;border-radius:4px;background:#75a9ce;animation:desk-eq .8s ease-in-out infinite alternate}.widget-eq i:nth-child(1),.widget-eq i:nth-child(5){height:5px}.widget-eq i:nth-child(2),.widget-eq i:nth-child(6){height:10px;animation-delay:.2s}.widget-eq i:nth-child(3){height:13px;animation-delay:.4s}.widget-eq i:nth-child(4){height:7px;animation-delay:.1s}.widget-eq i:nth-child(7){height:9px;animation-delay:.3s}
+@keyframes desk-eq{to{transform:scaleY(.42);opacity:.55}}
+.desk-storage>b{display:block;margin-top:7px;font:600 10px 'DM Sans',sans-serif}.desk-storage>small{display:block;margin-top:6px;font:8px 'DM Sans',sans-serif;color:#7899b2}
+.storage-line{height:4px;margin-top:9px;border-radius:8px;background:#d2e4f1;overflow:hidden}.storage-line span{display:block;width:68%;height:100%;border-radius:8px;background:linear-gradient(90deg,#8ec5e8,#76c5ae)}
+.desktop-keyboard{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:min(590px,76%);padding:7px 10px 9px;border:1px solid #7896ad;border-radius:10px;background:linear-gradient(180deg,#d9e5ed,#9fb3c3);box-shadow:0 5px 9px #34536c65,inset 0 1px #fff;z-index:3}
+.keyboard-topline{display:flex;justify-content:space-between;padding:0 3px 5px;color:#5c7890;font:6px 'DM Mono',monospace;letter-spacing:1px}
+.keyboard-keys{display:grid;gap:3px}.key-row{display:flex;gap:3px;justify-content:center}.key-row i{height:11px;min-width:0;flex:1;display:grid;place-items:center;border-radius:3px;background:linear-gradient(#fff,#e5edf2);border:1px solid #829bad;box-shadow:0 1px 0 #6f8799;color:#60778a;font:6px 'DM Sans',sans-serif;font-style:normal}.key-row .space-key{flex:5}.key-row.bottom-keys i{height:10px}
+.desktop-dock{bottom:14px;padding:7px 10px;gap:9px;background:#f6fbffcf;border-color:#fff;box-shadow:0 9px 26px #173b5935}
+.dock-app{width:42px;height:42px;border-radius:13px;box-shadow:inset 0 1px #fff,0 3px 7px #234c6d25;font-weight:800}
+.dock-app.roblox{font-size:0;position:relative}.dock-app.roblox:before{content:"";width:18px;height:18px;border:5px solid currentColor;transform:rotate(15deg);border-radius:2px}
+.dock-app.sims{font-size:0;position:relative}.dock-app.sims:before{content:"";width:17px;height:25px;background:linear-gradient(135deg,#d7ff9c,#39ae7b);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);filter:drop-shadow(0 1px 2px #276c4c)}
+.dock-app.spotify{font-size:0;position:relative}.dock-app.spotify:before{content:"≋";font-size:29px;font-weight:900;line-height:1}
+.dock-app[data-open="files"]{font-size:0;position:relative;background:linear-gradient(145deg,#fff2c5,#e8b84c)}.dock-app[data-open="files"]:before{content:"";width:22px;height:16px;border-radius:3px;background:#fff0ad;box-shadow:0 -5px 0 -1px #e9bb4e}
+.desktop-taskbar{height:38px;background:#f7fbffe0}
+.desktop-window{border:1px solid #fff;box-shadow:0 25px 80px #173b5970}
+.spotify-albums{grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:11px}
+.spotify-album{min-width:0;padding:9px;border-radius:10px;background:#ffffff0c;border:1px solid #ffffff0c;text-align:left;display:flex;flex-direction:column;gap:7px;cursor:pointer;color:inherit}
+.spotify-album:hover{background:#ffffff18;border-color:#ffffff20;transform:translateY(-2px)}
+.album-art{display:block;width:100%;aspect-ratio:1;overflow:hidden;border-radius:5px;background:#31485a}
+.album-cover-img{width:100%;height:100%;display:block;object-fit:cover}
+.spotify-album strong{font-size:10px;line-height:1.3}.spotify-album small{font-size:9px;color:#a7b1ba}
+.spotify-selected{align-items:flex-start;gap:16px}.spotify-feature-cover{width:clamp(105px,22%,170px);aspect-ratio:1;object-fit:cover;border-radius:5px;box-shadow:0 9px 22px #0005}
+.spotify-feature-info{min-width:0;flex:1}.spotify-feature-info h4{font-size:clamp(17px,3vw,25px);line-height:1.1}
+.spotify-tracklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}
+.spotify-tracklist span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:700px){
+ .desktop-shell{padding:7px 7px 77px;border-radius:17px}.desktop-screen{min-height:670px}
+ .desktop-workspace{min-height:585px;padding:15px 12px 72px}
+ .desktop-icons{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:80px;width:100%;max-width:340px;gap:5px}
+ .desk-icon{padding:4px 2px;gap:5px;font-size:9px}.desk-icon-art{width:41px;height:41px;border-radius:13px}.desk-icon-art svg{width:27px;height:27px}
+ .desktop-center-note{top:177px;left:12px;right:auto;width:calc(100% - 24px);max-width:none;padding:14px 15px;transform:rotate(0)}
+ .desktop-center-note h3{font-size:20px;margin:7px 0 5px}.desktop-center-note p{font-size:10px}
+ .desktop-side-stack{top:365px;left:12px;right:12px;width:auto;grid-template-columns:1fr 1fr;gap:7px}
+ .desk-storage{grid-column:1/-1}.desk-widget{padding:9px 10px}.desk-date strong{font-size:25px}
+ .desktop-dock{bottom:11px;gap:6px;padding:6px 8px}.dock-app{width:35px;height:35px;border-radius:11px}
+ .desktop-taskbar{height:32px;padding:0 8px;font-size:8px}
+ .desktop-keyboard{width:90%;bottom:9px;padding:5px 6px 6px}.keyboard-topline{font-size:5px}
+ .key-row{gap:2px}.key-row i{height:9px;font-size:5px}.key-row.bottom-keys i{height:8px}
+ .desktop-window{width:calc(100% - 14px);height:calc(100% - 80px);max-height:560px;min-height:280px}
+ .desktop-window-content{padding:11px}.spotify-layout{display:block}
+ .spotify-sidebar{display:flex;flex-wrap:wrap;gap:5px;padding:8px}
+ .spotify-sidebar button{font-size:9px;padding:6px 8px}.spotify-sidebar-playlist{display:none}
+ .spotify-main{padding:12px}.spotify-albums{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ .spotify-album{padding:5px;gap:5px}.spotify-album strong{font-size:8px}.spotify-album small{font-size:7px}
+ .spotify-selected{gap:10px}.spotify-tracklist{grid-template-columns:1fr}.spotify-tracklist span{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.widget-eq i{animation:none}}
 </style>
 </head>
 <body>
@@ -1141,24 +1211,33 @@ section:not(.hero){animation:section-arrive .7s ease both}
 <div class="desktop-topbar"><div class="desktop-brand">AALI OS <span>PERSONAL EDITION</span></div><div class="desktop-clock" id="desk-clock">MON · 9:41 PM</div></div>
 <div class="desktop-workspace">
 <div class="desktop-icons">
-<button class="desk-icon" data-open="roblox"><span class="desk-icon-art">◇</span><span>Roblox</span></button>
-<button class="desk-icon" data-open="sims"><span class="desk-icon-art">✿</span><span>The Sims 4</span></button>
+<button class="desk-icon" data-open="roblox" aria-label="Open Roblox"><span class="desk-icon-art roblox-glyph"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 7 42 14 35 42 7 35Z" fill="currentColor"/><path d="m20 19 9 2-2 9-9-2Z" fill="#dceeff"/></svg></span><span>Roblox</span></button>
+<button class="desk-icon" data-open="sims" aria-label="Open The Sims 4"><span class="desk-icon-art sims-glyph"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 37 24 24 45 11 24Z" fill="#5bd28a" stroke="#effff3" stroke-width="2"/><path d="M24 3 24 45 37 24Z" fill="#239b72"/><path d="M24 9 31 24 24 38 17 24Z" fill="#caff8a" opacity=".8"/></svg></span><span>The Sims 4</span></button>
 <button class="desk-icon" data-open="spotify"><span class="desk-icon-art"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 2a14 14 0 1 0 0 28 14 14 0 0 0 0-28Zm6.4 20.2a1 1 0 0 1-1.4.3c-3.8-2.3-8.6-2.8-14.2-1.5a1 1 0 1 1-.5-1.9c6.1-1.4 11.4-.8 15.8 1.8a1 1 0 0 1 .3 1.3Zm1.9-4.1a1.2 1.2 0 0 1-1.6.4c-4.4-2.7-11.1-3.5-16.3-1.9a1.2 1.2 0 1 1-.7-2.2c5.9-1.8 13.2-.9 18.2 2.1a1.2 1.2 0 0 1 .4 1.6Zm.2-4.3c-5.3-3.1-14-3.4-19-1.9a1.4 1.4 0 1 1-.8-2.7c5.8-1.8 15.4-1.4 21.5 2.2a1.4 1.4 0 0 1-1.7 2.4Z"/></svg></span><span>Spotify</span></button>
-<button class="desk-icon" data-open="files"><span class="desk-icon-art">▱</span><span>My Files</span></button><button class="desk-icon" data-open="notes"><span class="desk-icon-art">▤</span><span>Sticky Notes</span></button><button class="desk-icon" data-open="gallery"><span class="desk-icon-art">▧</span><span>Gallery</span></button>
+<button class="desk-icon" data-open="files"><span class="desk-icon-art"><svg viewBox="0 0 48 48"><path d="M5 12a4 4 0 0 1 4-4h11l5 5h14a4 4 0 0 1 4 4v19a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z" fill="#f4c95e"/><path d="M5 19h38l-4 17a4 4 0 0 1-4 3H9a4 4 0 0 1-4-4Z" fill="#ffe49a"/></svg></span><span>My Files</span></button><button class="desk-icon" data-open="notes"><span class="desk-icon-art"><svg viewBox="0 0 48 48"><rect x="9" y="5" width="30" height="38" rx="5" fill="#fff8d9"/><path d="M16 17h16M16 24h16M16 31h11" stroke="#d2a94d" stroke-width="2.5" stroke-linecap="round"/></svg></span><span>Sticky Notes</span></button><button class="desk-icon" data-open="gallery"><span class="desk-icon-art"><svg viewBox="0 0 48 48"><rect x="5" y="7" width="38" height="34" rx="7" fill="#eee6ff"/><circle cx="17" cy="18" r="4" fill="#d2a9f2"/><path d="m8 36 11-11 7 7 6-8 8 12Z" fill="#9c83d6"/></svg></span><span>Gallery</span></button>
 </div>
 <div class="desktop-center-note"><small>DESKTOP NOTE / 001</small><h3>Little things, lately.</h3><p>Music on. Game loading. Probably has 37 tabs open and has forgotten why.</p><span class="note-sticker">aali's corner ♡</span></div>
+<div class="desktop-side-stack" aria-label="Desktop widgets">
+ <div class="desk-widget desk-date"><span class="widget-kicker">SUNDAY, DECEMBER</span><strong>06</strong><small>slow morning energy</small></div>
+ <div class="desk-widget desk-now"><span class="widget-kicker">ON REPEAT</span><div class="widget-track"><span class="widget-disc">♫</span><span><b>Clouded</b><small>Brent Faiyaz · Sonder</small></span></div><div class="widget-eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+ <div class="desk-widget desk-storage"><span class="widget-kicker">AALI'S DESKTOP</span><b>Everything in its place.</b><div class="storage-line"><span></span></div><small>6 apps · 1 very full camera roll</small></div>
+</div>
 <div class="desktop-window" id="desktop-window" aria-hidden="true"><div class="desktop-windowbar"><div class="desktop-window-title"><span id="desktop-window-icon">◇</span><span id="desktop-window-title">Application</span></div><div class="desktop-window-actions"><button type="button" id="desktop-minimize" aria-label="Minimize">−</button><button type="button" id="desktop-maximize" aria-label="Maximize">□</button><button type="button" id="desktop-close" aria-label="Close">×</button></div></div><div class="desktop-window-content" id="desktop-window-content"></div></div>
 </div>
 <div class="desktop-dock"><button class="dock-app roblox" data-open="roblox" aria-label="Open Roblox">◇</button><button class="dock-app sims" data-open="sims" aria-label="Open The Sims 4">✿</button><button class="dock-app spotify" data-open="spotify" aria-label="Open Spotify">♫</button><button class="dock-app" data-open="files" aria-label="Open Files">▱</button></div>
 <div class="desktop-taskbar"><div class="taskbar-left"><button class="taskbar-start" id="desktop-start" aria-label="Open desktop menu">✿</button><span>Aali OS</span><button class="taskbar-running" id="taskbar-app">Desktop</button></div><span>⌁ &nbsp; Wi-Fi &nbsp; ◖ &nbsp; <span id="taskbar-clock">9:41 PM</span></span></div>
-</div></div>
+</div>
+<div class="desktop-keyboard" aria-label="Illustrated compact keyboard"><div class="keyboard-topline"><span>AALI OS / INPUT DECK</span><span>WIRELESS · CONNECTED</span></div><div class="keyboard-keys"><div class="key-row"><i>esc</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>⌫</i></div><div class="key-row"><i>tab</i><i>Q</i><i>W</i><i>E</i><i>R</i><i>T</i><i>Y</i><i>U</i><i>I</i><i>O</i><i>P</i><i>↵</i></div><div class="key-row"><i>caps</i><i>A</i><i>S</i><i>D</i><i>F</i><i>G</i><i>H</i><i>J</i><i>K</i><i>L</i><i>;</i></div><div class="key-row"><i>shift</i><i>Z</i><i>X</i><i>C</i><i>V</i><i>B</i><i>N</i><i>M</i><i>,</i><i>.</i><i>⇧</i></div><div class="key-row bottom-keys"><i>fn</i><i>ctrl</i><i>⌘</i><i class="space-key"></i><i>alt</i><i>←</i><i>↓</i><i>↑</i><i>→</i></div></div></div>
+</div>
 </section>
 <script>
 (function(){
 const win=document.getElementById('desktop-window'),body=document.getElementById('desktop-window-content'),title=document.getElementById('desktop-window-title'),titleIcon=document.getElementById('desktop-window-icon'),task=document.getElementById('taskbar-app');
 if(!win||!body||!title)return;
 const albumData=[
-{name:'Into',artist:'Sonder',className:'sonder',cover:'https://lastfm.freetls.fastly.net/i/u/ar0/06933f2e9e911ae0336838ca578cd357.jpg',tracks:['Feel','Lovely','Sirens','Too Fast','Baldwin Park','Searchin','Care']},
+{name:'Into',artist:'Sonder',className:'sonder',cover:'https://lastfm.freetls.fastly.net/i/u/ar0/06933f2e9e911ae0336838ca578cd357.jpg',tracks:['Feel','Lovely','Sirens','Too Fast','Baldwin Park','Searchin','Care']},{name:'Wasteland',artist:'Brent Faiyaz',className:'brent-wasteland',cover:'https://vulpecamusic.com/assets/img/albums/52/52859a02-4538-4e5c-b484-7d179f4c6ff6.webp',tracks:['Villain\'s Theme','Loose Change','Gravity','All Mine','Price of Fame','Dead Man Walking','Wasting Time']},
+{name:'Sonder Son',artist:'Brent Faiyaz',className:'sonder-son',cover:'https://miro.medium.com/v2/resize%3Afit:1200/1%2AWBNeXWxUsvWrkWIl0LsB7Q.png',tracks:['Home','Gang Over Luv','Too Fast','Talk 2 U','Needed','Lovely']},
+
 {name:'2014 Forest Hills Drive',artist:'J. Cole',className:'jcole',cover:'https://www.topnotch-shop.nl/cdn/shop/products/0602448963642-1200px-001.jpg?v=1680089333',tracks:['January 28th','Wet Dreamz','No Role Modelz','Love Yourz']},
 {name:'The Off-Season',artist:'J. Cole',className:'offseason',cover:'https://shop.udiscovermusic.com/cdn/shop/files/JCole_TheOffS_CoverAr_3000DPI300RGB1000374246.jpg?v=1751398114',tracks:['95 south','amari','my life','pride.is.the.devil']},
 {name:'PARTYNEXTDOOR 4 (P4)',artist:'PARTYNEXTDOOR',className:'pnd',cover:'https://m.media-amazon.com/images/I/512NoYJbLhL._US426_BO23%2C255%2C255%2C255_FMjpg_QL100__UXNaN_FMjpg_QL85_.jpg',tracks:['Resentment','Real Women','Lose My Mind','Make It To The Morning']},
