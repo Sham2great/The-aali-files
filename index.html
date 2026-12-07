@@ -1034,6 +1034,32 @@ section:not(.hero){animation:section-arrive .7s ease both}
  #aali-desktop .desktop-window-actions button{width:25px;height:25px;min-width:25px}
 }
 
+
+/* AALI OS / COMPACT LANDSCAPE MONITOR PROPORTIONS */
+@media(max-width:700px){
+ #aali-desktop .desktop-shell{padding:7px 7px 10px}
+ #aali-desktop .desktop-screen{min-height:540px;height:auto}
+ #aali-desktop .desktop-workspace{min-height:460px;padding:11px 10px 58px}
+ #aali-desktop .desktop-icons{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:62px;max-width:310px;gap:3px}
+ #aali-desktop .desk-icon{gap:3px;font-size:8px}
+ #aali-desktop .desk-icon-art{width:32px;height:32px;border-radius:10px}
+ #aali-desktop .desk-icon-art svg{width:22px;height:22px}
+ #aali-desktop .desktop-center-note{top:143px;left:10px;width:calc(100% - 20px);padding:10px 12px}
+ #aali-desktop .desktop-center-note h3{font-size:17px;margin:4px 0}
+ #aali-desktop .desktop-center-note p{font-size:9px;line-height:1.4}
+ #aali-desktop .desktop-side-stack{top:270px;left:10px;right:10px;gap:6px}
+ #aali-desktop .desk-widget{padding:7px 8px}
+ #aali-desktop .desk-date strong{font-size:21px}
+ #aali-desktop .desktop-dock{bottom:8px}
+ #aali-desktop .desktop-taskbar{height:30px}
+ #aali-desktop .desktop-keyboard{width:calc(100% - 30px);margin:10px auto 2px}
+}
+@media(max-width:380px){
+ #aali-desktop .desktop-screen{min-height:525px}
+ #aali-desktop .desktop-workspace{min-height:445px}
+ #aali-desktop .desktop-side-stack{top:265px}
+}
+
 </style>
 </head>
 <body>
