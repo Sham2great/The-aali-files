@@ -1079,6 +1079,59 @@ section:not(.hero){animation:section-arrive .7s ease both}
  #aali-desktop .desktop-screen{height:520px;min-height:520px}
 }
 
+
+/* AALI OS / MOBILE DESKTOP LAYOUT REBUILD */
+@media (max-width:700px){
+ #aali-desktop .desktop-shell{padding:7px 7px 12px;overflow:visible}
+ #aali-desktop .desktop-screen{display:flex;flex-direction:column;height:auto;min-height:0;overflow:hidden;border-radius:11px}
+ #aali-desktop .desktop-topbar{position:relative;z-index:2;flex:none;height:38px;min-height:38px;padding:0 12px}
+ #aali-desktop .desktop-workspace{position:relative;inset:auto;display:flex;flex-direction:column;gap:13px;flex:1 0 auto;height:auto;min-height:0;padding:14px 12px 82px;overflow:visible}
+ #aali-desktop .desktop-icons{position:relative;inset:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:76px;gap:5px;width:100%;max-width:none;z-index:2}
+ #aali-desktop .desk-icon{min-width:0;min-height:70px;padding:6px 3px;gap:6px;border:1px solid #ffffff80;border-radius:12px;background:#eaf6ff55;color:#244966;text-shadow:none;font-size:10px;font-weight:700;letter-spacing:.35px}
+ #aali-desktop .desk-icon-art{width:42px;height:42px;flex:none;box-shadow:0 4px 12px #24496625}
+ #aali-desktop .desktop-center-note{position:relative;inset:auto;width:100%;max-width:none;margin:0;padding:13px 15px;transform:none;border:1px solid #ffffffd9;background:#f7fcffef;box-shadow:0 8px 22px #234c6d18}
+ #aali-desktop .desktop-center-note h3{font-size:20px;margin:6px 0}
+ #aali-desktop .desktop-center-note p{font-size:10px;line-height:1.5}
+ #aali-desktop .desktop-center-note .note-sticker{margin-top:8px}
+ #aali-desktop .desktop-side-stack{position:relative;inset:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;margin:0}
+ #aali-desktop .desk-widget{min-width:0;min-height:95px;padding:11px 12px;border-radius:13px;background:#f4faffed;border:1px solid #ffffffd9;box-shadow:0 7px 18px #234c6d16}
+ #aali-desktop .desk-date{min-height:95px}
+ #aali-desktop .desk-date strong{font-size:27px}
+ #aali-desktop .desk-now{min-height:95px}
+ #aali-desktop .desk-storage{grid-column:1/-1;min-height:82px}
+ #aali-desktop .desktop-dock{position:absolute;left:50%;bottom:42px;z-index:4;transform:translateX(-50%);gap:7px;padding:6px 9px}
+ #aali-desktop .desktop-taskbar{position:absolute;left:0;right:0;bottom:0;z-index:5;height:34px;min-height:34px}
+ #aali-desktop .desktop-window,
+ #aali-desktop .desktop-window.open,
+ #aali-desktop .desktop-window.maximized{position:absolute;inset:8px 8px 8px;width:auto;height:auto;min-width:0;min-height:0;max-height:none;transform:none;border-radius:13px;z-index:20}
+ #aali-desktop .desktop-window:not(.open){display:none;opacity:0;pointer-events:none}
+ #aali-desktop .desktop-window.open{display:flex;opacity:1;pointer-events:auto}
+ #aali-desktop .desktop-windowbar{position:relative;z-index:2;display:flex;flex:none;height:44px;min-height:44px;padding:0 9px}
+ #aali-desktop .desktop-window-title{min-width:0;flex:1}
+ #aali-desktop .desktop-window-actions{position:relative;z-index:3;display:flex!important;visibility:visible!important;opacity:1!important;flex:none;gap:5px;margin-left:7px}
+ #aali-desktop .desktop-window-actions button{display:grid!important;visibility:visible!important;opacity:1!important;place-items:center;width:26px;height:26px;min-width:26px;padding:0;pointer-events:auto}
+ #aali-desktop .desktop-window-content{display:block;flex:1 1 auto;min-width:0;min-height:0;height:auto;padding:10px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+ #aali-desktop .spotify-app{min-width:0;margin:0;padding:9px}
+ #aali-desktop .spotify-layout{display:block;min-width:0}
+ #aali-desktop .spotify-sidebar{display:flex;flex-wrap:wrap;gap:4px;padding:7px 0}
+ #aali-desktop .spotify-sidebar button{width:auto;flex:1 1 auto;min-width:0;padding:7px 5px;font-size:9px}
+ #aali-desktop .spotify-main{min-width:0;padding:12px 8px}
+ #aali-desktop .spotify-albums{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #aali-desktop .spotify-selected{display:flex;flex-wrap:wrap;min-width:0;gap:10px}
+ #aali-desktop .spotify-feature-info{min-width:0;flex:1 1 130px}
+ #aali-desktop .spotify-tracklist{grid-template-columns:1fr}
+ #aali-desktop .desktop-keyboard{position:relative;left:auto;bottom:auto;transform:none;width:calc(100% - 26px);margin:12px auto 2px;padding:6px 7px 8px}
+}
+@media(max-width:380px){
+ #aali-desktop .desktop-icons{grid-auto-rows:70px}
+ #aali-desktop .desk-icon{font-size:9px}
+ #aali-desktop .desk-icon-art{width:38px;height:38px}
+ #aali-desktop .desktop-side-stack{grid-template-columns:1fr}
+ #aali-desktop .desk-storage{grid-column:auto}
+ #aali-desktop .desktop-dock{bottom:41px}
+ #aali-desktop .desktop-window-content{padding:7px}
+}
+
 </style>
 </head>
 <body>
