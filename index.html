@@ -1060,6 +1060,25 @@ section:not(.hero){animation:section-arrive .7s ease both}
  #aali-desktop .desktop-side-stack{top:265px}
 }
 
+
+/* AALI OS / RESTORE FULL-SIZE APP WINDOWS */
+@media(max-width:700px){
+ #aali-desktop .desktop-screen{position:relative;height:540px;min-height:540px;overflow:hidden}
+ #aali-desktop .desktop-topbar{height:37px;min-height:37px}
+ #aali-desktop .desktop-workspace{position:absolute;left:0;right:0;top:37px;bottom:30px;height:auto;min-height:0;padding:10px;overflow:hidden}
+ #aali-desktop .desktop-window,
+ #aali-desktop .desktop-window.open,
+ #aali-desktop .desktop-window.maximized{position:absolute;left:8px;right:8px;top:8px;bottom:8px;width:auto;height:auto;min-height:0;max-height:none;transform:none;border-radius:13px}
+ #aali-desktop .desktop-window.open{opacity:1;pointer-events:auto}
+ #aali-desktop .desktop-window:not(.open){opacity:0;pointer-events:none}
+ #aali-desktop .desktop-window-content{display:block;flex:1 1 auto;min-height:0;height:auto;overflow-x:hidden;overflow-y:auto}
+ #aali-desktop .desktop-dock{z-index:13}
+ #aali-desktop .desktop-taskbar{z-index:14}
+}
+@media(max-width:380px){
+ #aali-desktop .desktop-screen{height:520px;min-height:520px}
+}
+
 </style>
 </head>
 <body>
