@@ -1604,6 +1604,61 @@ button:hover{background:#87313a}
 #aali-desktop .roblox-app{background:linear-gradient(145deg,#f7eee0,#e7d5c2)!important;}
 #aali-desktop .sims-app{background:linear-gradient(145deg,#e8f0dc,#f7e7c8)!important;}
 @media(max-width:650px){.apt-holiday-garland{height:58px}.apt-holiday-wreath{left:40%;top:12%;width:45px;height:45px}.apt-holiday-stockings{left:23%;top:20%;gap:7px}.apt-holiday-stockings i{width:13px;height:22px}.apt-holiday-gifts{left:59%;transform:scale(.78);transform-origin:left bottom}.iphone-lock:before{top:22%;font-size:7px}.iphone-lock:after{top:30%;}}
+
+/* CHRISTMAS LIGHTS FIX — make the apartment lights unmistakable */
+.apartment-room{position:relative;isolation:isolate}
+.apt-holiday-garland{
+  position:absolute!important;z-index:30!important;left:2%!important;right:2%!important;top:0!important;height:76px!important;
+  pointer-events:none!important;overflow:visible!important;
+  background:
+    radial-gradient(ellipse at 5% 45%,#ffec9a 0 4px,transparent 6px),
+    radial-gradient(ellipse at 15% 66%,#ff5b62 0 5px,transparent 7px),
+    radial-gradient(ellipse at 25% 43%,#9affbd 0 4px,transparent 6px),
+    radial-gradient(ellipse at 35% 70%,#ffdc72 0 5px,transparent 7px),
+    radial-gradient(ellipse at 45% 48%,#ff6872 0 4px,transparent 6px),
+    radial-gradient(ellipse at 55% 69%,#a1ffc1 0 5px,transparent 7px),
+    radial-gradient(ellipse at 65% 45%,#ffe78c 0 4px,transparent 6px),
+    radial-gradient(ellipse at 75% 68%,#ff626b 0 5px,transparent 7px),
+    radial-gradient(ellipse at 85% 44%,#9cffbc 0 4px,transparent 6px),
+    radial-gradient(ellipse at 95% 66%,#ffe38a 0 5px,transparent 7px)!important;
+  filter:drop-shadow(0 0 5px #ffe28a)!important;
+  animation:apt-lights-twinkle 1.25s ease-in-out infinite alternate!important;
+}
+.apt-holiday-garland:before{
+  content:""!important;position:absolute!important;left:0!important;right:0!important;top:4px!important;height:38px!important;
+  border-top:3px solid #3b2a20!important;border-radius:0 0 50% 50%!important;
+  background:none!important;clip-path:none!important;
+}
+.apt-holiday-garland:after{
+  content:""!important;position:absolute!important;left:0!important;right:0!important;top:21px!important;height:48px!important;
+  background:
+    radial-gradient(ellipse at 5% 4px,#fff3b0 0 4px,transparent 6px),
+    radial-gradient(ellipse at 15% 17px,#ff5b62 0 5px,transparent 7px),
+    radial-gradient(ellipse at 25% 4px,#a5ffc0 0 4px,transparent 6px),
+    radial-gradient(ellipse at 35% 21px,#ffe17a 0 5px,transparent 7px),
+    radial-gradient(ellipse at 45% 7px,#ff6872 0 4px,transparent 6px),
+    radial-gradient(ellipse at 55% 22px,#a5ffc0 0 5px,transparent 7px),
+    radial-gradient(ellipse at 65% 5px,#ffe17a 0 4px,transparent 6px),
+    radial-gradient(ellipse at 75% 20px,#ff6872 0 5px,transparent 7px),
+    radial-gradient(ellipse at 85% 4px,#a5ffc0 0 4px,transparent 6px),
+    radial-gradient(ellipse at 95% 18px,#ffe17a 0 5px,transparent 7px)!important;
+  filter:drop-shadow(0 0 7px #ffe58b)!important;
+  animation:apt-lights-pulse 1.7s ease-in-out infinite alternate!important;
+}
+.apartment-room:before{
+  content:""!important;position:absolute!important;z-index:29!important;pointer-events:none!important;
+  inset:7px!important;border:0!important;border-radius:5px!important;
+  background:
+    radial-gradient(circle,#fff0a3 0 4px,transparent 7px) 0 0/54px 1px repeat-x,
+    radial-gradient(circle,#ff6872 0 4px,transparent 7px) 0 100%/62px 1px repeat-x,
+    radial-gradient(circle,#9dffc0 0 4px,transparent 7px) 0 0/1px 54px repeat-y,
+    radial-gradient(circle,#ffe17a 0 4px,transparent 7px) 100% 0/1px 58px repeat-y!important;
+  filter:drop-shadow(0 0 6px #ffe58b)!important;
+}
+@keyframes apt-lights-twinkle{from{opacity:.78;filter:brightness(.9) drop-shadow(0 0 4px #ffe28a)}to{opacity:1;filter:brightness(1.55) drop-shadow(0 0 11px #ffe28a)}}
+@keyframes apt-lights-pulse{from{opacity:.72}to{opacity:1;filter:brightness(1.7) drop-shadow(0 0 12px #ffe58b)}}
+@media(max-width:650px){.apt-holiday-garland{height:65px!important;left:1%!important;right:1%!important}.apartment-room:before{inset:5px!important}}
+
 </style>
 </head>
 <body>
