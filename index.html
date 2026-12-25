@@ -1375,6 +1375,189 @@ footer{background:#174b38;color:#f1dca7}
 .phone-section{padding-left:5%;padding-right:5%}
 }
 
+
+/* CHRISTMAS PASS 2 — selectors matched to the actual apartment, phone and desktop markup */
+:root{--holiday-green:#174b38;--holiday-deep:#103326;--holiday-red:#b83b45;--holiday-gold:#e8c978;--holiday-cream:#fff8e9}
+body{background:#f6f1e5!important;color:#244333!important}
+nav,.note,.desktop-head,.desktop-foot,footer{background:#174b38!important;color:#fff8e9!important}
+nav{border-color:#e8c978!important}
+.hero,.intro,.verdict,.koolaid-bar,.porridge-section,.soundtrack,.universe,.food-hall,.food-hall-heading,.video-section,.apartment-section,.phone-section,.desktop-section{background-color:#f3f0e3!important}
+.hero{background-image:radial-gradient(circle at 12% 18%,#e8c97855,transparent 26%),linear-gradient(145deg,#fbf5e8,#e3eee2)!important}
+h1,.hero h1,.file h3,.apartment-heading h2,.phone-heading h2,.desktop-heading h2{color:#174b38!important}
+h1 em,h2 em,.apartment-heading h2 em,.phone-heading h2 em,.desktop-heading h2 em{color:#b83b45!important}
+.tag,.section-label{color:#98702f!important}
+button{background:#b83b45;color:#fff8e9}
+button:hover{background:#87313a}
+.file,.soundtrack-card,.desktop,.desktop-shell,.iphone11{border-color:#d7bd7b!important}
+
+/* Apartment: the real room uses apt-* classes, not the older generic class names. */
+.apartment-section{background:linear-gradient(145deg,#f6f0e2,#e5eee2 58%,#f4e5dc)!important}
+.apartment-heading h2{color:#174b38!important}
+.apartment-heading p,.apartment-caption{color:#667b68!important}
+.apartment-room{border:3px solid #d8bd7a!important;border-radius:8px!important;background:linear-gradient(180deg,#dce9df 0 57%,#f5e9d7 57% 59%,#95694f 59% 100%)!important;box-shadow:0 18px 40px #174b3828,0 0 0 5px #fff8e9!important}
+.apartment-room:before{background:repeating-linear-gradient(90deg,transparent 0 68px,#fff5 69px 70px),linear-gradient(180deg,#f6f0dfaa,#dce9dfaa)!important}
+.apartment-room:after{background:repeating-linear-gradient(0deg,transparent 0 46px,#513c3028 47px 49px),repeating-linear-gradient(90deg,transparent 0 150px,#513c3022 151px 153px),linear-gradient(180deg,#b58b68,#80583f)!important}
+.apt-wallpaper{background-image:radial-gradient(#b83b4530 1px,transparent 1.5px),linear-gradient(180deg,#e4eee2aa,#f4e7d4aa)!important;background-size:23px 23px,auto!important}
+.apt-wallpaper:before{content:"";position:absolute;z-index:2;left:2%;right:2%;top:9%;height:25px;border-top:3px solid #8a6a42;border-radius:50% 50% 0 0}
+.apt-wallpaper:after{content:"";position:absolute;z-index:3;left:3%;right:3%;top:9%;height:23px;background:radial-gradient(ellipse at 5% 55%,#d94a50 0 5px,transparent 6px),radial-gradient(ellipse at 15% 75%,#f2d274 0 5px,transparent 6px),radial-gradient(ellipse at 25% 84%,#5ca878 0 5px,transparent 6px),radial-gradient(ellipse at 35% 88%,#d94a50 0 5px,transparent 6px),radial-gradient(ellipse at 45% 90%,#f2d274 0 5px,transparent 6px),radial-gradient(ellipse at 55% 90%,#5ca878 0 5px,transparent 6px),radial-gradient(ellipse at 65% 88%,#d94a50 0 5px,transparent 6px),radial-gradient(ellipse at 75% 84%,#f2d274 0 5px,transparent 6px),radial-gradient(ellipse at 85% 75%,#5ca878 0 5px,transparent 6px),radial-gradient(ellipse at 95% 55%,#d94a50 0 5px,transparent 6px);filter:drop-shadow(0 0 5px #e8c978);animation:apt-lights-twinkle 1.5s ease-in-out infinite alternate}
+@keyframes apt-lights-twinkle{to{filter:brightness(1.35) drop-shadow(0 0 8px #e8c978)}}
+.apt-window{border-color:#fff8e9!important;background:#b9d4d7!important;box-shadow:0 7px 0 #b38a58,0 0 0 4px #d8bd7a,0 12px 25px #174b3828!important}
+.apt-sky{background:linear-gradient(#d8e9e5,#f7e7ca 68%,#e8d3ae 69%)!important}
+.apt-sun{background:#f4d477!important;box-shadow:0 0 24px #f4d477aa!important}
+.apt-curtain{background:repeating-linear-gradient(90deg,#b83b45 0 8px,#d86a67 9px 15px)!important}
+.apt-clock{background:#fff8e9!important;border-color:#d5b66d!important;color:#174b38!important}
+.apt-wall-shelf{background:#80573b!important;box-shadow:0 5px 0 #573b2d!important}
+.apt-wall-shelf span{color:#e8c978!important}
+.apt-frame{background:#fff8e9!important;border-color:#b83b45!important;color:#174b38!important}
+.apt-frame span{background:#e7eee1!important;color:#b83b45!important}
+.apt-upper-cabinets i,.apt-lower-cabinets i{background:linear-gradient(90deg,#174b38,#286348)!important;border-color:#f3e6cd!important;box-shadow:inset 0 0 0 1px #d8bd7a,2px 4px 0 #684833!important}
+.apt-upper-cabinets i:after,.apt-lower-cabinets i:after{background:#e8c978!important}
+.apt-counter{background:linear-gradient(#fff8e9 0 20%,#805b43 21% 35%,#c49a6d 36%)!important}
+.apt-backsplash{background:repeating-linear-gradient(90deg,#f5e8d3 0 27px,#d8bd7a 28px 29px)!important}
+.apt-fridge{background:linear-gradient(90deg,#fff8e9,#e7e0ce)!important;border-color:#d8bd7a!important;color:#b83b45!important}
+.apt-runner{background:repeating-linear-gradient(90deg,#b83b45 0 7px,#fff8e9 8px 13px)!important;border-color:#e8c978!important}
+.apt-rug{background:repeating-radial-gradient(ellipse,#b83b4533 0 8px,#fff8e9 9px 17px)!important;border-color:#e8c978!important}
+.apt-sofa{background:linear-gradient(180deg,#b94b50,#84343c)!important;border-color:#fff0d8!important;box-shadow:0 9px 0 #573b2d,0 13px 13px #654a4344!important}
+.sofa-back{background:linear-gradient(135deg,#c65b5b,#8d343d)!important}
+.sofa-seat{background:linear-gradient(#bd5556,#8c3940)!important}
+.sofa-arm{background:#a7464b!important}
+.pillow{background:#fff0d0!important;color:#b83b45!important;box-shadow:2px 3px 0 #684833!important}
+.pillow-two{background:#174b38!important;color:#f4d477!important}
+.apt-side-table,.apt-coffee-table .table-top{background:#936341!important;border-color:#e8c978!important}
+.apt-coffee-table .table-top{background:linear-gradient(#d5ad77,#98623e)!important}
+.apt-magazine{background:#fff8e9!important;color:#b83b45!important}
+.apt-tv-unit{background:#80553a!important;border-color:#e8c978!important}
+.apt-tv{background:linear-gradient(145deg,#174b38,#10251c)!important;color:#f4d477!important;box-shadow:0 0 18px #e8c97855!important}
+.apt-tv b{color:#f4d477!important}
+.apt-floor-lamp i{background:linear-gradient(#fff0bd,#e8c978)!important;filter:drop-shadow(0 0 18px #f4d477)!important}
+.apt-bedroom{background:linear-gradient(90deg,#e9d9bd,#d9c29d)!important;border-left-color:#fff0d8!important}
+.apt-bedroom:before{background:#fff0d8!important;box-shadow:0 4px 0 #b83b45!important}
+.apt-bed{background:#174b38!important;border-color:#fff0d8!important;box-shadow:0 8px 0 #60402f!important}
+.bed-head{background:#b83b45!important}
+.bed-mattress,.bed-pillow{background:#fff8e9!important}
+.bed-duvet{background:repeating-linear-gradient(135deg,#174b38 0 14px,#205b42 15px 28px)!important}
+.bed-throw{background:repeating-linear-gradient(45deg,#b83b45 0 8px,#fff8e9 9px 15px)!important}
+.apt-nightstand,.apt-desk{background:#8e603f!important}
+.apt-desk{box-shadow:0 6px 0 #5f402e!important}
+.desk-laptop{background:#174b38!important;border-color:#e8c978!important}
+.desk-laptop i{background:linear-gradient(135deg,#b83b45,#174b38)!important}
+.desk-book{background:#fff8e9!important;color:#b83b45!important}
+.apt-desk-chair span{background:#b83b45!important;border-color:#fff0d8!important}
+.apt-bookshelf{background:#80553a!important;border-color:#e8c978!important}
+.apt-bookshelf:before{background:#e8c978!important}
+.apt-speaker{background:#174b38!important;border-color:#e8c978!important;color:#f4d477!important}
+.apt-plantsmall{filter:drop-shadow(0 0 4px #e8c978)!important}
+.apt-christmas-tree{position:absolute;z-index:9;left:67%;bottom:7%;width:112px;height:190px;pointer-events:none}
+.apt-christmas-tree:before{content:"";position:absolute;left:8px;right:8px;top:18px;height:145px;background:repeating-linear-gradient(135deg,#1d6848 0 10px,#174b38 11px 20px);clip-path:polygon(50% 0,61% 22%,75% 22%,67% 39%,87% 39%,75% 57%,100% 57%,80% 77%,94% 77%,50% 100%,6% 77%,20% 77%,0 57%,25% 57%,13% 39%,33% 39%,25% 22%,39% 22%);filter:drop-shadow(0 5px 3px #174b3855)}
+.apt-christmas-tree:after{content:"";position:absolute;left:47px;bottom:0;width:20px;height:35px;background:#805333;box-shadow:-28px 26px 0 -5px #b83b45,28px 26px 0 -5px #e8c978}
+.tree-star{position:absolute;z-index:2;top:0;left:43px;color:#f4d477;font-size:27px;text-shadow:0 0 12px #f4d477}
+.apt-christmas-tree .ornament{position:absolute;z-index:2;width:10px;height:10px;border-radius:50%;background:#e8c978;box-shadow:0 0 8px #e8c978}
+.apt-christmas-tree .o1{left:34px;top:65px;background:#d94b50}.apt-christmas-tree .o2{right:26px;top:93px}.apt-christmas-tree .o3{left:23px;top:120px;background:#d94b50}.apt-christmas-tree .o4{right:18px;top:142px;background:#fff0d0}
+.apartment-sign{color:#fff8e9!important;text-shadow:0 2px 6px #174b38!important}
+.apartment-task{background:#fff8e9ed!important;border-color:#d8bd7a!important;color:#174b38!important}
+.apt-bottom-label{color:#fff8e9!important}
+.apt-bottom-label b{color:#f4d477!important}
+.apt-interaction-bar{background:#174b38!important;color:#fff8e9!important;border-color:#d8bd7a!important}
+.apt-interaction-bar button{background:#b83b45!important;color:#fff8e9!important}
+.apt-fridge-open,.apt-drawer-inventory,.apt-bathroom{background:#fff8e9!important;color:#174b38!important;border-color:#d8bd7a!important}
+.apt-panel-close,.bathroom-topline button{background:#b83b45!important;color:#fff8e9!important}
+
+/* iPhone: style the actual lock screen, home screen, app window and app content. */
+.phone-section{background:radial-gradient(circle at 50% 0,#e8c97844,transparent 30%),linear-gradient(145deg,#e7eee1,#f8f0e2 65%,#f0dfd8)!important}
+.phone-heading h2{color:#174b38!important}
+.iphone11{background:linear-gradient(135deg,#e8c978,#174b38 35%,#101b16 72%,#b83b45)!important;border:3px solid #d8bd7a!important;box-shadow:0 30px 65px #174b3844,inset 0 0 0 2px #111!important}
+.iphone-screen{background:#f4eddf!important;color:#174b38!important}
+.iphone-wallpaper{background:radial-gradient(circle at 50% 68%,#f4d477 0 5%,transparent 6%),radial-gradient(circle at 50% 68%,#b83b45 0 16%,transparent 17%),radial-gradient(circle at 50% 68%,#174b38 0 28%,transparent 29%),linear-gradient(155deg,#e7eee1,#b8d0b8 48%,#f1dfc8)!important}
+.iphone-wallpaper:after{content:"MERRY CHRISTMAS ✦";position:absolute;left:0;right:0;bottom:15%;text-align:center;color:#fff8e9;font:800 11px 'DM Mono',monospace;letter-spacing:2px;text-shadow:0 2px 8px #174b38}
+.iphone-status{color:#fff8e9!important;text-shadow:0 1px 4px #174b38}
+.iphone-lock{background:linear-gradient(155deg,#174b38ed,#286044ed 50%,#9e343eed)!important;color:#fff8e9!important}
+.lock-date,.lock-caption,.lock-time{color:#fff8e9!important;text-shadow:0 2px 8px #102b20!important}
+.lock-notification{background:#fff8e9ed!important;color:#174b38!important;border:1px solid #e8c978!important}
+.notification-icon{background:#b83b45!important;color:#fff!important}
+.lock-passcode-panel{background:#103326dd!important;border:1px solid #e8c978!important;border-radius:18px;padding:12px 14px;color:#fff8e9!important}
+.lock-prompt,.lock-error{color:#fff8e9!important}
+.lock-keypad button{background:#fff8e9dd!important;color:#174b38!important;border-color:#e8c978!important}
+.lock-swipe-hint{color:#fff8e9!important}
+.iphone-home{background:linear-gradient(145deg,#e5eee1,#f8ecd9)!important}
+.iphone-date,.iphone-greeting{color:#174b38!important}
+.iphone-widget,.iphone-dock{background:#fff8e9c9!important;border:1px solid #e8c978!important}
+.iphone-widget strong{color:#174b38!important}
+.iphone-app-icon{border:1px solid #e8c978!important;box-shadow:0 4px 10px #174b3828!important}
+.app-messages{background:linear-gradient(145deg,#6bc58b,#174b38)!important}
+.app-photos{background:linear-gradient(145deg,#fff8e9,#e8c978)!important}
+.app-camera{background:linear-gradient(145deg,#b83b45,#5b2630)!important}
+.app-notes{background:linear-gradient(145deg,#fff0bd,#d7a944)!important}
+.app-music{background:linear-gradient(145deg,#d65b62,#8d2735)!important}
+.app-calendar{background:linear-gradient(145deg,#fff8e9,#f0d9b5)!important}
+.app-weather{background:linear-gradient(145deg,#d9e8dc,#5f9878)!important}
+.app-settings{background:linear-gradient(145deg,#e8c978,#9b8759)!important}
+.iphone-view{background:#fff8e9!important;color:#174b38!important}
+.iphone-view-head{background:#174b38!important;border-color:#d8bd7a!important}
+.iphone-view-head b,.iphone-back{color:#fff8e9!important}
+.iphone-view-content{background:linear-gradient(160deg,#fff8e9,#f0eadb)!important;color:#174b38!important}
+.phone-muted,.phone-thread p{color:#806d4d!important}
+.phone-thread,.phone-note,.phone-track,.phone-setting{border-color:#dfc98f!important}
+.phone-thread b,.phone-note b,.phone-track b{color:#174b38!important}
+.phone-bubble{background:#eee3cc!important;color:#174b38!important}
+.phone-bubble.outgoing{background:#cce2c8!important;color:#174b38!important}
+.phone-photo{background:linear-gradient(145deg,#dce9df,#e8c978)!important}
+.phone-album{background:linear-gradient(145deg,#174b38,#b83b45)!important}
+.phone-calendar{background:#fff8e9!important;border-color:#d8bd7a!important}
+.phone-calendar strong{color:#b83b45!important}
+.phone-play{background:#b83b45!important;color:#fff8e9!important}
+.phone-setting{color:#174b38!important}
+
+/* Desktop hardware and the real app-window classes. */
+.desktop-section{background:linear-gradient(145deg,#e5eee1,#f8f0e2)!important}
+.desktop-heading h2{color:#174b38!important}
+.desktop-shell{background:linear-gradient(145deg,#e8c978,#b83b45 48%,#174b38)!important;box-shadow:0 28px 70px #174b3833!important}
+.desktop-screen{background:radial-gradient(circle at 15% 18%,#fff0c855,transparent 30%),radial-gradient(circle at 80% 75%,#b83b4555,transparent 42%),linear-gradient(135deg,#174b38,#286247 55%,#85313b)!important}
+.desktop-screen:after{content:"❄  ✦  ❄  ✦  ❄";position:absolute;top:12px;right:22px;color:#fff8e9bb;font-size:18px;letter-spacing:8px;pointer-events:none;z-index:1}
+.desktop-topbar,.desktop-taskbar{background:#103326!important;color:#fff8e9!important;border-color:#d8bd7a!important}
+.desktop-brand:before{background:#e8c978!important;box-shadow:0 0 0 3px #e8c97844!important}
+.desktop-center-note,.desk-widget{background:#fff8e9ed!important;color:#174b38!important;border:1px solid #e8c978!important}
+.desktop-center-note h3,.desk-widget b{color:#174b38!important}
+.desktop-center-note p,.desk-widget small{color:#6e765f!important}
+.desktop-dock{background:#fff8e9df!important;border:1px solid #e8c978!important}
+.dock-app{border:1px solid #e8c978!important}
+.desktop-window{border:2px solid #d8bd7a!important;box-shadow:0 25px 80px #102b206e!important}
+.desktop-windowbar{background:#174b38!important;color:#fff8e9!important;border-bottom:1px solid #e8c978!important}
+.desktop-window-title{color:#fff8e9!important}
+.desktop-window-actions button{background:#fff8e9!important;color:#174b38!important;border-color:#e8c978!important}
+.desktop-window-actions button:last-child{background:#b83b45!important;color:#fff8e9!important}
+.desktop-window-content{background:#fff8e9!important;color:#174b38!important}
+
+/* Roblox and Sims are generated inside the desktop window, so theme their real app roots. */
+.roblox-app{background:#f5eee0!important;color:#174b38!important}
+.roblox-header{background:#174b38!important;color:#fff8e9!important;border-color:#e8c978!important}
+.roblox-logo{background:#b83b45!important;color:#fff8e9!important}
+.roblox-avatar{background:#e8c978!important;color:#174b38!important}
+.roblox-search{background:#e8e0cd!important;color:#526c59!important}
+.roblox-welcome h3,.roblox-section-title{color:#174b38!important}
+.roblox-continue,.roblox-world{background:#fffaf0!important;border:1px solid #e8c978!important;color:#174b38!important}
+.roblox-game-tile.brook,.roblox-world-art{background:linear-gradient(135deg,#dce9df,#174b38 65%,#b83b45)!important}
+.roblox-world:nth-child(2) .roblox-world-art{background:linear-gradient(135deg,#f1dca7,#b83b45 65%,#6c3038)!important}
+.roblox-world-body button,.roblox-continue button{background:#b83b45!important;color:#fff8e9!important}
+.roblox-status{background:#e9eee0!important;color:#174b38!important;border-color:#d8bd7a!important}
+.sims-app{background:#f8f1e5!important;color:#174b38!important}
+.sims-header{background:linear-gradient(90deg,#174b38,#2d6849)!important;color:#fff8e9!important}
+.sims-save-banner{background:linear-gradient(110deg,#e8c978,#f4e7c8)!important;border-color:#b83b45!important}
+.sims-save-banner h3,.sims-mode-panel b{color:#174b38!important}
+.sims-save-banner button,.sim-modes button.active{background:#b83b45!important;color:#fff8e9!important}
+.sim-modes button{background:#fff8e9!important;border-color:#e8c978!important;color:#174b38!important}
+.sims-mode-panel,.sim-preview article{background:#fffaf0!important;border-color:#e8c978!important}
+.sims-footer{background:#174b38!important;color:#fff8e9!important}
+
+/* Spotify gets a Christmas-green listening room rather than the default black theme. */
+.spotify-app{background:#10251c!important;color:#fff8e9!important}
+.spotify-top,.spotify-sidebar{background:#0b1c15!important;color:#fff8e9!important}
+.spotify-main{background:linear-gradient(180deg,#28543b 0,#172d21 170px,#102018 330px)!important}
+.spotify-mark,.spotify-player button{background:#e8c978!important;color:#174b38!important}
+.spotify-album,.spotify-selected{background:#213a2b!important;color:#fff8e9!important;border-color:#d8bd7a!important}
+.spotify-album strong,.spotify-main h3,.spotify-feature-info h4{color:#fff8e9!important}
+.spotify-sidebar button.active,.spotify-sidebar button:hover{background:#31563c!important;color:#fff8e9!important}
+@media(max-width:650px){.apt-christmas-tree{left:64%;transform:scale(.78);transform-origin:bottom left}.apt-wallpaper:after{height:19px}.desktop-screen:after{font-size:12px;right:10px}}
+
 </style>
 </head>
 <body>
@@ -1461,6 +1644,8 @@ footer{background:#174b38;color:#f1dca7}
 <div class="apartment-heading"><div class="section-label">SIDE ROOM / 002 · LIVE SIMULATION</div><h2>Aali's <em>apartment.</em></h2><p>A tiny animated home with an unreasonable amount of detail. The lights are on; nobody knows what she's doing.</p></div>
 <div class="apartment-room" id="apartment-room">
 <div class="apt-sunlight"></div><div class="apt-wallpaper"></div>
+<div class="apt-christmas-tree" id="apt-christmas-tree" aria-hidden="true"><span class="tree-star">★</span><i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i><i class="ornament o4"></i><b class="tree-gift gift-one"></b><b class="tree-gift gift-two"></b></div>
+
 <div class="apt-window"><div class="apt-sky"><span class="apt-cloud cloud-one"></span><span class="apt-cloud cloud-two"></span><span class="apt-sun"></span><span class="apt-building b-one"></span><span class="apt-building b-two"></span><span class="apt-building b-three"></span></div><i></i><b></b><span class="apt-curtain curtain-left"></span><span class="apt-curtain curtain-right"></span></div>
 <div class="apt-clock"><span>LOCAL TIME</span><b id="apt-time">03:17</b><small>PM · HOME</small></div>
 <div class="apt-wall-shelf"><span>✿</span><span>♡</span><span>♫</span><span>▣</span></div>
