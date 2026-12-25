@@ -1203,10 +1203,76 @@ section:not(.hero){animation:section-arrive .7s ease both}
  #aali-desktop .desktop-context-menu{max-width:calc(100% - 20px)}
 }
 
+
+/* CHRISTMAS TAKEOVER — seasonal layer, original features preserved */
+:root{--blue:#b9dcf7;--light:#f5f8f4;--navy:#173d32;--ink:#263d32;--white:#fffdf8}
+body{background:#f5f8f4;color:#263d32}
+nav{background:#173d32;color:#fff8e8;border-bottom:2px solid #c9a85b}
+nav span:last-child{color:#f1dca7;opacity:1}
+.christmas-lights{height:25px;position:relative;z-index:20;display:flex;justify-content:space-around;align-items:flex-start;padding:0 3%;background:#173d32;overflow:hidden}
+.christmas-lights:before{content:"";position:absolute;top:0;left:-2%;width:104%;height:13px;border-top:2px solid #d6bd82;border-radius:0 0 50% 50%}
+.christmas-lights i{position:relative;display:block;width:10px;height:14px;margin-top:7px;border-radius:50% 50% 45% 45%;background:#e94b50;box-shadow:0 0 11px currentColor;animation:holiday-glow 1.8s ease-in-out infinite alternate}
+.christmas-lights i:nth-child(3n){background:#f4d36f;animation-delay:.4s}
+.christmas-lights i:nth-child(3n + 1){background:#6fd39b;animation-delay:.8s}
+@keyframes holiday-glow{from{opacity:.55;filter:brightness(.8)}to{opacity:1;filter:brightness(1.35)}}
+.christmas-note{position:relative;overflow:hidden;padding:45px 9%;text-align:center;background:linear-gradient(135deg,#173d32,#245743);color:#fff9e9;border-top:3px solid #c9a85b;border-bottom:3px solid #c9a85b}
+.christmas-note:before,.christmas-note:after{content:"❄";position:absolute;color:#e7d8ae88;font-size:65px}
+.christmas-note:before{left:5%;top:8px}.christmas-note:after{right:5%;bottom:2px}
+.christmas-note .holiday-kicker{font:10px 'DM Mono',monospace;letter-spacing:3px;color:#f1dca7}
+.christmas-note h2{margin:12px 0 15px;color:#fff9e9;font-size:clamp(32px,5vw,54px);letter-spacing:-2px}
+.christmas-note h2 em{color:#f0c96c}
+.christmas-note p{max-width:650px;margin:0 auto;color:#e8eee6;font-size:14px;line-height:1.9}
+.christmas-note .holiday-signoff{display:block;margin-top:18px;color:#f0d28a;font:11px 'DM Mono',monospace;letter-spacing:2px}
+.hero{background:radial-gradient(ellipse at 85% 20%,#dcebdc 0%,transparent 42%)}
+.hero h1{color:#173d32}
+.hero h1 em,h2 em{color:#a83d43}
+.stamp{border-color:#a83d43;color:#a83d43}
+.tag,.section-label{color:#8a6540}
+.intro{background:#e6eee3;border-color:#d2dfce}
+.file{border-color:#d8dfd2}
+.file h3{color:#173d32}
+.file:hover{box-shadow:0 15px 35px #315d3b24}
+.note{background:#173d32}
+.verdict{background:#e5eee2}
+.verdict h2{color:#173d32}
+.verdict p{color:#8d4b45}
+button{background:#a83d43}
+button:hover{background:#843137}
+.koolaid-bar{background:#e6eee3;border-color:#d2dfce}
+.flavor{border-color:#c5d5c0;color:#315d3b;background:#fffdf8}
+.flavor:hover,.flavor.active{background:#a83d43;border-color:#a83d43}
+.porridge-section{background:#f8f0df}
+.soundtrack{background:#f1f5ed;border-color:#d8e3d3}
+.aali-os,.video-section{background:#f1f5ed;border-color:#d8e3d3}
+.desktop-head{background:#173d32}
+.desktop{border-color:#b9cbb4;box-shadow:12px 12px 0 #dce8d8}
+.desktop-app{background:#edf3e9;color:#315d3b;border-color:#d2dfce}
+.universe{background:#e6eee3}
+.room{box-shadow:14px 14px 0 #cbdcc7}
+.food-hall{background:#f1f5ed}
+.food-hall-heading{background:#f1f5ed}
+footer{background:#173d32;color:#f0dca8}
+.candy-cane{position:absolute;z-index:3;top:34px;font-size:clamp(35px,5vw,58px);filter:drop-shadow(2px 4px 2px #173d3233);pointer-events:none;animation:cane-sway 4s ease-in-out infinite}
+.candy-cane.left{left:4%;transform:rotate(-18deg)}
+.candy-cane.right{right:5%;transform:rotate(18deg);animation-delay:1s}
+@keyframes cane-sway{50%{translate:0 -8px;rotate:5deg}}
+@media(max-width:600px){.christmas-note{padding:38px 8%}.christmas-note:before{left:2%;font-size:38px}.christmas-note:after{right:2%;font-size:38px}.candy-cane{top:20px;font-size:32px}.candy-cane.left{left:2%}.candy-cane.right{right:2%}}
+
 </style>
 </head>
 <body>
 <nav><span>THE AALI FILES®</span><span>CLASSIFIED // 001</span></nav>
+
+<div class="christmas-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<section class="christmas-note" aria-label="Christmas message for Aali">
+  <div class="holiday-kicker">A LITTLE CHRISTMAS NOTE · DECEMBER 25</div>
+  <span class="candy-cane left" aria-hidden="true">🍬</span>
+  <span class="candy-cane right" aria-hidden="true">🍭</span>
+  <h2>Merry Christmas, <em>Aali.</em></h2>
+  <p>I hope today brings you so much happiness, good food, pretty little moments and reasons to smile. You deserve to feel appreciated not just today, but throughout the whole year. Thank you for being you, for all the little things that make you special, and for being someone worth making something like this for. I hope your Christmas is as lovely as you are. ❤️</p>
+  <span class="holiday-signoff">WITH LOVE · SHAM</span>
+</section>
+
 
 
 <header class="hero">
