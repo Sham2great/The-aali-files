@@ -1258,6 +1258,123 @@ footer{background:#173d32;color:#f0dca8}
 @keyframes cane-sway{50%{translate:0 -8px;rotate:5deg}}
 @media(max-width:600px){.christmas-note{padding:38px 8%}.christmas-note:before{left:2%;font-size:38px}.christmas-note:after{right:2%;font-size:38px}.candy-cane{top:20px;font-size:32px}.candy-cane.left{left:2%}.candy-cane.right{right:2%}}
 
+
+/* FULL-SITE CHRISTMAS ENVIRONMENT */
+:root{--holiday-green:#174b38;--holiday-red:#b83b45;--holiday-gold:#e8c978;--holiday-cream:#fff8e9}
+html{scroll-behavior:smooth}
+body{background:#f7f2e8;color:#254333}
+section{background-color:#f7f2e8}
+.hero,.food-hall,.food-hall-heading,.apartment-section,.phone-section,.desktop-section,.universe,.soundtrack,.aali-os,.video-section,.porridge-section{background-color:#f1f4e9}
+.hero{background-image:radial-gradient(ellipse at 12% 18%,#e8c97833,transparent 26%),radial-gradient(ellipse at 90% 35%,#b83b4520,transparent 30%),linear-gradient(145deg,#f8f4e9,#e7efe3)}
+.hero:after{content:"🎄  ✦  ❄  ✦  🎄";display:block;text-align:center;color:#b83b45;letter-spacing:14px;font-size:22px;padding:0 0 22px}
+.hero h1{color:#174b38}.hero h1 em{color:#b83b45}
+.hero-desc{color:#526c59}
+.stamp{border-color:#b83b45;color:#b83b45}
+.tag,.section-label{color:#9b7132}
+.food-hall,.soundtrack,.apartment-section,.phone-section,.desktop-section,.universe,.video-section,.porridge-section,.aali-os{border-color:#d8c99d}
+h2 em{color:#b83b45}
+button{background:#b83b45;color:#fff8e9}
+button:hover{background:#87313a}
+.note,.desktop-head,.desktop-foot,.desktop-topbar,footer{background:#174b38;color:#fff8e9}
+.intro,.verdict,.koolaid-bar,.soundtrack-card,.file,.food-card,.desktop,.apartment-room,.iphone11,.desktop-shell{border-color:#d8c99d}
+.intro,.verdict,.koolaid-bar,.food-card,.file,.soundtrack-card{background-color:#fffaf0}
+.file h3,.food-card h3{color:#174b38}
+.apartment-section{background:linear-gradient(150deg,#f4eee0,#e6eee2 60%,#f4e6df)}
+.apartment-heading h2{color:#174b38}.apartment-heading h2 em{color:#b83b45}
+.apartment-heading p,.apartment-caption{color:#657b68}
+.apartment-room{background:linear-gradient(#dce9e1 0 66%,#f8f0df 66% 68%,#98684c 68% 100%);border:2px solid #d6bd82;box-shadow:14px 14px 0 #dce7d8}
+.apartment-room:before{opacity:.08}
+.apartment-room:after{content:"✨  🔴  ✨  🟡  ✨  🟢  ✨  🔴  ✨  🟡  ✨";position:absolute;z-index:5;left:0;right:0;top:0;height:30px;padding-top:6px;text-align:center;color:#fff;font-size:17px;letter-spacing:4px;text-shadow:0 1px 5px #174b38}
+.apartment-window{background:linear-gradient(#c4dce9 0 65%,#fff8e9 65%)!important;border-color:#fff8e9!important;box-shadow:0 5px 0 #c9ad77!important}
+.apartment-window:before,.apartment-window:after{background:#fff8e9!important}
+.apartment-sofa{background:#8e3e45!important;border-color:#f3e6d1!important}
+.apartment-sofa:before{background:#6d4839!important}
+.apartment-rug{background:#b83b4530!important;border-color:#f4dca7!important}
+.apartment-desk{background:#8d6549!important}
+.apartment-desk:before{background:#704c37!important;box-shadow:135px 0 #704c37!important}
+.apartment-plant:after{content:"✨";position:absolute;margin-left:-30px;margin-top:-18px;font-size:25px}
+.apartment-sign{color:#fff8e9;text-shadow:0 1px 5px #174b38}
+.apartment-clock{background:#fff8e9e8;color:#174b38;border:1px solid #d8c99d}
+.apartment-task{background:#fff8e9ed;color:#174b38;border-color:#d8c99d}
+.apartment-caption span{color:#b83b45}
+.apt-interaction-bar{background:#174b38;color:#fff8e9;border-color:#d8c99d}
+.apt-interaction-bar button{background:#b83b45;color:#fff8e9}
+.apt-fridge,.apt-drawer-inventory,.apt-bathroom{border-color:#d8c99d}
+.phone-section{background:radial-gradient(ellipse at 50% 5%,#e8c97833,transparent 30%),linear-gradient(145deg,#e9efe4,#f8f1e5 60%,#f1e2dc)}
+.phone-heading h2{color:#174b38}
+.phone-heading p{color:#667d68}
+.iphone11{background:linear-gradient(135deg,#b8a16b,#29372e 35%,#101b16 75%,#b83b45);border-color:#d8c99d;box-shadow:0 30px 65px #174b3844,inset 0 0 0 2px #111}
+.iphone-screen{background:#f1e9d8;color:#174b38}
+.iphone-wallpaper{background:radial-gradient(circle at 50% 72%,#f8e8ba 0 8%,transparent 9%),radial-gradient(circle at 50% 72%,#b83b45 0 18%,transparent 19%),radial-gradient(circle at 50% 72%,#174b38 0 29%,transparent 30%),linear-gradient(155deg,#e7efe3,#b7d1bd 48%,#f1dfc8)!important}
+.iphone-wallpaper:after{content:"MERRY CHRISTMAS  ✦";position:absolute;left:0;right:0;bottom:15%;text-align:center;color:#fff8e9;font:800 11px 'DM Mono',monospace;letter-spacing:2px;text-shadow:0 2px 8px #174b38}
+.iphone-status{color:#174b38}
+.iphone-lock{color:#fff8e9}
+.lock-date,.lock-caption{color:#fff8e9;text-shadow:0 1px 5px #174b38}
+.lock-time{color:#fff8e9;text-shadow:0 2px 12px #174b38}
+.lock-notification{background:#fff8e9dd!important;color:#174b38;border:1px solid #e8c978}
+.notification-icon{background:#b83b45!important;color:white}
+.lock-passcode-panel{background:#174b38dd;color:#fff8e9}
+.lock-keypad button{background:#fff8e9;color:#174b38}
+.iphone-home{background:linear-gradient(145deg,#e6efe1,#f6e9d7)}
+.iphone-date,.iphone-greeting{color:#174b38}
+.iphone-app-icon{box-shadow:0 3px 8px #174b3822;border:1px solid #ffffffaa}
+.iphone-app-icon.app-messages{background:linear-gradient(145deg,#73c88a,#174b38)!important}
+.iphone-app-icon.app-photos{background:linear-gradient(145deg,#fff8e9,#e8c978)!important}
+.iphone-app-icon.app-camera{background:linear-gradient(145deg,#b83b45,#5b2630)!important}
+.iphone-dock{background:#fff8e9a8;border:1px solid #fff8e9}
+.phone-app-view,.phone-app-screen{background:#fff8e9;color:#174b38}
+.phone-cc,.phone-control-centre{background:#174b38;color:#fff8e9}
+.desktop-section{background:linear-gradient(145deg,#e6eee2,#f7f0e2)}
+.desktop-heading h2{color:#174b38}.desktop-heading h2 em{color:#b83b45}
+.desktop-shell{background:linear-gradient(145deg,#e8c978,#b83b45,#174b38);box-shadow:0 28px 70px #174b3833}
+.desktop-screen{background:radial-gradient(ellipse at 18% 18%,#fff5d6 0,transparent 36%),radial-gradient(ellipse at 80% 75%,#b83b45 0,transparent 42%),linear-gradient(135deg,#174b38,#276448 55%,#a83a43)}
+.desktop-screen:after{content:"❄  ✦  ❄  ✦  ❄";position:absolute;top:12px;right:22px;color:#fff8e9a8;font-size:18px;letter-spacing:8px;pointer-events:none}
+.desktop-topbar,.taskbar,.desktop-foot{background:#173d32!important;color:#fff8e9!important}
+.desktop-center-note{background:#fff8e9e8!important;color:#174b38;border:1px solid #e8c978}
+.desktop-center-note h3{color:#174b38}
+.desktop-center-note p{color:#667d68}
+.desk-icon-art,.dock-app{box-shadow:0 3px 8px #102b1c55}
+.desktop-window{border:2px solid #d8c99d;box-shadow:0 15px 40px #102b1c66}
+.desktop-window-head{background:#174b38!important;color:#fff8e9!important}
+.desktop-window-content{background:#fff8e9}
+.roblox-app{background:#f5eee1;color:#174b38}
+.roblox-header{background:#174b38;color:#fff8e9;border-color:#d8c99d}
+.roblox-logo{background:#b83b45}
+.roblox-search{background:#e9e0d0;color:#526c59}
+.roblox-continue,.roblox-world{background:#fffaf0;border:1px solid #e8c978}
+.roblox-continue button,.roblox-world-body button{background:#b83b45;color:#fff8e9}
+.roblox-world:nth-child(1) .roblox-world-art,.roblox-game-tile.brook{background:linear-gradient(135deg,#dce9e1,#174b38 65%,#b83b45)}
+.roblox-world:nth-child(2) .roblox-world-art{background:linear-gradient(135deg,#f1dca7,#b83b45 65%,#6c3038)}
+.roblox-world:nth-child(3) .roblox-world-art{background:linear-gradient(135deg,#e8c978,#174b38 65%,#b83b45)}
+.sims-app{background:#f8f1e5;color:#174b38}
+.sims-header{background:linear-gradient(90deg,#174b38,#2d6849)!important}
+.sims-save-banner{background:linear-gradient(110deg,#e8c978,#e9d9bd)}
+.sims-save-banner h3,.sims-mode-panel b{color:#174b38}
+.sims-save-banner button,.sim-modes button.active{background:#b83b45;color:#fff8e9}
+.sim-modes button{background:#fff8e9;border-color:#e8c978;color:#174b38}
+.sims-mode-panel,.sim-preview article{background:#fffaf0;border-color:#e8c978}
+.sims-footer{background:#174b38;color:#fff8e9}
+.spotify-app{background:#10251c!important;color:#fff8e9!important}
+.spotify-top,.spotify-sidebar{background:#0b1c15!important}
+.spotify-main{background:linear-gradient(180deg,#244a35 0,#172a20 170px,#102018 330px)!important}
+.spotify-mark,.spotify-player button{background:#e8c978!important;color:#174b38!important}
+.spotify-album,.spotify-selected{background:#213a2b!important;color:#fff8e9!important}
+.spotify-album strong,.spotify-main h3,.spotify-feature-info h4{color:#fff8e9!important}
+.spotify-sidebar button.active,.spotify-sidebar button:hover{background:#31563c!important}
+.universe{background:linear-gradient(145deg,#e5eee2,#f6eee0)}
+.room{background:radial-gradient(ellipse at 50% 48%,#326347 0%,#174b38 58%,#102b20 100%)!important;box-shadow:14px 14px 0 #d9e6d5!important;border-color:#d8c99d!important}
+.room-label{color:#fff8e9}.room-label span{color:#e8c978}
+.room-center{background:radial-gradient(circle,#fff2ca,#d8aa58 60%,#8e3d43 100%)!important;box-shadow:0 0 45px #e8c978aa!important}
+.room-center strong,.room-center small{color:#174b38}
+.orbit{border-color:#e8c978}
+footer{background:#174b38;color:#f1dca7}
+.christmas-note{background:linear-gradient(135deg,#174b38,#245743)}
+@media(max-width:650px){
+.apartment-room:after{font-size:12px;letter-spacing:1px}
+.desktop-screen:after{font-size:12px;right:10px}
+.phone-section{padding-left:5%;padding-right:5%}
+}
+
 </style>
 </head>
 <body>
