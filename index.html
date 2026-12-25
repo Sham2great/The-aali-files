@@ -1659,6 +1659,63 @@ button:hover{background:#87313a}
 @keyframes apt-lights-pulse{from{opacity:.72}to{opacity:1;filter:brightness(1.7) drop-shadow(0 0 12px #ffe58b)}}
 @media(max-width:650px){.apt-holiday-garland{height:65px!important;left:1%!important;right:1%!important}.apartment-room:before{inset:5px!important}}
 
+
+/* CHRISTMAS LOWER-HALF REDESIGN */
+.intro,.evidence-section,.note,.verdict,.video-section{
+ position:relative!important;overflow:hidden!important;
+ background:linear-gradient(155deg,#102f25 0%,#174b38 52%,#0d281f 100%)!important;
+ color:#fff8e8!important;padding:clamp(54px,8vw,100px) 8%!important;
+ border-top:1px solid #d8b96e!important;
+}
+.intro:before,.evidence-section:before,.note:before,.verdict:before,.video-section:before{
+ content:"";position:absolute;inset:12px;pointer-events:none;border:1px solid #e4c97855;border-radius:5px;
+}
+.intro:after,.evidence-section:after,.note:after,.verdict:after,.video-section:after{
+ content:"✦  ✧  ✦  ✧  ✦  ✧  ✦  ✧  ✦  ✧  ✦  ✧  ✦";
+ position:absolute;top:14px;left:0;right:0;text-align:center;color:#f2d47d;
+ letter-spacing:clamp(5px,2vw,18px);font-size:17px;text-shadow:0 0 12px #ffe58c;
+ animation:bottom-twinkle 2s ease-in-out infinite alternate;pointer-events:none;
+}
+@keyframes bottom-twinkle{to{opacity:.55;filter:brightness(1.7)}}
+.intro .section-label,.evidence-section .section-label,.note .section-label,.verdict .section-label,.video-section .section-label{color:#f2d47d!important}
+.intro-text{max-width:850px!important;color:#fff7e6!important;font:clamp(22px,4vw,42px)/1.45 'Playfair Display',serif!important}
+.intro-text strong{color:#ffd978!important}
+.evidence-section h2,.note h2,.verdict h2,.video-section h2{color:#fff8e8!important}
+.evidence-section h2{font:clamp(40px,7vw,76px)/.98 'Playfair Display',serif!important;margin:12px 0 34px!important}
+.files{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:17px!important}
+.file{position:relative!important;min-height:230px!important;padding:25px 21px!important;border:1px solid #e7cf8b!important;border-radius:5px 5px 22px 5px!important;background:linear-gradient(145deg,#fff8e8,#f1dfbd)!important;color:#244333!important;box-shadow:0 12px 28px #061b14aa!important;cursor:pointer!important;transition:transform .25s,box-shadow .25s!important}
+.file:before{content:"";position:absolute;top:-8px;left:50%;width:48px;height:15px;transform:translateX(-50%);background:#b83b45;border:2px solid #f4d77f;border-radius:4px 4px 0 0}
+.file:after{content:"✦";position:absolute;right:13px;top:12px;color:#c79b39;font-size:19px}
+.file:hover{transform:translateY(-7px) rotate(-.5deg)!important;box-shadow:0 18px 32px #061b14cc!important}
+.file:nth-child(3n + 2){background:linear-gradient(145deg,#f8e9e3,#f0d6ce)!important}
+.file:nth-child(3n){background:linear-gradient(145deg,#e6f1e4,#d2e4d2)!important}
+.file-no{color:#9a443f!important;font-weight:700!important}
+.file h3{color:#174b38!important;font:700 29px 'Playfair Display',serif!important;margin:16px 0 8px!important}
+.file p{color:#52665a!important;line-height:1.6!important}
+.stamp-small{color:#a83b43!important;border-color:#b83b45!important}
+.reveal{color:#244333!important;border-top:1px dashed #b89b5c!important}
+.note{background:radial-gradient(circle at 10% 20%,#e3c16c33,transparent 22%),linear-gradient(145deg,#7d2630,#a43840 48%,#5d202a)!important}
+.note:before{border:2px dashed #f3d88d!important;inset:18px!important}
+.note h2{font:clamp(42px,7vw,78px)/.98 'Playfair Display',serif!important;margin:20px 0!important}
+.note>p{max-width:700px!important;color:#fff1dc!important;font:18px/1.9 'DM Sans',sans-serif!important}
+.verdict{background:radial-gradient(ellipse at 50% 40%,#2b7552 0%,#174b38 48%,#0b241c 100%)!important;text-align:center!important}
+.verdict h2{font:900 clamp(72px,14vw,160px)/.8 'DM Sans',sans-serif!important;letter-spacing:-.08em!important;color:#f7d77c!important;text-shadow:0 7px 0 #9b6531,0 0 35px #ffdf83aa!important;margin:28px 0!important}
+.verdict>p{color:#fff4d8!important;font-size:16px!important}
+.verdict button{background:#b83b45!important;color:#fff8e8!important;border:2px solid #f4d77f!important;border-radius:3px!important;padding:16px 23px!important;box-shadow:0 6px 0 #70242b!important;font-weight:800!important;letter-spacing:1px!important}
+.verdict button:hover{transform:translateY(-3px)!important}
+#compliment{color:#ffe49a!important;font:italic 22px 'Playfair Display',serif!important;margin:22px auto 0!important;max-width:620px!important}
+.video-section{background:linear-gradient(145deg,#132c40,#174b38 55%,#102c25)!important}
+.video-section h2{font:clamp(42px,7vw,78px)/.98 'Playfair Display',serif!important;margin:18px 0 30px!important}
+.video-section h2 em{color:#f2cf72!important}
+.video-frame{max-width:850px!important;margin:0 auto!important;border:5px solid #d6b45e!important;outline:2px solid #fff1c7!important;outline-offset:5px!important;border-radius:12px!important;overflow:hidden!important;background:#081b16!important;box-shadow:0 24px 55px #061b14aa,0 0 30px #e8c97833!important}
+.video-top,.video-caption{background:#8f3039!important;color:#fff4d8!important}
+.video-frame video{display:block;width:100%!important;max-height:520px!important;background:#06140f!important}
+.video-note{color:#f5e8c8!important;margin-top:28px!important}
+footer{position:relative!important;background:#091e17!important;color:#f4d77f!important;border-top:3px solid #b83b45!important;padding:35px 8%!important;text-align:center!important;letter-spacing:2px!important}
+footer:before{content:"🎄  ✦  🎁  ✦  🎄";display:block;font-size:24px;letter-spacing:12px;margin-bottom:14px}
+@media(max-width:760px){.files{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.file{min-height:205px!important;padding:21px 15px!important}.file h3{font-size:24px!important}}
+@media(max-width:480px){.files{grid-template-columns:1fr!important}.file{min-height:0!important}.intro,.evidence-section,.note,.verdict,.video-section{padding:62px 7%!important}.verdict h2{font-size:82px!important}.video-top,.video-caption{font-size:8px!important}}
+
 </style>
 </head>
 <body>
